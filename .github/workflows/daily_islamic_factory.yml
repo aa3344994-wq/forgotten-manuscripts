@@ -1,4 +1,4 @@
-name: "Daily Islamic History Shorts Factory"
+name: "Daily Islamic History Shorts Factory (full production, vetted episodes only)"
 
 on:
   schedule:
@@ -51,7 +51,7 @@ jobs:
 
       - name: 6. Execute Production Factory
         env:
-          ISLAMIC_FACTORY_MODE: ${{ github.event.inputs.factory_mode || 'SINGLE_TEST' }}
+          ISLAMIC_FACTORY_MODE: ${{ github.event.inputs.factory_mode || 'DAILY_BATCH_5' }}
           YOUTUBE_TOKEN_PATH: /tmp/token_manuscripts.json
         run: |
           python3 run_islamic_shorts_v3_production.py
