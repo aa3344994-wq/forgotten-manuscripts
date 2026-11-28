@@ -1615,6 +1615,18 @@ PARKED_TOPICS = {
 for _ep in DOCUMENTED_HISTORICAL_EPISODES:
     if _ep["topic_id"] in PARKED_TOPICS:
         _ep["parked"] = True
+
+# قائمة النشر المعتمدة تحريرياً (بالترتيب): لا يُنتج ولا يُنشر إلا ما في هذه القائمة.
+# كل حلقة هنا مرّت على مراجعة بصرية لكل مشاهدها العشرة وعلى تدقيق مصادرها، ولا تُضاف إليها حلقة
+# قبل التحقق من صورها فعلياً على ويكيميديا كومنز. إذا فرغت القائمة يتوقف المصنع بأمان ولا ينشر شيئاً
+# غير مُراجع أبداً، حتى لو كان ذلك يعني يوماً بلا فيديو.
+VETTED_PUBLISH_QUEUE = [
+    "harim_battle_1164",
+    "istanbul_observatory_taqi_al_din",
+    "qarmatians_black_stone_930",
+    "al_andalus_golden_medicine_zahrawi",
+    "al_jazari_mechanical_inventions",
+]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
 # =========================================================================================
@@ -2703,17 +2715,21 @@ def run_production_pipeline() -> int:
     ledger = load_schedule_ledger()
     uploaded_topics_map = ledger.get("uploaded_topics", {})
 
-    # اختيار الحلقات التي لم يتم رفعها بعد في السجل الدائم لمنع تكرار أي موضوع
+    # اختيار الحلقات من قائمة النشر المعتمدة فقط (VETTED_PUBLISH_QUEUE) بالترتيب،
+    # مع استبعاد ما رُفع سابقاً في السجل الدائم وما هو مؤجل
+    _episodes_by_id = {ep["topic_id"]: ep for ep in DOCUMENTED_HISTORICAL_EPISODES}
     candidate_episodes = [
-        ep for ep in DOCUMENTED_HISTORICAL_EPISODES
-        if ep["topic_id"] not in uploaded_topics_map and not ep.get("parked")
+        _episodes_by_id[_tid] for _tid in VETTED_PUBLISH_QUEUE
+        if _tid in _episodes_by_id
+        and _tid not in uploaded_topics_map
+        and not _episodes_by_id[_tid].get("parked")
     ]
 
     # فحص الأمان الصارم: منع التكرار وإعادة نشر أي محتوى قديم نهائياً
     if not candidate_episodes:
-        print("🛑 تنبيه أمان إلزامي: تم إنتاج ونشر جميع الحلقات المتوفرة في قاعدة البيانات بالفعل!")
+        print("🛑 تنبيه أمان إلزامي: قائمة النشر المعتمدة تحريرياً (VETTED_PUBLISH_QUEUE) فارغة أو استُهلكت بالكامل!")
         print("   منعاً للتكرار الصارم وعدم إعادة نشر أي موضوع قديم، تم إيقاف عملية الإنتاج التلقائي بأمان.")
-        print("   يرجى إضافة موضوعات تاريخية جديدة إلى قاعدة البيانات لمواصلة النشر.")
+        print("   لن يُنشر أي فيديو غير مُراجع. أضف حلقات جديدة إلى قائمة النشر المعتمدة بعد مراجعة صورها ومصادرها.")
         return 0
 
     # تحديد عدد الحلقات المطلوب إنتاجها بحسب وضع التشغيل (الدفعة اليومية: 5 فيديوهات يومياً)
