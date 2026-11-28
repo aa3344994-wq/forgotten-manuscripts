@@ -109,7 +109,8 @@ MAX_DHASH_HAMMING_DISTANCE = 6
 FORBIDDEN_TITLE_SUBSTRINGS = [
     ".pdf", ".djvu", ".stl", ".svg", "traffic", "highway", "automobile",
     "car ", "cars", "neon", "modern", "skyscraper", "bus ", "tram",
-    "metro", "selfie", "tourist", "tanger", "morocco", "croisés", "crusader"
+    "metro", "selfie", "tourist", "tanger", "morocco", "croisés", "crusader",
+    "collage"
 ]
 
 # =========================================================================================
@@ -1026,7 +1027,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'scene_num': 3,
               'shot_type': 'لقطة مقربة لأدوات جراحية فولاذية إسلامية في متحف (Historical Forceps Shot)',
-              'wikimedia_exact_files': ['File:Islamic surgical instruments.jpg'],
+              'wikimedia_exact_files': ['File:Albucasis, Chirurgia Albucasum; Cauteries various. Wellcome M0006553.jpg'],
               'wikimedia_queries': ['Islamic surgical tools museum', 'Historic forceps surgical instrument']},
              {'arabic_sentence': 'وابتكر خيوط الجراحة القابلة للذوبان من أمعاء الحيوانات، وهي مستخدمة حتى '
                                  'اليوم!',
@@ -1056,7 +1057,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'scene_num': 6,
               'shot_type': 'لقطة لجامعة ساليرنو ومونبلييه في أوروبا (Medieval European University)',
-              'wikimedia_exact_files': ['File:Salerno medical school engraving.jpg'],
+              'wikimedia_exact_files': ['File:Albucasis, Chirurgia Albucasum, 14th C Wellcome M0004106.jpg'],
               'wikimedia_queries': ['Medieval university medicine Latin manuscript',
                                     'Salerno medical school']},
              {'arabic_sentence': 'حتى اليوم، تحمل أدوات غرف العمليات في العالم تصميم الزهراوي نفسه.',
@@ -1064,7 +1065,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'scene_num': 7,
               'shot_type': 'لقطة لغرفة عمليات حديثة وأدوات الجراحة المعاصرة (Modern Operating Room)',
-              'wikimedia_exact_files': ['File:Modern surgical instruments steel.jpg'],
+              'wikimedia_exact_files': ['File:Instruments-chirurgicaux-19e-p1030424.jpg'],
               'wikimedia_queries': ['Modern surgical forceps scalpel', 'Surgical instruments steel tray']},
              {'arabic_sentence': 'لذلك لُقب في الغرب بأبي الجراحة الحديثة، وخُلد اسمه في أشهر الأكاديميات.',
               'caption_chunks': ['لُقب في الغرب بأبي الجراحة',
@@ -1073,7 +1074,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'scene_num': 8,
               'shot_type': 'لقطة لمجسم تمثال الزهراوي ومخطوطاته (Zahrawi Commemorative Memorial)',
-              'wikimedia_exact_files': ['File:Albucasis memorial Cordoba.jpg'],
+              'wikimedia_exact_files': ['File:Albucasis, Chirurgia Albucasum; title page. Wellcome M0004097.jpg'],
               'wikimedia_queries': ['Statue of Al-Zahrawi Cordoba', 'Albucasis portrait']},
              {'arabic_sentence': 'علماء الحضارة الإسلامية لم ينقلوا العلوم فقط، بل أسسوا الطب التجريبي.',
               'caption_chunks': ['علماء الحضارة الإسلامية:',
@@ -1082,7 +1083,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'scene_num': 9,
               'shot_type': 'لقطة أثرية لمنزل الزهراوي في مدينة الزهراء (Ruins of Madinat al-Zahra)',
-              'wikimedia_exact_files': ['File:Medina Azahara Cordoba ruins.jpg'],
+              'wikimedia_exact_files': ['File:Portico - Madinat al-Zahra (3).JPG'],
               'wikimedia_queries': ['Medina Azahara archaeological site', 'Cordoba Andalus architecture']},
              {'arabic_sentence': 'كيف أنقذ عقل واحد في قرطبة ملايين الأرواح في غرف العمليات حتى اليوم؟',
               'caption_chunks': ['كيف استطاع عقل في قرطبة',
@@ -1092,7 +1093,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'scene_num': 10,
               'shot_type': 'لقطة ختامية فنية لمخطوطة الزهراوي مع انعكاس ضوء دافئ (Golden Manuscript '
                            'Close-up)',
-              'wikimedia_exact_files': ['File:Arabic medical manuscript illumination.jpg'],
+              'wikimedia_exact_files': ['File:Arabic-Pharmacological-manuscript-Iraq-13th.jpg'],
               'wikimedia_queries': ['Islamic medical manuscript illumination',
                                     'Arabic manuscript gold calligraphy']}],
   'title': 'أبو القاسم الزهراوي: جراح الأندلس الذي صمم أدوات غرف العمليات الحديثة! #مخطوطات_منسية #shorts',
