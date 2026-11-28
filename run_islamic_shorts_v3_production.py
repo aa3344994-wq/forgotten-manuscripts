@@ -1272,7 +1272,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'scene_num': 3,
               'shot_type': 'لقطة لكلمة الجبر مكتوبة بالخط الكوفي في مخطوطة قديمة (Al-Jabr Arabic '
                            'Calligraphy)',
-              'wikimedia_exact_files': ['File:Al-Jabr manuscript title.jpg'],
+              'wikimedia_exact_files': ['File:Bodleian MS. Huntington 214 roll332 frame36.jpg'],
               'wikimedia_queries': ['Al-Khwarizmi book title manuscript',
                                     'Algebra mathematical manuscript Arabic']},
              {'arabic_sentence': 'وأدخل الصفر ونظام الأرقام الموضعية الذي خلص البشرية من الأرقام الرومانية.',
@@ -1602,6 +1602,17 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
   'title': 'الحسن بن الهيثم: مؤسس علم البصريات ومبتكر مبدأ الكاميرا في القاهرة الفاطمية! #مخطوطات_منسية '
            '#shorts',
   'topic_id': 'ibn_al_haytham_optics_camera_obscura'}]
+
+# حلقات مؤجلة: شخصيات شديدة الشهرة لا تناسب اتجاه القناة الجديد (شخصيات وأحداث ومعارك غير مشهورة).
+# لا تُنتج ولا تُنشر ما دامت في هذه القائمة؛ إزالة المعرّف منها تعيدها للتداول.
+PARKED_TOPICS = {
+    "al_khwarizmi_algebra_algorithms",
+    "al_idrisi_world_map_tabula_rogeriana",
+    "ibn_al_haytham_optics_camera_obscura",
+}
+for _ep in DOCUMENTED_HISTORICAL_EPISODES:
+    if _ep["topic_id"] in PARKED_TOPICS:
+        _ep["parked"] = True
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
 # =========================================================================================
@@ -2133,8 +2144,11 @@ def generate_voiceover_and_get_duration(full_text: str, output_mp3: str) -> floa
     res = subprocess.run(probe_cmd, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     raw_dur = float(res.stdout.strip())
 
-    if raw_dur > 56.0:
-        tempo_factor = min(1.20, max(1.02, raw_dur / 54.0))
+    TARGET_MIN_SEC = 45.0
+    TARGET_MAX_SEC = 50.0
+    TARGET_SEC = 47.5
+    if raw_dur > TARGET_MAX_SEC or raw_dur < TARGET_MIN_SEC:
+        tempo_factor = min(1.25, max(0.90, raw_dur / TARGET_SEC))
         tempo_cmd = [
             "ffmpeg", "-y", "-i", raw_mp3,
             "-filter:a", f"atempo={tempo_factor:.4f}",
@@ -2142,6 +2156,19 @@ def generate_voiceover_and_get_duration(full_text: str, output_mp3: str) -> floa
             output_mp3
         ]
         subprocess.run(tempo_cmd, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        import shutil
+        norm_dur = float(subprocess.run(
+            ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", output_mp3],
+            check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True).stdout.strip())
+        if norm_dur < TARGET_MIN_SEC:
+            pad_cmd = [
+                "ffmpeg", "-y", "-i", output_mp3,
+                "-af", f"apad=pad_dur={TARGET_MIN_SEC + 1.0 - norm_dur:.2f}",
+                "-c:a", "libmp3lame", "-q:a", "2",
+                raw_mp3 + ".padded.mp3"
+            ]
+            subprocess.run(pad_cmd, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+            shutil.move(raw_mp3 + ".padded.mp3", output_mp3)
     else:
         import shutil
         shutil.copyfile(raw_mp3, output_mp3)
@@ -2339,7 +2366,7 @@ def verify_final_video_file(
         "has_video_stream": False,
         "has_audio_stream": False,
         "duration_matches_audio": False,
-        "duration_within_shorts_target_40_to_65s": False,
+        "duration_within_shorts_target_45_to_50s": False,
         "resolution_verified_2160x3840": False,
         "no_black_frames_in_any_scene": False,
         "measured_width": 0,
@@ -2377,7 +2404,7 @@ def verify_final_video_file(
     dur = float(info.get("format", {}).get("duration", 0.0))
     checks["measured_duration"] = round(dur, 2)
     checks["duration_matches_audio"] = abs(dur - expected_duration) <= 1.5
-    checks["duration_within_shorts_target_40_to_65s"] = (38.0 <= dur <= 62.0)
+    checks["duration_within_shorts_target_45_to_50s"] = (44.5 <= dur <= 51.0)
     checks["resolution_verified_2160x3840"] = (
         checks["measured_width"] == FINAL_WIDTH and checks["measured_height"] == FINAL_HEIGHT
     )
@@ -2422,7 +2449,7 @@ def verify_final_video_file(
         checks["has_video_stream"],
         checks["has_audio_stream"],
         checks["duration_matches_audio"],
-        checks["duration_within_shorts_target_40_to_65s"],
+        checks["duration_within_shorts_target_45_to_50s"],
         checks["resolution_verified_2160x3840"],
         checks["no_black_frames_in_any_scene"]
     ])
@@ -2677,7 +2704,7 @@ def run_production_pipeline() -> int:
     # اختيار الحلقات التي لم يتم رفعها بعد في السجل الدائم لمنع تكرار أي موضوع
     candidate_episodes = [
         ep for ep in DOCUMENTED_HISTORICAL_EPISODES
-        if ep["topic_id"] not in uploaded_topics_map
+        if ep["topic_id"] not in uploaded_topics_map and not ep.get("parked")
     ]
 
     # فحص الأمان الصارم: منع التكرار وإعادة نشر أي محتوى قديم نهائياً
