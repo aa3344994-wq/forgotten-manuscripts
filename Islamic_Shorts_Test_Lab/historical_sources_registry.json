@@ -100,7 +100,7 @@
     ]
   },
   "istanbul_observatory_taqi_al_din": {
-    "updated_at": "2026-11-28T09:12:27.996136",
+    "updated_at": "2026-11-28T12:45:34.027123",
     "title": "مرصد إسطنبول: القبة التي هُدمت بعد ثلاث سنوات! #مخطوطات_منسية #shorts",
     "historical_metadata": {
       "event_name": "بناء مرصد تقي الدين في إسطنبول ثم هدمه (983-988 هـ / 1577-1580 م)",
@@ -197,7 +197,7 @@
     ]
   },
   "qarmatians_black_stone_930": {
-    "updated_at": "2026-11-28T09:15:58.671358",
+    "updated_at": "2026-11-28T12:48:58.308916",
     "title": "سرقة الحجر الأسود: يوم دخل القرامطة مكة! #مخطوطات_منسية #shorts",
     "historical_metadata": {
       "event_name": "هجوم القرامطة على مكة واقتلاع الحجر الأسود (317-318 هـ / 930 م) ثم إعادته سنة 339 هـ / 951 م",
@@ -235,7 +235,7 @@
         "scene_num": 2,
         "source": "Wikimedia Commons (File:Qarmatians 913 AD.png, source 3024x3024)",
         "license": "CC BY-SA 4.0 (Author: BroXadal)",
-        "sha256": "bb28f3cf08b8b98d7960dcb1fe2abd32bdfe8aa2413faf37bee3dc68cf7b24f7",
+        "sha256": "4a3eb30584ffb069cd0fc92759519763b39232f05e423adb7609de13c983f98b",
         "dhash": "2f33381696866533"
       },
       {
@@ -293,6 +293,194 @@
         "license": "CC BY-SA 3.0 (Author: Original Photograph: Muhammad Sadiq Bey; original uploaded media file: Khalili C)",
         "sha256": "f65b4e246bfa2b6b43cf3062f04cf5c647a49ece6bdc1b9091e5ef0733a6e39e",
         "dhash": "2d470f0d0f1f0f63"
+      }
+    ]
+  },
+  "al_andalus_golden_medicine_zahrawi": {
+    "updated_at": "2026-11-28T12:52:39.951225",
+    "title": "أبو القاسم الزهراوي: جراح الأندلس الذي صمم أدوات غرف العمليات الحديثة! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "ابتكارات الزهراوي الطبية والجراحية في كتاب التصريف لمن عجز عن التأليف",
+      "historical_period": "القرن الرابع الهجري / العاشر الميلادي (عهد الخلافة الأموية بالأندلس)",
+      "historiographical_notes": "المقالة الثلاثون من كتاب التصريف تعتبر أقدم أطلس مصور للأدوات الجراحية في تاريخ الطب الإنساني.",
+      "key_figures": [
+        "أبو القاسم خلف بن عباس الزهراوي (ت. 404 هـ / 1013 م)"
+      ],
+      "primary_and_secondary_sources": [
+        "أبو القاسم الزهراوي: كتاب التصريف لمن عجز عن التأليف (المقالة 30 في الجراحة).",
+        "ابن أبي أصيبعة: عيون الأنباء في طبقات الأطباء، دار الثقافة، بيروت."
+      ],
+      "verified_facts": [
+        "ابتكر الزهراوي أكثر من مائتي أداة جراحية صنعت من الفولاذ والفضة ورسمها بدقة في كتابه الخالد.",
+        "أول من استخدم خيوط أمعاء الحيوانات (Catgut) في خياطة الجروح الداخلية والتي لا تزال مستخدمة عالمياً.",
+        "ترجم جيرارد الكريموني كتابه إلى اللاتينية وظل المرجع الأساسي لكليات الطب في جامعات أوروبا لخمسة قرون."
+      ],
+      "visual_disclosure": "المشاهد تعرض مخطوطات أصلية لكتاب التصريف ورسومات الأدوات الجراحية ومعالم قرطبة التاريخية من ويكيميديا كومنز برخص الملكية العامة."
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Medina Azahara 010.jpg, source 3648x2736)",
+        "license": "CC BY-SA 2.0 (Author: losmininos)",
+        "sha256": "e1233c5a163f8bffb6b00923828629aea6da6ad97cf23d9ac9fc043a6c6d3dd1",
+        "dhash": "ccc26cc4501a697c"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:The Chirurgerie of Albucasis, 15th C Wellcome M0007157.jpg, source 2918x3968)",
+        "license": "CC BY 4.0 (Author: Wikimedia Contributor)",
+        "sha256": "0132674e03bf84aeddc688896009aeaf87b244653df9332d23da1ef84e1e06b2",
+        "dhash": "5776755777715173"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Albucasis, Chirurgia Albucasum; Cauteries various. Wellcome M0006553.jpg, source 2634x4003)",
+        "license": "CC BY 4.0 (Author: Wikimedia Contributor)",
+        "sha256": "f80fc9e049fca25b0cf395abcbb31c1f66e1cd16ac5d002c96fd18ba55698f89",
+        "dhash": "90131933193b1b7a"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Albucasis, Chirurgia Albucasum. Wellcome M0004100.jpg, source 2758x4105)",
+        "license": "CC BY 4.0 (Author: Wikimedia Contributor)",
+        "sha256": "5b74d5291f28021fc311ae145217de6600bcc7fd641c0d1cafa7026baf09242f",
+        "dhash": "3b3933393d2927cb"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Albucasis blistering a patient in the hospital at Cordova. Wellcome L0015000.jpg, source 5416x3632)",
+        "license": "CC BY 4.0 (Author: w:Ernest Board)",
+        "sha256": "8559f6e9b576dec6b96a8ce042b228f9d8526f819bdce881f543b76a91a7c547",
+        "dhash": "4d55dd75959c1e9f"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Albucasis, Chirurgia Albucasum, 14th C Wellcome M0004106.jpg, source 2728x4047)",
+        "license": "CC BY 4.0 (Author: Wikimedia Contributor)",
+        "sha256": "9069d0b206e2326b413053afa9a2b951c6c0d479e4c0cb42aff7d771aece5b28",
+        "dhash": "4565757565555525"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Instruments-chirurgicaux-19e-p1030424.jpg, source 2560x1920)",
+        "license": "CC BY-SA 2.0 fr (Author: Rama)",
+        "sha256": "d8bbab08e10507e7cddc9165d99ac3f360b50763f7b85b9bf6d6b16b909cfb10",
+        "dhash": "fcdddb4f481b3149"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Albucasis, Chirurgia Albucasum; title page. Wellcome M0004097.jpg, source 2769x4022)",
+        "license": "CC BY 4.0 (Author: Wikimedia Contributor)",
+        "sha256": "66cded9b0a3462cef8a3d5a3b9a47e5d25683a9ea40e44f0755bc7c60f652e8c",
+        "dhash": "7767232327272308"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Portico - Madinat al-Zahra (3).JPG, source 3072x2048)",
+        "license": "CC BY-SA 3.0 (Author: José Luiz)",
+        "sha256": "761502d8f5cb45cf5b5355869439c4a913064b66ee19315dfcda5fbe8d713cc0",
+        "dhash": "069268c613292525"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Arabic-Pharmacological-manuscript-Iraq-13th.jpg, source 2448x3264)",
+        "license": "CC BY-SA 3.0 (Author: aziz1005)",
+        "sha256": "26d8dd534f1898a2609ee41cc2ce57bc61ac619eb94f8dba33207e853e76cda9",
+        "dhash": "c001030307032300"
+      }
+    ]
+  },
+  "al_jazari_mechanical_inventions": {
+    "updated_at": "2026-11-28T12:56:16.143566",
+    "title": "بديع الزمان الجزري: مهندس عبقري اخترع عمود الكرنك وساعات الروبوت! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "ابتكارات الجزري الميكانيكية والهيدروليكية في ديار بكر",
+      "historical_period": "أواخر القرن السادس الهجري / أوائل القرن السابع الهجري (عهد الدولة الأرتقية)",
+      "historiographical_notes": "كتاب الجزري يعد ذروة الهندسة الميكانيكية في العصور الوسطى، ويصفه مؤرخ التكنولوجيا دونالد هيل بأنه يسبق رسومات ليوناردو دافنشي بقرنين كاملين.",
+      "key_figures": [
+        "بديع الزمان أبو العز بن إسماعيل الجزري (ت. 602 هـ / 1206 م)"
+      ],
+      "primary_and_secondary_sources": [
+        "الجزري: الجامع بين العلم والعمل النافع في صناعة الحيل، تحقيق أحمد يوسف الحسن، حلب.",
+        "Donald R. Hill: The Book of Knowledge of Ingenious Mechanical Devices, Reidel Publishing."
+      ],
+      "verified_facts": [
+        "اخترع الجزري عمود الكرنك (Crankshaft) الذي يحول الحركة الدائرية إلى ترددية، وهو أساس محركات السيارات والقطارات الحديثة.",
+        "صنع ساعات مائية ميكانيكية ذاتية التشغيل وروبوتات متحركة تقدم المشروبات وتعزف الموسيقى.",
+        "وثق آلاته برسومات هندسية ملونة ومفصلة في كتابه الجامع بين العلم والعمل النافع في صناعة الحيل."
+      ],
+      "visual_disclosure": "المشاهد تعرض صفحات أصلية ملونة من مخطوطات الجزري الهندسية ونماذج ساعات ميكانيكية أصلية من متاحف الفنون التكنولوجية العالمية تحت الملكية العامة."
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:\"The Elephant Clock\", Folio from a Book of the Knowledge of Ingenious Mechanical Devices by al-Jazari MET DP234075.jpg, source 2522x3596)",
+        "license": "CC0 (Author: al-Jazari)",
+        "sha256": "e7a9d5e7db8de1298a41d94816cec3216a5a826c66e6e254ca7c82683f3f9126",
+        "dhash": "a5060e9e26361717"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Ahmed III, MS 3472 folio Water raising machine.jpg, source 888x1088)",
+        "license": "Public domain (Author: 13th century artist)",
+        "sha256": "5f17521b8a4cc961baefa9c680c61fd32cb226207fd6270c928c065a063549e1",
+        "dhash": "b62ea6b654496f6b"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Machining crankshaft.jpg, source 800x601)",
+        "license": "CC BY-SA 3.0 de (Author: HELLER)",
+        "sha256": "84a903c6f25ef1da1adbd17d4f8d9ed86f847e972315215366373f1270f117be",
+        "dhash": "9283a2ba68e6e4a4"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Al-Jazarī (d. 1206), The Musical Boat. Mamluk period, 1315.jpg, source 3601x2575)",
+        "license": "Public domain (Author: Farruq ibn Abd al-Latif (calligrapher), 13th-14th century)",
+        "sha256": "39cd2b3b478b3946857db5c06a03f2d2fb76643f9fe621dda3048f06387c20ff",
+        "dhash": "6b7b1f0b1f279646"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Elephant clock, Dubai.jpg, source 1944x2592)",
+        "license": "CC BY-SA 3.0 (Author: Jonathan Bowen)",
+        "sha256": "f9dee61c2a06f9cea46b15ea3ce6276035b1d83a0e2d83b5a75775111c5ada18",
+        "dhash": "f81c1b199d9f9e94"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Al-Jazari - The Scribe Candle Clock.jpg, source 1231x1697)",
+        "license": "Public domain (Author: Unknown artistUnknown artist)",
+        "sha256": "132c301c12a216cfe4a8bf85c3a2edd99bb9bd15b148091b6025142fcb4f8656",
+        "dhash": "b091b0715a10b190"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Diyarbakır Thematic Exhibitions in Gendarmerie Building Water raising machine by Al-Jazari in 2024 6763.jpg, source 5504x8256)",
+        "license": "CC BY-SA 4.0 (Author: Dosseman)",
+        "sha256": "9623ea9df61502ea3da580132682b12b6b44de8c37edfc91d8c60c898e1d90ea",
+        "dhash": "39390b1ba53707e2"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:ESS-32C082, Post-Medieval combination lock (FindID 286302).jpg, source 2464x1420)",
+        "license": "CC BY-SA 4.0 (Author: Colchester Museums, Kate Orr, 2010-02-05 13:15:11)",
+        "sha256": "57a430f59395b47026b8c3cbf468ed72f8923231a93ad139413f42a911691d33",
+        "dhash": "8069696a6d69692a"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Robotic Arm Polishing Guitars at Martin Guitar Factory.jpg, source 4000x6000)",
+        "license": "CC BY 4.0 (Author: Henrysz)",
+        "sha256": "55ed469b3a2ef3eea8bf5ccb119e6b219dd4be530d3692525462513e0acf66a5",
+        "dhash": "c320f4cc9ed7ebe9"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Badi' al Zaman ibn al Razzaz al Jazari - Manuscript of Automata - Google Art Project.jpg, source 2858x4001)",
+        "license": "Public domain (Author: Badi' al Zaman ibn al Razzaz al Jazari)",
+        "sha256": "d86cb208c98a81219219bd23a5d0526c89b4225badfdb0e5b9c67dc40a40c489",
+        "dhash": "c88a0c162e0e1788"
       }
     ]
   }
