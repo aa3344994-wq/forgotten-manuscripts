@@ -1,0 +1,299 @@
+{
+  "harim_battle_1164": {
+    "updated_at": "2026-11-28T09:08:26.975722",
+    "title": "معركة حارم 1164: ثلاثة أمراء في قفص واحد! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "معركة حارم بين نور الدين محمود زنكي والتحالف الصليبي (559 هـ / 1164 م)",
+      "historical_period": "منتصف القرن السادس الهجري / الثاني عشر الميلادي (عهد نور الدين محمود زنكي)",
+      "historiographical_notes": "وقعت المعركة قرب حارم شمال سوريا في صيف 1164م. تتفق المصادر الإسلامية واللاتينية على أسر قادة التحالف، وتختلف في تفاصيل أعداد القتلى؛ ويُنسب إلى نور الدين أنه أحسن معاملة الأسرى.",
+      "key_figures": [
+        "نور الدين محمود بن عماد الدين زنكي (ت. 569 هـ / 1174 م)",
+        "بوهمند الثالث أمير أنطاكية",
+        "ريمون الثالث كونت طرابلس",
+        "جوسلين الثالث كونت الرها"
+      ],
+      "primary_and_secondary_sources": [
+        "ابن الأثير: الكامل في التاريخ، حوادث سنة 559 هـ.",
+        "ابن القلانسي: ذيل تاريخ دمشق، حوادث 559 هـ.",
+        "William of Tyre: Chronicon (المصدر اللاتيني المعاصر)."
+      ],
+      "verified_facts": [
+        "جمع التحالف قوات أنطاكية وطرابلس والرها مع حاكم بيزنطي، وهُزم قرب حارم سنة 1164م.",
+        "أُسر ثلاثة من كبار أمراء الشام الصليبي وأُرسلوا إلى حلب.",
+        "سقطت حارم بعد المعركة، وأصبحت أنطاكية تحت ضغط نور الدين.",
+        "ترك نور الدين أنطاكية ولم يحاصرها، وتوجّه إلى مصر."
+      ],
+      "visual_disclosure": "المشاهد تعرض قلعة الحصن وقلعة حلب وبوابة قلعة صلاح الدين بالقاهرة، ومنمنمة حصار من مخطوط أوروبي، وصورة الأمير ريمون الأنطاكي من مخطوط، ومسكوكات نور الدين محمود، وقلعة حلب وقلعة الحصن، وبوابة قلعة صلاح الدين بالقاهرة.",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #نور_الدين_زنكي #معارك_إسلامية #وثائقي #shorts"
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Krak des Chevaliers 01.jpg, source 3044x1723)",
+        "license": "CC BY-SA 4.0 (Author: Bernard Gagnon)",
+        "sha256": "fd5ac8e0ad5b39da10a95c14816ae92defb4816709e4178f906b67b0f7b00bf1",
+        "dhash": "c0c4f9d8d8f82d48"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Nur al-Din Mahmud ibn Zengi, Halab 1146-1174 CE.jpg, source 4531x2300)",
+        "license": "CC0 (Author: American Numismatic Society)",
+        "sha256": "01a8ff5e34c5bc2f9692bd74ffd4dbcb2fa99b19a407c86c6157d2671794e9bb",
+        "dhash": "33737777f7757133"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Siege of Antioch, France, Lyon, Municipal Library, Ms 828 f. 033.jpg, source 1837x1741)",
+        "license": "Public domain (Author: AnonymousUnknown author)",
+        "sha256": "97d347f4bc5c01f7227519d87526dcc61bda912ed5d1726790bd4a2de1ead5b6",
+        "dhash": "554f563425219951"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:RaymondOfPoitiersWelcomingLouisVIIinAntioch.JPG, source 1107x988)",
+        "license": "Public domain (Author: Jean Colombe and Sebastien Marmerot.)",
+        "sha256": "5bcb45143123dfe6b7e88896281b4ca4994091a2bbf548c53c06e3e7d2d2d2b8",
+        "dhash": "da18525a4734b313"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Nur ad-Din Zangi.jpg, source 874x824)",
+        "license": "Public domain (Author: Origin: France, N. (Picardy?))",
+        "sha256": "cf4a0fd2688ac38080463aa3251ebbbed06109305f9303e7eaec8f649de9bb0f",
+        "dhash": "5d3b25256e4b0941"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Aleppo Citadel 05 - Inner gate.jpg, source 2950x2420)",
+        "license": "CC BY-SA 3.0 (Author: Bernard Gagnon)",
+        "sha256": "d9ba4215f04df909fa091ef3142175de8a6942d42ad0a39e095424687c0fcb2f",
+        "dhash": "0459d9d959d9494c"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Krak des Chevaliers landscape (cropped).jpg, source 5184x2825)",
+        "license": "CC BY 2.0 (Author: Krak_des_Chevaliers_landscape.jpg: (Ergo)\nderivative work: Nev1 (talk))",
+        "sha256": "cf57c47e45fd2c86f0e5dfddb4ff6f499136f80c2f3c0a5114e9d76ec2f08437",
+        "dhash": "60cce8bcbcdce045"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Citadel of Aleppo.jpg, source 1709x836)",
+        "license": "CC BY-SA 3.0 (Author: Memorino)",
+        "sha256": "c09fa7d6ea48bb5326cdcd12ef8f468d02629b00e05b07f2088365d8c7f2608d",
+        "dhash": "0404201697ecf0c6"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Bab al-Azab, Gate to Selah-Al-Din (Saladin) Citadel, Cairo (9808278633).jpg, source 1600x1200)",
+        "license": "CC0 (Author: Gary Todd from Xinzheng, China)",
+        "sha256": "2272e8cb8bdeceb210e85293fd011a5d9554117337afeb86bdc830f67dd7e18f",
+        "dhash": "f0f0f8c8c8c0f0f0"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Nur al-Din Mahmud 1146-1173 CE (Aleppo mint).jpg, source 1700x900)",
+        "license": "CC BY-SA 2.5 (Author: CNG)",
+        "sha256": "aee8782124d8c13b30694b3adac5618c3b65e20a09fae51148ed1f1ec9d2173f",
+        "dhash": "3333554d55553333"
+      }
+    ]
+  },
+  "istanbul_observatory_taqi_al_din": {
+    "updated_at": "2026-11-28T09:12:27.996136",
+    "title": "مرصد إسطنبول: القبة التي هُدمت بعد ثلاث سنوات! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "بناء مرصد تقي الدين في إسطنبول ثم هدمه (983-988 هـ / 1577-1580 م)",
+      "historical_period": "القرن العاشر الهجري / السادس عشر الميلادي (عهد السلطان مراد الثالث)",
+      "historiographical_notes": "بُني المرصد في منطقة طوبخانة بغلطة سنة 1577م، وأُمر بهدمه سنة 1580م. أسباب الهدم موضع نقاش بين المؤرخين: تُذكر فتوى دينية وضغط سياسي ونتائج الحرب والطاعون، ولا إجماع على سبب واحد.",
+      "key_figures": [
+        "تقي الدين محمد بن معروف (ت. 993 هـ / 1585 م)"
+      ],
+      "primary_and_secondary_sources": [
+        "تقي الدين محمد بن معروف: سدرة منتهى الأفكار في ملكوت الأفلاك (زيج فلكي، مخطوط).",
+        "تاريخ سعد الدين (تاج التواريخ): وقائع السنوات 983-988 هـ.",
+        "Sevim Tekeli: Taqi al-Din's Istanbul Observatory (دراسة حديثة في تاريخ المرصد)."
+      ],
+      "verified_facts": [
+        "تقي الدين عالم رياضيات وفلكي ومهندس، وُلد في دمشق وانتقل إلى إسطنبول وصار كبير منجمي السلطان مراد الثالث.",
+        "بُني المرصد سنة 1577م في طوبخانة بغلطة، وزُوّد بأدوات منها سدس عملاق وربع دائرة وساعات ميكانيكية.",
+        "رصد تقي الدين المذنب الذي ظهر سنة 1577م وسجّل أرصاده في زيجه.",
+        "أُمر بهدم المرصد سنة 1580م بعد نحو ثلاث سنوات من العمل."
+      ],
+      "visual_disclosure": "المشاهد تعرض صوراً تاريخية من ويكيميديا كومنز: منمنمة المرصد العثماني سنة 1577، ورسم المذنب كما رُصد فوق إسطنبول، وأدوات فلكية عثمانية، ومدينة إسطنبول في القرن السادس عشر.",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #إسطنبول #تاريخ_العلوم #وثائقي #shorts"
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Istanbul in the 16th century - right.jpg, source 2082x3088)",
+        "license": "Public domain (Author: Wikimedia Contributor)",
+        "sha256": "c68cf5e101534c42184a48c440296e6fc4015251c2548d1254e2a24b8f2ffec7",
+        "dhash": "c7dde5d9f1e7e1d5"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Taqi al din.jpg, source 1348x1965)",
+        "license": "Public domain (Author: Ala ad-Din Mansur-Shirazi)",
+        "sha256": "07fb7c2a39cb6a21a79a7f5fb2309875666de6a9503ecbc6e14ff11725335eea",
+        "dhash": "d5d24bc1a7ad9691"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Sextant TakiyüddinRasid TopkapiPalaceMuseum.jpg, source 2309x3774)",
+        "license": "Public domain (Author: From Al-âlât al rasadiya li-zij al-shahinshahiyya, by en: Taqi al-Din Muhammad i)",
+        "sha256": "5dd0a602d728eb980fe3fdd1a55ca428d0b2aecf91049baf0632595349c9e142",
+        "dhash": "93b5bded4ce55b5b"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Istambul observatory in 1577.jpg, source 2356x2029)",
+        "license": "Public domain (Author: Anonymous Ottoman artist 1577)",
+        "sha256": "fa04ee1848d1b991a7503be313621da672ac57f720cf21f28b0ad0723cc8fa30",
+        "dhash": "c2ca6a45daaaa5b5"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Rubu tahtasi modeli-Istanbul Rasathanesi2.jpg, source 2988x5312)",
+        "license": "CC BY-SA 4.0 (Author: Basak)",
+        "sha256": "45199346f1959feb3fbe414187eae5a2c949d8d3bd2eb10699691efe469a2528",
+        "dhash": "a0f4c8cac89b98b0"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:1577'de İstanbul'dan izlenen kuyruklu yıldız ve istanbul planı.png, source 676x1002)",
+        "license": "Public domain (Author: Önder, Mustafa.)",
+        "sha256": "3ce1b04eef196b113352b48fa4237f295aedb8d1789091165cc2da48d8b1598f",
+        "dhash": "989191970e4b1938"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Istanbul in the 16th century - left.jpg, source 2016x3158)",
+        "license": "Public domain (Author: Wikimedia Contributor)",
+        "sha256": "59041050ed52a9e34894d910a0c5f1e7a68e2d2bfad5514cbd99634224914312",
+        "dhash": "7e3e6e6e6e4e6e72"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Galata Tower January 2015.JPG, source 2565x5036)",
+        "license": "CC BY-SA 4.0 (Author: Martin Falbisoner)",
+        "sha256": "288cb71a1af92d28cc940242c3dab8037740ac1bd13b4f298eece0367fdc06cf",
+        "dhash": "6b4d8696d62a3577"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Ottoman Turkish - Astrolabic quadrant - Whipple Wh.6586.jpg, source 4032x3024)",
+        "license": "CC0 (Author: Marsupium)",
+        "sha256": "0309f8234b9f68d870b777d7691167f309935641f70147cddbb1483e93671440",
+        "dhash": "6566cf1333072f8e"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Ceiling of Galata Tower.jpg, source 5826x3869)",
+        "license": "CC0 (Author: Julian Lupyan)",
+        "sha256": "07fc377d8507d4f5ed27d1eb5e531684976a57a8fc4c1e09e35340aa58ca6a73",
+        "dhash": "ccccb2b0b2b0d0d1"
+      }
+    ]
+  },
+  "qarmatians_black_stone_930": {
+    "updated_at": "2026-11-28T09:15:58.671358",
+    "title": "سرقة الحجر الأسود: يوم دخل القرامطة مكة! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "هجوم القرامطة على مكة واقتلاع الحجر الأسود (317-318 هـ / 930 م) ثم إعادته سنة 339 هـ / 951 م",
+      "historical_period": "القرن الرابع الهجري / العاشر الميلادي (العصر العباسي الثاني)",
+      "historiographical_notes": "تتفق المصادر الإسلامية على اقتياد القرامطة الحجر الأسود إلى الأحساء وعلى إعادته بعد نحو اثنين وعشرين عاماً، وتختلف في أعداد القتلى وفي تفاصيل المفاوضات التي سبقت الإعادة؛ ويذكر بعض المؤرخين أن الحجر أُعيد مشظّى فجُمع في إطار من فضة.",
+      "key_figures": [
+        "أبو طاهر سليمان الجنابي (قائد القرامطة)",
+        "أبو سعيد الجنابي (مؤسس دولتهم)",
+        "المقتدر بالله ثم المطيع لله (خلفاء بني العباس)"
+      ],
+      "primary_and_secondary_sources": [
+        "ابن الأثير: الكامل في التاريخ، حوادث سنة 317 هـ.",
+        "ابن كثير: البداية والنهاية، حوادث سنة 317 هـ وسنة 339 هـ.",
+        "المسعودي: مروج الذهب ومعادن الجوهر.",
+        "Farhad Daftary: The Isma'ilis: Their History and Doctrines."
+      ],
+      "verified_facts": [
+        "قاد أبو طاهر الجنابي هجوماً على مكة في موسم الحج سنة 930 م، وقُتل عدد من الحجاج.",
+        "نُقل الحجر الأسود إلى الأحساء في شرق الجزيرة العربية وبقي عند القرامطة نحو اثنين وعشرين عاماً.",
+        "تعطّلت رحلات الحج إلى مكة في سنوات سيطرة القرامطة على الطرق.",
+        "أُعيد الحجر الأسود إلى مكة سنة 951 م."
+      ],
+      "visual_disclosure": "المشاهد تعرض صوراً تاريخية من ويكيميديا كومنز: رسم عثماني للكعبة، وخريطتين لدولة القرامطة، وصورة لمصلّين عند الحجر الأسود، وحصن تاروت، ونقشاً لخروج المحمل سنة 1861، ومسكوكة عباسية، وصفحة مخطوط عن الحج، وصورة تاريخية للكعبة حوالي 1880.",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #القرامطة #مكة #وثائقي #shorts"
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Mohammed kaaba 1315 wide.jpg, source 3072x1471)",
+        "license": "Public domain (Author: Rashid Al-Din)",
+        "sha256": "d1db837dd8fa5e480b818902ce2f441f9c3ad993b9a2eee43c62609092533e7d",
+        "dhash": "14163c8e8e9f9696"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Qarmatians 913 AD.png, source 3024x3024)",
+        "license": "CC BY-SA 4.0 (Author: BroXadal)",
+        "sha256": "bb28f3cf08b8b98d7960dcb1fe2abd32bdfe8aa2413faf37bee3dc68cf7b24f7",
+        "dhash": "2f33381696866533"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Coveting the Black Stone.jpg, source 2448x3264)",
+        "license": "CC BY 2.0 (Author: omar_chatriwala)",
+        "sha256": "8aa1d75d624ef6e621115b72e7ad6cfd95df4757441c10ef31b93fd6e236e872",
+        "dhash": "4f4b93590ccece07"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Qarmatian Republic.png, source 876x765)",
+        "license": "CC0 (Author: Dpstoksy)",
+        "sha256": "57b9ce890fac3376d77ed0f7451c3a57381a0ceae2d2a2269973319e6986231d",
+        "dhash": "183c17dbcda7c0d0"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Tarut Fort, 1950s 01.jpg, source 960x960)",
+        "license": "Public domain (Author: Unknown authorUnknown author)",
+        "sha256": "b4d340533968ec585233e5fd475f92c068a65297d2a833a193be4e2fd00e3db0",
+        "dhash": "5a26266031254e49"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Dispatching the Mahmal, or Holy Carpet, from Cairo to Mecca - ILN 1861.jpg, source 3000x2080)",
+        "license": "Public domain (Author: Unknown artistUnknown artist, after special artist correspondent, Unidentified c)",
+        "sha256": "a685c87e7644cb3f8e3e853fb6101e3d115a46b992e132573863a70d5e3cd3ef",
+        "dhash": "259b0958098b6865"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Abbasid Iraq 908 930 Shahi inspired coin.jpg, source 1061x1110)",
+        "license": "CC BY-SA 3.0 (Author: PHGCOM)",
+        "sha256": "b080726c86466cf7fcca76a9b8fb5fb1d24e3724232403520dd3e7e4d2c47a93",
+        "dhash": "ce17055d5971330f"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Khalili Collection Hajj and Arts of Pilgrimage Mss 1025 fol 18b.jpg, source 2500x3542)",
+        "license": "CC BY-SA 3.0 igo (Author: Khalili Collections)",
+        "sha256": "748abcb427519b18041065105312f9809d464b8acf0ec74a5588393c93e904e3",
+        "dhash": "36362e6636361e2e"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Perfuming the Black Stone (2025).jpg, source 3684x3781)",
+        "license": "CC BY-SA 4.0 (Author: Unknown authorUnknown author)",
+        "sha256": "dc5d6efaad3eaf191de98a7b0ee97dc0d519cbaa1ee78cbe5e3931921605e625",
+        "dhash": "8c959131358d9fcb"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Edited Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.04 The Kaaba photo by M Sadiq Bey ca. 1880-ccbysa3.0.jpg, source 3041x2513)",
+        "license": "CC BY-SA 3.0 (Author: Original Photograph: Muhammad Sadiq Bey; original uploaded media file: Khalili C)",
+        "sha256": "f65b4e246bfa2b6b43cf3062f04cf5c647a49ece6bdc1b9091e5ef0733a6e39e",
+        "dhash": "2d470f0d0f1f0f63"
+      }
+    ]
+  }
+}
