@@ -1,0 +1,45 @@
+{
+  "scheduled_slots": {
+    "2026-11-28": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "CFbSkrPSUt4",
+      "video_url": "https://youtube.com/shorts/CFbSkrPSUt4",
+      "target_date": "2026-11-28",
+      "cairo_local_schedule": "2026-11-28T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-11-28T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-11-28T17:30:00Z",
+      "privacy_status_confirmed": "scheduled_public",
+      "uploaded_manually": true,
+      "note": "Manual upload through YouTube Studio on 2026-11-28 because the YOUTUBE_TOKEN_JSON secret was invalid. Recorded here so the factory never produces this topic twice.",
+      "studio_confirmation": "Scheduled public 28 Nov 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "harim_battle_1164",
+      "duration_seconds": 47.5,
+      "aspect": "1080x1920"
+    }
+  },
+  "uploaded_topics": {
+    "harim_battle_1164": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "CFbSkrPSUt4",
+      "video_url": "https://youtube.com/shorts/CFbSkrPSUt4",
+      "target_date": "2026-11-28",
+      "cairo_local_schedule": "2026-11-28T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-11-28T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-11-28T17:30:00Z",
+      "privacy_status_confirmed": "scheduled_public",
+      "uploaded_manually": true,
+      "note": "Manual upload through YouTube Studio on 2026-11-28 because the YOUTUBE_TOKEN_JSON secret was invalid. Recorded here so the factory never produces this topic twice.",
+      "studio_confirmation": "Scheduled public 28 Nov 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "harim_battle_1164",
+      "duration_seconds": 47.5,
+      "aspect": "1080x1920"
+    }
+  },
+  "last_scheduled_date": "2026-11-28"
+}
