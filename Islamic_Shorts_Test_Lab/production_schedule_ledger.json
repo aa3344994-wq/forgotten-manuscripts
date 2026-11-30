@@ -46,16 +46,18 @@
       "target_date": "2026-11-30",
       "cairo_local_schedule": "2026-11-30T19:30:00+02:00",
       "utc_publish_at_requested": "2026-11-30T17:30:00Z",
-      "utc_publish_at_confirmed": null,
+      "utc_publish_at_confirmed": "2026-11-30T17:30:36Z",
       "privacy_status_confirmed": "scheduled_public",
       "uploaded_manually": true,
-      "note": "Manual upload through YouTube Studio on 2026-11-30 because the YOUTUBE_TOKEN_JSON secret was invalid. Confirmed in the Studio UI: scheduled public 30 Nov 2026 19:30, channel timezone GMT+0200 (Africa/Cairo). publishAt was not read back through the YouTube API.",
+      "note": "Manual upload through YouTube Studio on 2026-11-30 because the YOUTUBE_TOKEN_JSON secret was invalid. Scheduled public for 30 Nov 2026 19:30 Cairo (channel tz GMT+0200); the video appeared in the channel public feed with published 2026-11-30T17:30:36Z, confirming it went public at 19:30 Cairo. publishAt was not read back through the YouTube API.",
       "studio_confirmation": "Scheduled public 30 Nov 2026 19:30 Cairo (Africa/Cairo)",
       "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
       "youtube_account": "a7meda4raf1122@gmail.com",
       "episode_id": "qarmatians_black_stone_930",
       "duration_seconds": 47.48,
-      "aspect": "1080x1920"
+      "aspect": "1080x1920",
+      "published_confirmed_at_cairo": "2026-11-30T19:30:36+02:00",
+      "publish_confirmed_via": "channel public feed (videos.xml) entry published timestamp"
     }
   },
   "uploaded_topics": {
@@ -105,16 +107,18 @@
       "target_date": "2026-11-30",
       "cairo_local_schedule": "2026-11-30T19:30:00+02:00",
       "utc_publish_at_requested": "2026-11-30T17:30:00Z",
-      "utc_publish_at_confirmed": null,
+      "utc_publish_at_confirmed": "2026-11-30T17:30:36Z",
       "privacy_status_confirmed": "scheduled_public",
       "uploaded_manually": true,
-      "note": "Manual upload through YouTube Studio on 2026-11-30 because the YOUTUBE_TOKEN_JSON secret was invalid. Confirmed in the Studio UI: scheduled public 30 Nov 2026 19:30, channel timezone GMT+0200 (Africa/Cairo). publishAt was not read back through the YouTube API.",
+      "note": "Manual upload through YouTube Studio on 2026-11-30 because the YOUTUBE_TOKEN_JSON secret was invalid. Scheduled public for 30 Nov 2026 19:30 Cairo (channel tz GMT+0200); the video appeared in the channel public feed with published 2026-11-30T17:30:36Z, confirming it went public at 19:30 Cairo. publishAt was not read back through the YouTube API.",
       "studio_confirmation": "Scheduled public 30 Nov 2026 19:30 Cairo (Africa/Cairo)",
       "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
       "youtube_account": "a7meda4raf1122@gmail.com",
       "episode_id": "qarmatians_black_stone_930",
       "duration_seconds": 47.48,
-      "aspect": "1080x1920"
+      "aspect": "1080x1920",
+      "published_confirmed_at_cairo": "2026-11-30T19:30:36+02:00",
+      "publish_confirmed_via": "channel public feed (videos.xml) entry published timestamp"
     }
   },
   "last_scheduled_date": "2026-11-30"
