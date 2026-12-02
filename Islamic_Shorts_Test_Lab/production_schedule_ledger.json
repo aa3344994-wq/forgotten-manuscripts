@@ -79,6 +79,25 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-01T19:30:29+02:00",
       "publish_confirmed_via": "channel public feed (videos.xml) entry published timestamp"
+    },
+    "2026-12-02": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "IXmFj7Ehuo4",
+      "video_url": "https://youtube.com/shorts/IXmFj7Ehuo4",
+      "target_date": "2026-12-02",
+      "cairo_local_schedule": "2026-12-02T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-02T17:30:00Z",
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "scheduled_public",
+      "uploaded_manually": true,
+      "note": "Manual upload through YouTube Studio on 2026-12-02 because the YOUTUBE_TOKEN_JSON secret was invalid. Studio confirmation dialog: scheduled public 2 Dec 2026 19:30 (channel tz GMT+0200). Publish not yet confirmed via the public feed. publishAt was not read back through the YouTube API.",
+      "studio_confirmation": "Scheduled public 2 Dec 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "al_jazari_mechanical_inventions",
+      "duration_seconds": 47.87,
+      "aspect": "1080x1920"
     }
   },
   "uploaded_topics": {
@@ -161,6 +180,25 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-01T19:30:29+02:00",
       "publish_confirmed_via": "channel public feed (videos.xml) entry published timestamp"
+    },
+    "al_jazari_mechanical_inventions": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "IXmFj7Ehuo4",
+      "video_url": "https://youtube.com/shorts/IXmFj7Ehuo4",
+      "target_date": "2026-12-02",
+      "cairo_local_schedule": "2026-12-02T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-02T17:30:00Z",
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "scheduled_public",
+      "uploaded_manually": true,
+      "note": "Manual upload through YouTube Studio on 2026-12-02 because the YOUTUBE_TOKEN_JSON secret was invalid. Studio confirmation dialog: scheduled public 2 Dec 2026 19:30 (channel tz GMT+0200). Publish not yet confirmed via the public feed. publishAt was not read back through the YouTube API.",
+      "studio_confirmation": "Scheduled public 2 Dec 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "al_jazari_mechanical_inventions",
+      "duration_seconds": 47.87,
+      "aspect": "1080x1920"
     }
   },
   "last_scheduled_date": "2026-12-01"
