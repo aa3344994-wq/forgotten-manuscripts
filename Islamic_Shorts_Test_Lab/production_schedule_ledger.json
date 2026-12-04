@@ -117,6 +117,27 @@
       "episode_id": "ibn_fadlan_volga_vikings_921",
       "duration_seconds": 49.51,
       "aspect": "1080x1920"
+    },
+    "2026-12-04": {
+      "uploaded": true,
+      "verified": false,
+      "video_id": "7luO5aDYk1s",
+      "video_url": "https://youtube.com/shorts/7luO5aDYk1s",
+      "target_date": "2026-12-04",
+      "cairo_local_schedule": "2026-12-04T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-04T17:30:00Z",
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "scheduled_public",
+      "uploaded_manually": true,
+      "note": "Manual upload through YouTube Studio on 2026-12-04 because the YOUTUBE_TOKEN_JSON secret was invalid. Studio: scheduled public 4 Dec 2026 7:30 م (channel tz GMT+0200); the content list row shows مُجدوَل 04/12/2026 after ضبط الجدول الزمني. Public publish to be confirmed via the public feed at 17:30Z. publishAt was not read back through the YouTube API. Voice: Achird (Gemini), 7 clips. Hashtags verified in title and description before scheduling. QA passed at 2160x3840, 49.49s; one clip re-rendered after a truncated clip failed the black-frame check.",
+      "studio_confirmation": "Scheduled public 4 Dec 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "ibn_al_nafis_pulmonary_circulation",
+      "title": "ابن النفيس: من اكتشف الدورة الرئوية قبل هارفي بثلاثة قرون؟ #مخطوطات_منسية #shorts",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #ابن_النفيس #الطب_الإسلامي #وثائقي #shorts",
+      "duration_seconds": 49.49,
+      "aspect": "1080x1920"
     }
   },
   "uploaded_topics": {
@@ -237,7 +258,28 @@
       "episode_id": "ibn_fadlan_volga_vikings_921",
       "duration_seconds": 49.51,
       "aspect": "1080x1920"
+    },
+    "ibn_al_nafis_pulmonary_circulation": {
+      "uploaded": true,
+      "verified": false,
+      "video_id": "7luO5aDYk1s",
+      "video_url": "https://youtube.com/shorts/7luO5aDYk1s",
+      "target_date": "2026-12-04",
+      "cairo_local_schedule": "2026-12-04T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-04T17:30:00Z",
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "scheduled_public",
+      "uploaded_manually": true,
+      "note": "Manual upload through YouTube Studio on 2026-12-04 because the YOUTUBE_TOKEN_JSON secret was invalid. Studio: scheduled public 4 Dec 2026 7:30 م (channel tz GMT+0200); the content list row shows مُجدوَل 04/12/2026 after ضبط الجدول الزمني. Public publish to be confirmed via the public feed at 17:30Z. publishAt was not read back through the YouTube API. Voice: Achird (Gemini), 7 clips. Hashtags verified in title and description before scheduling. QA passed at 2160x3840, 49.49s; one clip re-rendered after a truncated clip failed the black-frame check.",
+      "studio_confirmation": "Scheduled public 4 Dec 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "ibn_al_nafis_pulmonary_circulation",
+      "title": "ابن النفيس: من اكتشف الدورة الرئوية قبل هارفي بثلاثة قرون؟ #مخطوطات_منسية #shorts",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #ابن_النفيس #الطب_الإسلامي #وثائقي #shorts",
+      "duration_seconds": 49.49,
+      "aspect": "1080x1920"
     }
   },
-  "last_scheduled_date": "2026-12-03"
+  "last_scheduled_date": "2026-12-04"
 }
