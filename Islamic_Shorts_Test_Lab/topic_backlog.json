@@ -441,6 +441,62 @@
         "Kairouan"
       ],
       "status": "topic_vetted_images_pending"
+    },
+    {
+      "topic_id": "ibn_al_haytham_book_of_optics",
+      "title": "ابن الهيثم: الرجل الذي فسّر كيف نرى قبل ألف عام! #مخطوطات_منسية #shorts",
+      "event_name": "تأليف ابن الهيثم كتاب المناظر (نحو 1011-1021م)",
+      "historical_period": "القرن الخامس الهجري / الحادي عشر الميلادي (القاهرة الفاطمية)",
+      "key_figures": [
+        "الحسن بن الهيثم (نحو 965-1040م)"
+      ],
+      "verified_facts": [
+        "وُلد ابن الهيثم في البصرة نحو 965م وعاش وعمل في القاهرة وتوفي نحو 1040م.",
+        "ألّف كتاب المناظر في سبع مقالات ورفض فيه نظرية خروج شعاع من العين وقال إن الرؤية تحدث بدخول الضوء إلى العين.",
+        "درس الغرفة المظلمة (الكاميرا أوبسكورا) وانكسار الضوء وانعكاسه تجريبياً.",
+        "تُرجم الكتاب إلى اللاتينية باسم De aspectibus وأثّر في علماء أوروبا لاحقاً."
+      ],
+      "historiographical_notes": "رواية تأليف الكتاب أثناء الإقامة الجبرية في القاهرة تقليدية ومتأخرة؛ يُصاغ الفيديو بصيغة 'تذكر الروايات'. يجب التحقق من التواريخ قبل الإنتاج.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+        "https://en.wikipedia.org/wiki/Book_of_Optics"
+      ],
+      "hook_first_2s": "قبل ألف سنة كان الناس يظنون أن العين تُطلق شعاعاً، فجاء رجل في القاهرة وأثبت العكس.",
+      "commons_search_terms": [
+        "Book of Optics manuscript",
+        "Ibn al-Haytham",
+        "Camera obscura diagram",
+        "Fatimid Cairo"
+      ],
+      "status": "topic_vetted_images_pending"
+    },
+    {
+      "topic_id": "mariam_al_ijliya_astrolabe_aleppo",
+      "title": "مريم الأسطرلابي: صانعة الأسطرلاب التي عملت في بلاط حلب! #مخطوطات_منسية #shorts",
+      "event_name": "مريم العجلية الأسطرلابية صانعة الأسطرلابات في حلب (القرن الرابع الهجري / العاشر الميلادي)",
+      "historical_period": "القرن الرابع الهجري / العاشر الميلادي (حلب في عهد سيف الدولة الحمداني)",
+      "key_figures": [
+        "مريم العجلية الأسطرلابية",
+        "سيف الدولة الحمداني"
+      ],
+      "verified_facts": [
+        "كانت مريم العجلية صانعة أسطرلابات في حلب في القرن العاشر الميلادي.",
+        "تذكر المصادر أنها عملت في بلاط سيف الدولة الحمداني (حكم 944-967م).",
+        "الأسطرلاب جهاز لقياس ارتفاع الأجرام وتحديد الوقت والقبلة، وكان أداة ملاحية وفلكية أساسية."
+      ],
+      "historiographical_notes": "المعلومات عنها قليلة وتأتي من الفهرست لابن النديم وإشارات متأخرة؛ يجب التحقق من التفاصيل قبل الإنتاج ولا تُضاف تفاصيل غير مؤكدة.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mariam_al-Astrulabi",
+        "https://en.wikipedia.org/wiki/Astrolabe"
+      ],
+      "hook_first_2s": "في حلب قبل ألف عام، كانت امرأة تصنع أجهزة تحدد الوقت والقبلة بالنجوم.",
+      "commons_search_terms": [
+        "Astrolabe Islamic",
+        "Aleppo Citadel",
+        "Sayf al-Dawla",
+        "Astrolabe manuscript"
+      ],
+      "status": "topic_vetted_images_pending"
     }
   ]
 }
