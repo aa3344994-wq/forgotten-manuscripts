@@ -140,6 +140,27 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-04T19:30:07+02:00",
       "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-04 19:34 Cairo"
+    },
+    "2026-12-05": {
+      "uploaded": true,
+      "verified": false,
+      "video_id": "AcjpPAPaxs0",
+      "video_url": "https://youtube.com/shorts/AcjpPAPaxs0",
+      "target_date": "2026-12-05",
+      "cairo_local_schedule": "2026-12-05T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-05T17:30:00Z",
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "public",
+      "uploaded_manually": true,
+      "note": "Manual upload via Studio (config-b) 2026-12-05. Voice: Achird (Gemini), 7 clips from Main. QA passed 2160x3840, 49.53s. Two scene images replaced after visual check showed wrong files. Hashtags verified in description (10 unique incl. #short #viral #fyp) and title. Public publish to be confirmed via feed at 17:30Z.",
+      "studio_confirmation": "Scheduled public 5 Dec 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "piri_reis_map_1513",
+      "title": "خريطة بيري ريس: الخريطة العثمانية التي ضمّت أثر خريطة كولومبس! #مخطوطات_منسية #shorts",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #بيري_ريس #الدولة_العثمانية #خرائط_تاريخية #وثائقي #short #shorts #viral #fyp",
+      "duration_seconds": 49.53,
+      "aspect": "1080x1920"
     }
   },
   "uploaded_topics": {
@@ -283,7 +304,28 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-04T19:30:07+02:00",
       "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-04 19:34 Cairo"
+    },
+    "piri_reis_map_1513": {
+      "uploaded": true,
+      "verified": false,
+      "video_id": "AcjpPAPaxs0",
+      "video_url": "https://youtube.com/shorts/AcjpPAPaxs0",
+      "target_date": "2026-12-05",
+      "cairo_local_schedule": "2026-12-05T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-05T17:30:00Z",
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "public",
+      "uploaded_manually": true,
+      "note": "Manual upload via Studio (config-b) 2026-12-05. Voice: Achird (Gemini), 7 clips from Main. QA passed 2160x3840, 49.53s. Two scene images replaced after visual check showed wrong files. Hashtags verified in description (10 unique incl. #short #viral #fyp) and title. Public publish to be confirmed via feed at 17:30Z.",
+      "studio_confirmation": "Scheduled public 5 Dec 2026 19:30 Cairo (Africa/Cairo)",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "piri_reis_map_1513",
+      "title": "خريطة بيري ريس: الخريطة العثمانية التي ضمّت أثر خريطة كولومبس! #مخطوطات_منسية #shorts",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #بيري_ريس #الدولة_العثمانية #خرائط_تاريخية #وثائقي #short #shorts #viral #fyp",
+      "duration_seconds": 49.53,
+      "aspect": "1080x1920"
     }
   },
-  "last_scheduled_date": "2026-12-04"
+  "last_scheduled_date": "2026-12-05"
 }
