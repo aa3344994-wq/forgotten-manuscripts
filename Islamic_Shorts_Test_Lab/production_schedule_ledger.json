@@ -163,6 +163,29 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-05T19:30:37+02:00",
       "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-05 19:34 Cairo"
+    },
+    "2026-12-06": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "Jg8RA2uH5SA",
+      "video_url": "https://youtube.com/shorts/Jg8RA2uH5SA",
+      "target_date": "2026-12-06",
+      "cairo_local_schedule": "2026-12-06T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-06T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-06T17:30:20Z",
+      "privacy_status_confirmed": "public",
+      "uploaded_manually": true,
+      "note": "Manual upload via Studio (config-b) 2026-12-06. Voice: Achird (Gemini), 7 clips from Main. QA passed 2160x3840, 49.51s. Scene 5 image cropped to remove a colour-calibration strip before final render. Style: channel's documented-manuscripts format; the v15 cartoon method starts 2026-12-07 per Main. Hashtags 7 topic + #short #viral #fyp, verified twice in the saved description.",
+      "studio_confirmation": "Scheduled public 6 Dec 2026 19:30 Cairo (Africa/Cairo); Studio dialog confirmed",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "battle_of_talas_751_paper",
+      "title": "معركة طلاس: الأسرى الذين حملوا سر الورق إلى العالم! #مخطوطات_منسية #shorts",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #معركة_طلاس #الدولة_العباسية #صناعة_الورق #تاريخ_الحضارة #وثائقي #short #viral #fyp",
+      "duration_seconds": 49.51,
+      "aspect": "1080x1920",
+      "published_confirmed_at_cairo": "2026-12-06T19:30:20+02:00",
+      "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-06 19:34 Cairo"
     }
   },
   "uploaded_topics": {
@@ -329,7 +352,30 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-05T19:30:37+02:00",
       "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-05 19:34 Cairo"
+    },
+    "battle_of_talas_751_paper": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "Jg8RA2uH5SA",
+      "video_url": "https://youtube.com/shorts/Jg8RA2uH5SA",
+      "target_date": "2026-12-06",
+      "cairo_local_schedule": "2026-12-06T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-06T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-06T17:30:20Z",
+      "privacy_status_confirmed": "public",
+      "uploaded_manually": true,
+      "note": "Manual upload via Studio (config-b) 2026-12-06. Voice: Achird (Gemini), 7 clips from Main. QA passed 2160x3840, 49.51s. Scene 5 image cropped to remove a colour-calibration strip before final render. Style: channel's documented-manuscripts format; the v15 cartoon method starts 2026-12-07 per Main. Hashtags 7 topic + #short #viral #fyp, verified twice in the saved description.",
+      "studio_confirmation": "Scheduled public 6 Dec 2026 19:30 Cairo (Africa/Cairo); Studio dialog confirmed",
+      "channel": "Forgotten Manuscripts (UC7ctxl4-1GljPO2CxA7SuLg)",
+      "youtube_account": "a7meda4raf1122@gmail.com",
+      "episode_id": "battle_of_talas_751_paper",
+      "title": "معركة طلاس: الأسرى الذين حملوا سر الورق إلى العالم! #مخطوطات_منسية #shorts",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #معركة_طلاس #الدولة_العباسية #صناعة_الورق #تاريخ_الحضارة #وثائقي #short #viral #fyp",
+      "duration_seconds": 49.51,
+      "aspect": "1080x1920",
+      "published_confirmed_at_cairo": "2026-12-06T19:30:20+02:00",
+      "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-06 19:34 Cairo"
     }
   },
-  "last_scheduled_date": "2026-12-05"
+  "last_scheduled_date": "2026-12-06"
 }
