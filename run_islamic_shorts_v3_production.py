@@ -116,7 +116,402 @@ FORBIDDEN_TITLE_SUBSTRINGS = [
 # =========================================================================================
 # 2. قاعدة البيانات التاريخية الموثقة بالمصادر (Documented Historical Encyclopedia DB)
 # =========================================================================================
-DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lost_library_v3',
+DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any],
+ {'topic_id': 'sagrajas_zallaqa_1086',
+ 'legacy_id': 'sagrajas_zallaqa',
+ 'title': 'معركة الزلاقة 1086: كيف أوقف المرابطون زحف ألفونسو السادس؟ #التاريخ_الإسلامي #shorts',
+ 'historical_metadata': {'event_name': 'معركة الزلاقة (الساجراس) بين المرابطين وملوك الطوائف من جهة وألفونسو '
+                                       'السادس ملك قشتالة وليون من جهة أخرى',
+                         'historical_period': 'القرن الخامس الهجري / الحادي عشر الميلادي (12 رجب 479 هـ / 23 '
+                                              'أكتوبر 1086 م)',
+                         'key_figures': ['يوسف بن تاشفين أمير المرابطين (ت. 500 هـ / 1106 م)',
+                                         'المعتمد بن عباد صاحب إشبيلية (ت. 488 هـ / 1095 م)',
+                                         'ألفونسو السادس ملك قشتالة وليون (ت. 1109 م)',
+                                         'سير بن أبي بكر القائد المرابطي'],
+                         'verified_facts': ['سقطت طليطلة في يد ألفونسو السادس سنة 478 هـ / 1085 م، فطلب ملوك '
+                                            'الطوائف النجدة من أمير المرابطين يوسف بن تاشفين.',
+                                            'عبر يوسف بن تاشفين البحر إلى الأندلس سنة 479 هـ / 1086 م على رأس '
+                                            'جيشه، والتقى بملوك الطوائف قرب الجزيرة الخضراء ثم ساروا جميعاً '
+                                            'نحو بطليوس.',
+                                            'وقعت المعركة في 12 رجب 479 هـ / 23 أكتوبر 1086 م قرب بطليوس، '
+                                            'وسُمّيت الزلاقة لزلقة الخيل في الدماء على أرض المعركة.',
+                                            'صمد قلب الجيش المرابطي بقيادة يوسف بن تاشفين أمام هجوم ألفونسو، '
+                                            'ثم التفّت ميمنة المرابطين بقيادة سير بن أبي بكر حول جيش قشتالة '
+                                            'وأُخذ معسكره.',
+                                            'نجا ألفونسو السادس بجرح بالغ في فخذه مع نفر قليل من فرسانه، وعاد '
+                                            'يوسف بن تاشفين إلى المغرب بعد المعركة ثم عاد إلى الأندلس لاحقاً '
+                                            'سنة 483 هـ / 1090 م.'],
+                         'historiographical_notes': 'تتفق المصادر الإسلامية (ابن عذاري وابن أبي زرع والحلل '
+                                                    'الموشية) والمصادر القشتالية (Historia Silense وChronicon '
+                                                    'Mundi) على وقوع المعركة وهزيمة جيش ألفونسو، وتختلف في '
+                                                    'تقدير أعداد المقاتلين اختلافاً كبيراً، لذلك تُعرض الأرقام '
+                                                    'في الحلقة على أنها تقديرات لا حقائق قطعية.',
+                         'primary_and_secondary_sources': ['ابن عذاري المراكشي (ت. بعد 712 هـ): البيان المغرب '
+                                                           'في أخبار الأندلس والمغرب، تحقيق كولان وليفي '
+                                                           'بروفنسال، بيروت.',
+                                                           'ابن أبي زرع الفاسي (ت. نحو 741 هـ): الأنيس المطرب '
+                                                           'بروض القرطاس في أخبار المغرب.',
+                                                           'مجهول المؤلف: الحلل الموشية في ذكر الأخبار '
+                                                           'المراكشية، تحقيق سهيل زكار.',
+                                                           'Historia Silense (تاريخ سيلنس، القرن الثاني عشر '
+                                                           'الميلادي): الفصل الخاص بمعركة الزلاقة.'],
+                         'visual_disclosure': 'المشاهد البصرية تعرض صوراً فوتوغرافية للمعالم الباقية (أسوار '
+                                              'بطليوس، قنطرة المرية، جامع إشبيلية وبرجها، قلعة الجزيرة '
+                                              'الخضراء) وصفحات مخطوطات عربية محفوظة في المتاحف، إضافة إلى '
+                                              'لوحات ومخطوطات من الملكية العامة.'},
+ 'scenes': [{'scene_num': 1,
+             'shot_type': 'لقطة واسعة لأسوار طليطلة القديمة (Wide Establishing Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'في سنة ثمان وسبعين وأربعمئة للهجرة، سقطت طليطلة في يد ألفونسو السادس، وارتجفت '
+                                'الأندلس كلها.',
+             'caption_chunks': ['في سنة ٤٧٨ هـ (١٠٨٥ م):',
+                                'سقطت طليطلة في يد ألفونسو السادس',
+                                'وارتجفت الأندلس كلها!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Toledo Alcazar walls Spain', 'Puerta de Bisagra Toledo']},
+            {'scene_num': 2,
+             'shot_type': 'لقطة قريبة لصفحة مخطوطة عربية قديمة (Manuscript Close-Up)',
+             'is_night_scene': False,
+             'arabic_sentence': 'فكتب المعتمد بن عباد صاحب إشبيلية إلى أمير المرابطين يوسف بن تاشفين يستنجد '
+                                'به.',
+             'caption_chunks': ['فكتب المعتمد بن عباد صاحب إشبيلية',
+                                'إلى أمير المرابطين يوسف بن تاشفين',
+                                'يستنجد به ضد قشتالة!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Arabic manuscript page Andalus', 'Al-Mutamid ibn Abbad manuscript']},
+            {'scene_num': 3,
+             'shot_type': 'لقطة بحرية لمضيق جبل طارق (Sea Crossing Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وعبر يوسف بن تاشفين البحر بجيشه المرابطي إلى الأندلس، والتقى بملوك الطوائف '
+                                'قرب الجزيرة الخضراء.',
+             'caption_chunks': ['وعبر يوسف بن تاشفين البحر',
+                                'بجيشه المرابطي إلى الأندلس',
+                                'والتقى بملوك الطوائف!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Strait of Gibraltar view', 'Algeciras bay Spain']},
+            {'scene_num': 4,
+             'shot_type': 'لقطة واسعة لسهل قرب بطليوس (Wide Plain Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وسار الجيش المشترك نحو بطليوس، وعاد ألفونسو مسرعاً من حملته ليوقفهم.',
+             'caption_chunks': ['وسار الجيش المشترك نحو بطليوس', 'وعاد ألفونسو السادس مسرعاً', 'ليوقف زحفهم!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Badajoz Spain landscape', 'Guadiana river Badajoz']},
+            {'scene_num': 5,
+             'shot_type': 'لقطة جوية لساحة معركة مفتوحة (Aerial Battlefield Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وفي الثاني عشر من رجب سنة تسع وسبعين وأربعمئة، اصطدم الجيشان في سهل الزلاقة.',
+             'caption_chunks': ['في ١٢ رجب ٤٧٩ هـ (٢٣ أكتوبر ١٠٨٦ م):',
+                                'اصطدم الجيشان في سهل الزلاقة',
+                                'قرب بطليوس!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['medieval battlefield plain Spain', 'medieval cavalry charge illustration']},
+            {'scene_num': 6,
+             'shot_type': 'لقطة قريبة لفرسان في معركة (Cavalry Charge Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وفي البداية كسر هجوم ألفونسو العنيف ميمنة الجيش الأندلسي.',
+             'caption_chunks': ['وفي البداية كسر هجوم ألفونسو',
+                                'ميمنة الجيش الأندلسي',
+                                'وأصابها باضطراب شديد!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['medieval knights battle painting', 'Battle of Sagrajas illustration']},
+            {'scene_num': 7,
+             'shot_type': 'لقطة متوسطة لكتيبة مشاة صامدة (Infantry Formation Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'لكن قلب الجيش المرابطي بقيادة يوسف بن تاشفين ثبت كالجبل ولم يتراجع.',
+             'caption_chunks': ['لكن قلب الجيش المرابطي', 'بقيادة يوسف بن تاشفين', 'ثبت كالجبل ولم يتراجع!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Almoravid army illustration', 'medieval infantry shield wall painting']},
+            {'scene_num': 8,
+             'shot_type': 'لقطة واسعة لهجوم التفافي على المعسكر (Flanking Attack Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ثم التفّت ميمنة المرابطين بقيادة سير بن أبي بكر حول جيش قشتالة وسقط معسكره في '
+                                'أيديهم.',
+             'caption_chunks': ['ثم التفّت ميمنة المرابطين',
+                                'بقيادة سير بن أبي بكر حول الجيش',
+                                'وسقط معسكر قشتالة في أيديهم!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['medieval camp tents battle', 'cavalry flanking attack painting']},
+            {'scene_num': 9,
+             'shot_type': 'لقطة قريبة لسيف قديم ودرع على أرض المعركة (Aftermath Detail Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ونجا ألفونسو السادس بجرح بالغ في فخذه مع نفر قليل، وسُمّيت المعركة الزلاقة '
+                                'لزلقة الخيل في الدماء.',
+             'caption_chunks': ['ونجا ألفونسو بجرح بالغ في فخذه',
+                                'مع نفر قليل من فرسانه',
+                                'وسُمّيت الزلاقة لزلقة الخيل في الدماء!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['medieval sword shield museum', 'historic battlefield artifacts']},
+            {'scene_num': 10,
+             'shot_type': 'لقطة ختامية لبرج إشبيلية الذهبي وقت الغروب (Finale Sunset Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وهكذا أوقفت الزلاقة زحف قشتالة سنوات، وبدأ عصر المرابطين في الأندلس. اشترك '
+                                'الآن.',
+             'caption_chunks': ['وهكذا أوقفت الزلاقة زحف قشتالة',
+                                'وبدأ عصر المرابطين في الأندلس!',
+                                'اشترك الآن لمزيد من التاريخ الموثق!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Torre del Oro Seville sunset', 'Giralda Seville tower']}]},
+ {'topic_id': 'fatima_al_fihri_qarawiyyin_859',
+ 'legacy_id': 'fatima_al_fihri_qarawiyyin',
+ 'title': 'فاطمة الفهرية وجامع القرويين: امرأة أسست أقدم جامعة في العالم؟ #التاريخ_الإسلامي #shorts',
+ 'historical_metadata': {'event_name': 'تأسيس جامع القرويين في فاس على يد فاطمة بنت محمد الفهرية سنة 245 هـ / '
+                                       '859 م',
+                         'historical_period': 'القرن الثالث الهجري / التاسع الميلادي (عهد الدولة الإدريسية في '
+                                              'المغرب)',
+                         'key_figures': ['فاطمة بنت محمد الفهرية (القرن الثالث الهجري)',
+                                         'مريم بنت محمد الفهرية أختها (مؤسسة جامع الأندلسيين)',
+                                         'الإدريسيان: يحيى بن محمد بن إدريس وعلي بن محمد بن إدريس'],
+                         'verified_facts': ['قدمت أسرة الفهرية من القيروان إلى فاس في القرن الثالث الهجري، '
+                                            'وكان أبوها محمد بن عبد الله تاجراً موسراً.',
+                                            'توفّي أبوها وترك لها ولأختها مريم مالاً، فوقفت فاطمة مالها على '
+                                            'بناء جامع القرويين سنة 245 هـ / 859 م، ووقفت مريم مالها على بناء '
+                                            'جامع الأندلسيين في العام نفسه.',
+                                            'ذكر المؤرخون المتأخرون أن فاطمة صامت طوال مدة البناء وأشرفت عليه '
+                                            'بنفسها.',
+                                            'تحوّل جامع القرويين إلى مركز تعليمي كبير في الغرب الإسلامي، دُرّس '
+                                            'فيه الفقه المالكي واللغة والرياضيات والفلك والطب، وارتبطت به '
+                                            'مكتبة عريقة.',
+                                            'يعد جامع القرويين من أقدم المؤسسات التعليمية التي ما زالت قائمة '
+                                            'في العالم، وقد أعيد ترميم مكتبته وافتتاحها سنة 2016 م.'],
+                         'historiographical_notes': 'الأساس التاريخي الموثق هو وقف فاطمة الفهرية مالها على '
+                                                    'بناء الجامع سنة 245 هـ كما يذكره ابن أبي زرع. أما تفاصيل '
+                                                    'صيامها وإشرافها اليومي على البناء فمصدرها الأصلي مؤرخ '
+                                                    'متأخر هو الجزنائي في «زهرة الآس» (القرن الثامن الهجري)، '
+                                                    'وتُعرض في الحلقة على أنها رواية متأخرة لا خبر معاصر.',
+                         'primary_and_secondary_sources': ['ابن أبي زرع الفاسي (ت. نحو 741 هـ): الأنيس المطرب '
+                                                           'بروض القرطاس في أخبار المغرب، الرباط.',
+                                                           'علي الجزنائي (ت. بعد 726 هـ): زهرة الآس في بناء '
+                                                           'مدينة فاس، تحقيق عبد الوهاب بن منصور، الرباط.',
+                                                           'محمد بن عباد الرندي؟ (لا)؛ انظر: عبد الهادي '
+                                                           'التازي: جامع القرويين، بيروت 1972.',
+                                                           'اليونسكو ومكتبة القرويين: تقارير ترميم المكتبة '
+                                                           'وافتتاحها سنة 2016 م.'],
+                         'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية لجامع القرويين ومئذنته وصحنه '
+                                              'ومكتبته في فاس، وصفحات مخطوطات فقهية مالكية من المجموعات '
+                                              'المفتوحة، دون أي تمثيل تخيلي لشخصية فاطمة الفهرية.'},
+ 'scenes': [{'scene_num': 1,
+             'shot_type': 'لقطة واسعة لمدينة فاس القديمة (Wide Establishing Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'في قلب مدينة فاس القديمة، يقف جامع القرويين شاهداً على قصة امرأة غيّرت تاريخ '
+                                'العلم.',
+             'caption_chunks': ['في قلب مدينة فاس القديمة:',
+                                'يقف جامع القرويين شاهداً',
+                                'على قصة امرأة غيّرت تاريخ العلم!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Fes el Bali medina view', 'Qarawiyyin mosque Fes']},
+            {'scene_num': 2,
+             'shot_type': 'لقطة قريبة لصفحة مخطوطة (Manuscript Detail Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'قدمت أسرة الفهرية من القيروان إلى فاس، وكان أبوها محمد بن عبد الله تاجراً '
+                                'موسراً.',
+             'caption_chunks': ['قدمت أسرة الفهرية من القيروان', 'إلى مدينة فاس', 'وكان أبوها تاجراً موسراً!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Kairouan Great Mosque Tunisia', 'Arabic manuscript page Maghreb']},
+            {'scene_num': 3,
+             'shot_type': 'لقطة معمارية لباب جامع قديم (Architectural Door Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وتوفّي أبوها وترك لها ولأختها مريم مالاً وفيراً، فقررت فاطمة أن توقفه على '
+                                'بناء جامع.',
+             'caption_chunks': ['وتوفّي أبوها وترك لها ولأختها مريم مالاً',
+                                'فقررت فاطمة أن توقف مالها',
+                                'على بناء جامع لله!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['carved wooden door mosque Morocco', 'Fes medina ancient door']},
+            {'scene_num': 4,
+             'shot_type': 'لقطة واسعة لبناء قيد الإنشاء (Construction Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وفي سنة خمس وأربعين ومئتين للهجرة، بدأ بناء جامع القرويين، وبدأت معه حكاية '
+                                'مدينة من العلم.',
+             'caption_chunks': ['في سنة ٢٤٥ هـ (٨٥٩ م):',
+                                'بدأ بناء جامع القرويين',
+                                'وبدأت حكاية مدينة من العلم!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['mosque construction illustration', 'medieval stone masonry wall']},
+            {'scene_num': 5,
+             'shot_type': 'لقطة متوسطة لعمال بناء بالحجر (Masonry Work Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وتذكر رواية متأخرة أن فاطمة صامت طوال مدة البناء وأشرفت عليه بنفسها.',
+             'caption_chunks': ['وتذكر رواية متأخرة:', 'أن فاطمة صامت طوال البناء', 'وأشرفت عليه بنفسها!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['stone masonry workers historic', 'medieval building site illustration']},
+            {'scene_num': 6,
+             'shot_type': 'لقطة واسعة لصحن الجامع وأقواسه (Courtyard Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ووقفت أختها مريم مالها في العام نفسه على بناء جامع الأندلسيين، فصار لفاس '
+                                'جامعان في عام واحد.',
+             'caption_chunks': ['ووقفت أختها مريم مالها',
+                                'على بناء جامع الأندلسيين',
+                                'فصار لفاس جامعان في عام واحد!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Qarawiyyin courtyard Fes', 'Andalusiyyin mosque Fes']},
+            {'scene_num': 7,
+             'shot_type': 'لقطة لمئذنة الجامع المربعة (Minaret Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وتحول القرويين إلى مركز تعليمي كبير في الغرب الإسلامي، يُدرّس فيه الفقه '
+                                'واللغة والرياضيات والفلك.',
+             'caption_chunks': ['وتحول القرويين إلى مركز تعليمي كبير',
+                                'يُدرّس فيه الفقه واللغة',
+                                'والرياضيات والفلك!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Qarawiyyin minaret Fes', 'Kairaouine mosque minaret']},
+            {'scene_num': 8,
+             'shot_type': 'لقطة قريبة لكتب ومخطوطات في مكتبة (Library Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وارتبطت بالجامع مكتبة عريقة حافظت على مخطوطات نادرة قروناً طويلة.',
+             'caption_chunks': ['وارتبطت بالجامع مكتبة عريقة', 'حافظت على مخطوطات نادرة', 'قروناً طويلة!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Qarawiyyin library interior', 'old library arabic manuscripts shelves']},
+            {'scene_num': 9,
+             'shot_type': 'لقطة لمخطوطة فقهية مذهبة (Illuminated Manuscript Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ويعد القرويين من أقدم المؤسسات التعليمية التي ما زالت قائمة في العالم حتى '
+                                'اليوم.',
+             'caption_chunks': ['ويعد جامع القرويين',
+                                'من أقدم المؤسسات التعليمية',
+                                'التي ما زالت قائمة حتى اليوم!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['illuminated Quran manuscript page', 'Maliki fiqh manuscript']},
+            {'scene_num': 10,
+             'shot_type': 'لقطة ختامية لمدينة فاس عند الغروب (Finale Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ومن وقف امرأة واحدة خرج قرون من العلماء. اشترك الآن لمزيد من التاريخ الموثق.',
+             'caption_chunks': ['ومن وقف امرأة واحدة',
+                                'خرج قرون من العلماء!',
+                                'اشترك الآن لمزيد من التاريخ الموثق!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Fes Morocco sunset panorama', 'Fes medina rooftops']}]},
+ {'topic_id': 'al_biruni_earth_radius_nandana',
+ 'legacy_id': 'al_biruni_earth_radius',
+ 'title': 'البيروني: كيف قاس نصف قطر الأرض من قمة جبل قبل ألف عام؟ #التاريخ_الإسلامي #shorts',
+ 'historical_metadata': {'event_name': 'قياس أبو الريحان البيروني نصف قطر الأرض من جبل قرب ناندنة في بلاد '
+                                       'الهند',
+                         'historical_period': 'القرن الخامس الهجري / الحادي عشر الميلادي (العهد الغزنوي)',
+                         'key_figures': ['أبو الريحان محمد بن أحمد البيروني (362–440 هـ / 973–1048 م)',
+                                         'السلطان محمود بن سبكتكين الغزنوي (ت. 421 هـ / 1030 م)',
+                                         'مسعود بن محمود الغزنوي (ت. 432 هـ / 1041 م)'],
+                         'verified_facts': ['وُلد البيروني في مدينة كاث بمنطقة خوارزم سنة 362 هـ / 973 م، وعمل '
+                                            'في بلاط الخوارزمشاهيين ثم في بلاط الغزنويين.',
+                                            'رافق حملات السلطان محمود الغزنوي إلى الهند، وألّف كتاب «تحقيق ما '
+                                            'للهند من مقولة مقبولة في العقل أو مرذولة» وصف فيه علوم الهند '
+                                            'وعاداتها.',
+                                            'قاس البيروني نصف قطر الأرض من قمة جبل قرب ناندنة في سلسلة جبال '
+                                            'سالت رينج، وذلك بقياس زاوية انخفاض الأفق من القمة ومعرفة ارتفاع '
+                                            'الجبل.',
+                                            'بلغت نتيجة قياسه نحو 6339 كيلومتراً، وهي قريبة جداً من نصف القطر '
+                                            'الحقيقي للأرض الذي يبلغ نحو 6371 كيلومتراً، بخطأ أقل من واحد في '
+                                            'المئة.',
+                                            'ألّف كتاب «تحديد نهايات الأماكن لتصحيح مسافات المساكن» و«القانون '
+                                            'المسعودي» في الفلك والجغرافيا الرياضية.'],
+                         'historiographical_notes': 'طريقة البيروني في قياس نصف قطر الأرض موثقة في كتبه '
+                                                    'الفلكية نفسها، ويعرضها المؤرخون المعاصرون للعلوم العربية '
+                                                    'بوصفها تطبيقاً دقيقاً لعلم المثلثات. أما مكان القياس '
+                                                    'بالتحديد (ناندنة في سلسلة سالت رينج) فيستند إلى ذكر '
+                                                    'البيروني لناندنة في «تحديد نهايات الأماكن» وإلى دراسات '
+                                                    'الباحثين المعاصرين.',
+                         'primary_and_secondary_sources': ['أبو الريحان البيروني (ت. 440 هـ): تحديد نهايات '
+                                                           'الأماكن لتصحيح مسافات المساكن، تحقيق ب. بولغاكوف، '
+                                                           'بيروت.',
+                                                           'أبو الريحان البيروني: القانون المسعودي في الهيئة '
+                                                           'والنجوم، حيدر آباد الدكن.',
+                                                           'أبو الريحان البيروني: تحقيق ما للهند من مقولة '
+                                                           'مقبولة في العقل أو مرذولة، تحقيق إدوارد ساخاو.',
+                                                           'S. H. Nasr: An Introduction to Islamic '
+                                                           'Cosmological Doctrines, Harvard University Press.',
+                                                           'Jamil Ragep: «al-Bīrūnī», in The Biographical '
+                                                           'Encyclopaedia of Astronomers, Springer.'],
+                         'visual_disclosure': 'المشاهد تعرض صوراً لجبال سالت رينج ومناظر طبيعية ومخطوطات فلكية '
+                                              'عربية وأدوات رصد محفوظة في المتاحف، مع رسوم توضيحية تاريخية من '
+                                              'الملكية العامة لزاوية الأفق.'},
+ 'scenes': [{'scene_num': 1,
+             'shot_type': 'لقطة واسعة لجبال عند الفجر (Wide Mountain Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'قبل ألف عام تقريباً، وقف عالم مسلم على قمة جبل ليحسب حجم الكرة الأرضية بعصا '
+                                'وزاوية.',
+             'caption_chunks': ['قبل ألف عام تقريباً:',
+                                'وقف عالم مسلم على قمة جبل',
+                                'ليحسب حجم الكرة الأرضية!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Salt Range Pakistan mountains', 'mountain summit dawn landscape']},
+            {'scene_num': 2,
+             'shot_type': 'لقطة قريبة لصفحة مخطوطة فلكية (Manuscript Close-Up)',
+             'is_night_scene': False,
+             'arabic_sentence': 'هو أبو الريحان محمد بن أحمد البيروني، وُلد في خوارزم سنة اثنتين وستين '
+                                'وثلاثمئة للهجرة.',
+             'caption_chunks': ['هو أبو الريحان البيروني:', 'وُلد في خوارزم', 'سنة ٣٦٢ هـ (٩٧٣ م)!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Arabic astronomy manuscript page', 'Al-Biruni manuscript']},
+            {'scene_num': 3,
+             'shot_type': 'لقطة واسعة لمدينة قديمة في آسيا الوسطى (Historic City Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وعمل في بلاط الخوارزمشاهيين ثم في بلاط الغزنويين، ورافق حملاتهم إلى بلاد '
+                                'الهند.',
+             'caption_chunks': ['وعمل في بلاط الخوارزمشاهيين',
+                                'ثم في بلاط الغزنويين',
+                                'ورافق حملاتهم إلى الهند!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Khiva Khwarezm old city', 'Ghazni Afghanistan historic']},
+            {'scene_num': 4,
+             'shot_type': 'لقطة متوسطة لأدوات رصد فلكية قديمة (Scientific Instruments Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وهناك استخدم طريقة عبقرية: قاس ارتفاع الجبل، ثم قاس زاوية انخفاض الأفق من '
+                                'قمته.',
+             'caption_chunks': ['وهناك استخدم طريقة عبقرية:',
+                                'قاس ارتفاع الجبل',
+                                'ثم زاوية انخفاض الأفق من قمته!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['antique astrolabe quadrant museum', 'brass astronomical instruments']},
+            {'scene_num': 5,
+             'shot_type': 'لقطة توضيحية لزاوية الأفق على قمة جبل (Diagram Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'وبهذه الزاوية وارتفاع الجبل، حسب نصف قطر الأرض بحساب مثلثي دقيق.',
+             'caption_chunks': ['وبهذه الزاوية وارتفاع الجبل', 'حسب نصف قطر الأرض', 'بحساب مثلثي دقيق!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['horizon dip angle diagram', 'trigonometry geometry vintage illustration']},
+            {'scene_num': 6,
+             'shot_type': 'لقطة قريبة لرقم مكتوب بمخطوطة (Number Detail Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'فكانت نتيجته نحو ستة آلاف وثلاثمئة وتسعة وثلاثين كيلومتراً.',
+             'caption_chunks': ['فكانت نتيجته نحو', '٦٣٣٩ كيلومتراً', 'لنصف قطر الأرض!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Arabic numerals manuscript mathematics',
+                                   'Arabic mathematics manuscript page']},
+            {'scene_num': 7,
+             'shot_type': 'لقطة واسعة للأرض من ارتفاع (Aerial Earth Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'والقياس الحديث يقول إن نصف قطر الأرض نحو ستة آلاف وثلاثمئة وواحد وسبعين '
+                                'كيلومتراً.',
+             'caption_chunks': ['والقياس الحديث يقول:',
+                                'نصف قطر الأرض نحو ٦٣٧١ كيلومتراً',
+                                'أي بخطأ أقل من واحد بالمئة!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Earth curvature horizon aerial', 'planet earth from high altitude']},
+            {'scene_num': 8,
+             'shot_type': 'لقطة قريبة لكتاب مخطوط مفتوح (Book Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ودوّن البيروني طريقته في كتابه «تحديد نهايات الأماكن لتصحيح مسافات المساكن».',
+             'caption_chunks': ['ودوّن البيروني طريقته',
+                                'في كتابه «تحديد نهايات الأماكن»',
+                                'لتصحيح مسافات المساكن!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['Arabic book manuscript open pages', 'old arabic geography book']},
+            {'scene_num': 9,
+             'shot_type': 'لقطة واسعة لخريطة قديمة (Map Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'ولم يتوقف عند الأرض، فقد ناقش حركتها ونقد بطليموس في كتابه «القانون '
+                                'المسعودي».',
+             'caption_chunks': ['ولم يتوقف عند الأرض:', 'فقد ناقش حركتها', 'ونقد بطليموس في القانون المسعودي!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['old world map arabic', 'Ptolemy geography latin manuscript']},
+            {'scene_num': 10,
+             'shot_type': 'لقطة ختامية لغروب الشمس على الجبال (Finale Shot)',
+             'is_night_scene': False,
+             'arabic_sentence': 'عالم واحد بعصا وزاوية سبق عصره بألف عام. اشترك الآن لمزيد من التاريخ الموثق.',
+             'caption_chunks': ['عالم واحد بعصا وزاوية',
+                                'سبق عصره بألف عام!',
+                                'اشترك الآن لمزيد من التاريخ الموثق!'],
+             'wikimedia_exact_files': [],
+             'wikimedia_queries': ['sunset over mountains silhouette', 'Salt Range sunset Pakistan']}]}
+] = [{'topic_id': 'cordoba_lost_library_v3',
   'legacy_id': 'cordoba_lost_library',
   'title': 'خزانة قرطبة العظمى: كيف جمعت الأندلس مئات آلاف المخطوطات في القرن العاشر؟ #التاريخ_الإسلامي '
            '#shorts',
@@ -1627,6 +2022,9 @@ VETTED_PUBLISH_QUEUE = [
     "al_khwarizmi_algebra_algorithms",
     "al_idrisi_world_map_tabula_rogeriana",
     "ibn_al_haytham_optics_camera_obscura",
+    "sagrajas_zallaqa_1086",
+    "fatima_al_fihri_qarawiyyin_859",
+    "al_biruni_earth_radius_nandana",
 ]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
