@@ -1624,11 +1624,11 @@ for _ep in DOCUMENTED_HISTORICAL_EPISODES:
 # قبل التحقق من صورها فعلياً على ويكيميديا كومنز. إذا فرغت القائمة يتوقف المصنع بأمان ولا ينشر شيئاً
 # غير مُراجع أبداً، حتى لو كان ذلك يعني يوماً بلا فيديو.
 VETTED_PUBLISH_QUEUE = [
-    "harim_battle_1164",
-    "istanbul_observatory_taqi_al_din",
-    "qarmatians_black_stone_930",
-    "al_andalus_golden_medicine_zahrawi",
-    "al_jazari_mechanical_inventions",
+    "yarmouk_khaled_v3",
+    "ain_jalut_mongols_v3",
+    "hattin_saladin_v3",
+    "damascus_steel_nanotech_v3",
+    "constantinople_conquest_v3",
 ]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
