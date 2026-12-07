@@ -1624,11 +1624,9 @@ for _ep in DOCUMENTED_HISTORICAL_EPISODES:
 # قبل التحقق من صورها فعلياً على ويكيميديا كومنز. إذا فرغت القائمة يتوقف المصنع بأمان ولا ينشر شيئاً
 # غير مُراجع أبداً، حتى لو كان ذلك يعني يوماً بلا فيديو.
 VETTED_PUBLISH_QUEUE = [
-    "yarmouk_khaled_v3",
-    "ain_jalut_mongols_v3",
-    "hattin_saladin_v3",
-    "damascus_steel_nanotech_v3",
-    "constantinople_conquest_v3",
+    "al_khwarizmi_algebra_algorithms",
+    "al_idrisi_world_map_tabula_rogeriana",
+    "ibn_al_haytham_optics_camera_obscura",
 ]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
