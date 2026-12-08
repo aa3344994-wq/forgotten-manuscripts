@@ -3215,6 +3215,7 @@ def run_production_pipeline() -> int:
 
     total_produced = 0
     total_uploaded = 0
+    upload_failures = 0
 
     for ep_idx, episode in enumerate(target_episodes):
         topic_id = episode["topic_id"]
@@ -3358,6 +3359,7 @@ def run_production_pipeline() -> int:
                 print(f"   ✅ تم التحقق الفعلي من الرفع والجدولة! الرابط: {schedule_info['video_url']}")
             else:
                 print(f"   ⚠️ لم يكتمل الرفع/التحقق: {schedule_info.get('reason')}")
+                upload_failures += 1
     
         report_json_path = os.path.join(REPORTS_DIR, f"QA_Report_{topic_id}.json")
         full_qa_report = {
@@ -3401,6 +3403,12 @@ def run_production_pipeline() -> int:
         print(f"🚀 إجمالي الفيديوهات المرفوعة والمجدولة رسمياً: ({total_uploaded}) فيديو.")
     print(f"📊 لوحة المتابعة والتحليلات الدائمة: {ANALYTICS_CSV_FILE}")
     print("=" * 92)
+    if MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10") and upload_failures > 0:
+        print("=" * 92)
+        print(f"❌ فشل رفع ({upload_failures}) فيديو إلى يوتيوب. الدورة لا تُعدّ ناجحة، والمواعيد لم تُحجز.")
+        print("   السبب الأرجح: YOUTUBE_TOKEN_JSON منتهي أو غير صالح. لا يُجدَّد تلقائياً - يحتاج موافقة صاحب الحساب.")
+        print("=" * 92)
+        return 1
     return 0
 
 
