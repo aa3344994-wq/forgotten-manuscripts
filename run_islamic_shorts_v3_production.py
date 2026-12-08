@@ -2190,6 +2190,13 @@ def get_next_available_schedule_dates(
     # تحديد أول موعد متاح
     cutoff_today = datetime.combine(today_cairo, dt_time(19, 30), tzinfo=cairo_tz)
     earliest_possible = today_cairo if now_cairo < cutoff_today else today_cairo + timedelta(days=1)
+    _force_start = os.environ.get("SCHEDULE_START_DATE", "").strip()
+    if _force_start:
+        try:
+            earliest_possible = max(earliest_possible, date.fromisoformat(_force_start))
+            print(f"📌 SCHEDULE_START_DATE: أول موعد مسموح {earliest_possible.isoformat()}")
+        except Exception:
+            print("⚠️ SCHEDULE_START_DATE غير صالح:", _force_start)
 
     if latest_date and latest_date >= earliest_possible:
         cursor_day = latest_date + timedelta(days=1)
@@ -3388,7 +3395,15 @@ def run_production_pipeline() -> int:
             "note": "تم إيقاف الرفع في المرحلة الأولى (SINGLE_TEST) حتى مراجعة الفيديو التجريبي الجديد والموافقة على اختبار الرفع."
         }
     
-        if final_verification["all_passed"] and MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10"):
+        _qa_gate_on = os.environ.get("QA_GATE", "1").strip() != "0"
+        _qa_approved = True
+        if _qa_gate_on:
+            _approve_path = os.path.join(REPORTS_DIR, f"APPROVED_{topic_id}.txt")
+            _qa_approved = os.path.exists(_approve_path)
+            if not _qa_approved:
+                print(f"\n🚦 بوابة الفحص البصري: الفيديو ولوحة المعاينة جاهزين ({contact_sheet_path}) — الرفع متوقف لحد الاعتماد البصري. اعتمد بإنشاء الملف: {_approve_path}")
+
+        if final_verification["all_passed"] and _qa_approved and MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10"):
             print(f"\n📤 جاري رفع وجدولة الفيديو على يوتيوب لموعد: {slot_local_cairo}...")
             schedule_info = upload_and_verify_scheduled_youtube_video(
                 video_path=final_video_path,
@@ -3474,6 +3489,12 @@ try:
                 if _sc.get("scene_num") == 4:
                     _sc["wikimedia_exact_files"] = ["File:Badajoz - Walls and tower of the Alcazaba.jpg"]
                     _sc["wikimedia_queries"] = ["Alcazaba Badajoz walls", "Badajoz Alcazaba tower"]
+                if _sc.get("scene_num") == 1:
+                    _sc["wikimedia_exact_files"] = ["File:Puerta Nueva de Bisagra, Toledo.jpg"]
+                    _sc["wikimedia_queries"] = ["Puerta de Bisagra Toledo", "Toledo city walls"]
+                if _sc.get("scene_num") == 9:
+                    _sc["wikimedia_exact_files"] = ["File:B Osma 85v.jpg"]
+                    _sc["wikimedia_queries"] = ["medieval manuscript page battle", "Arabic manuscript page"]
 except Exception as _patch_err:
     print("PATCH WARNING:", _patch_err)
 
