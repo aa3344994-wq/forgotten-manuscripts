@@ -81,6 +81,7 @@ jobs:
           git add -f Islamic_Shorts_Test_Lab/visual_dedup_registry_v2_2.json 2>/dev/null || true
           git add -f Islamic_Shorts_Test_Lab/analytics_dashboard.csv 2>/dev/null || true
           git add -f Islamic_Shorts_Test_Lab/analytics_dashboard.json 2>/dev/null || true
+          git add -f Islamic_Shorts_Test_Lab/qa_reports/ 2>/dev/null || true
           git commit -m "chore(scheduler): update production ledger [skip ci]" || echo "No changes to commit"
           git push origin main || echo "Push skipped"
 
