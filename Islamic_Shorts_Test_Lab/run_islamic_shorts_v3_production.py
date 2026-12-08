@@ -2442,24 +2442,46 @@ def fetch_wikimedia_candidates(query: str, max_results: int = 10) -> List[Tuple[
         "format": "json"
     }
     headers = {
-        "User-Agent": "IslamicHistoryShortsQA/3.0 (https://commons.wikimedia.org; Historical Documentary)"
+        "User-Agent": "ForgottenManuscriptsFactory/3.1 (YouTube history channel; contact a7meda4raf1122@gmail.com) python-requests"
     }
     candidates = []
-    try:
-        r = requests.get(api_url, params=params, headers=headers, timeout=20)
-        if r.status_code != 200:
-            return candidates
-        pages = r.json().get("query", {}).get("pages", {})
-        for _, page_data in pages.items():
-            title = page_data.get("title", "Wikimedia_Image")
-            iinfo_list = page_data.get("imageinfo", [])
-            if not iinfo_list:
+    # Retry the API call with backoff: Wikimedia throttles bursts from cloud IPs with
+    # 429/503, and a single throttled call used to end the whole scene (run #46, #49).
+    payload = None
+    for attempt in range(4):
+        try:
+            r = requests.get(api_url, params=params, headers=headers, timeout=30)
+            if r.status_code == 200:
+                payload = r.json()
+                break
+            if r.status_code in (429, 500, 502, 503, 504):
+                wait_s = 5 * (attempt + 1)
+                retry_after = r.headers.get("Retry-After")
+                if retry_after and retry_after.isdigit():
+                    wait_s = min(int(retry_after), 30)
+                print(f"   ⏳ Wikimedia أعاد {r.status_code} للاستعلام «{query}» - إعادة المحاولة بعد {wait_s} ث")
+                time.sleep(wait_s)
                 continue
+            print(f"   ⚠️ Wikimedia رفض الاستعلام «{query}» بالرمز {r.status_code}")
+            return candidates
+        except Exception as exc:
+            print(f"   ⚠️ خطأ شبكة في استعلام «{query}»: {str(exc)[:120]}")
+            time.sleep(5 * (attempt + 1))
+    if not payload:
+        print(f"   ⚠️ لم يستجب Wikimedia للاستعلام «{query}» بعد كل المحاولات")
+        return candidates
+    pages = (payload.get("query") or {}).get("pages") or {}
+    for _, page_data in pages.items():
+        title = page_data.get("title", "Wikimedia_Image")
+        iinfo_list = page_data.get("imageinfo", [])
+        if not iinfo_list:
+            continue
+        try:
             dl = download_wikimedia_image_with_license(iinfo_list[0], title, headers)
-            if dl:
-                candidates.append(dl)
-    except Exception:
-        pass
+        except Exception:
+            dl = None
+        if dl:
+            candidates.append(dl)
     return candidates
 
 
@@ -2960,6 +2982,53 @@ def build_contact_sheet_from_rendered_video(
     sheet.save(output_contact_sheet, format="JPEG", quality=92)
 
 
+def backup_video_to_google_drive(video_path: str, topic_id: str) -> Dict[str, Any]:
+    """نسخة احتياطية من الفيديو على Google Drive قبل الرفع، عشان مايضيعش لو رفع يوتيوب فشل."""
+    try:
+        from googleapiclient.discovery import build
+        from googleapiclient.http import MediaFileUpload
+        from google.oauth2.credentials import Credentials
+        from google.auth.transport.requests import Request
+
+        token_candidates = [
+            os.environ.get("YOUTUBE_TOKEN_PATH", ""),
+            os.path.join(DRIVE_ROOT, "token_manuscripts.json"),
+            os.path.join(DRIVE_ROOT, "token.json")
+        ]
+        token_path = next((p for p in token_candidates if p and os.path.exists(p)), None)
+        if not token_path:
+            print("⚠️ نسخة Drive: ملف التوكن غير موجود، تم التخطي.")
+            return {"backed_up": False, "reason": "no token file"}
+
+        creds = Credentials.from_authorized_user_file(token_path)
+        if creds and creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+
+        drive = build("drive", "v3", credentials=creds)
+        folder_name = "Shorts_Bank_Manuscripts"
+        q = "name='" + folder_name + "' and mimeType='application/vnd.google-apps.folder' and trashed=false"
+        found = drive.files().list(q=q, spaces="drive", fields="files(id,name)").execute().get("files", [])
+        if found:
+            folder_id = found[0]["id"]
+        else:
+            folder_id = drive.files().create(
+                body={"name": folder_name, "mimeType": "application/vnd.google-apps.folder"},
+                fields="id"
+            ).execute()["id"]
+
+        media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
+        created = drive.files().create(
+            body={"name": os.path.basename(video_path), "parents": [folder_id]},
+            media_body=media,
+            fields="id,webViewLink"
+        ).execute()
+        print(f"✅ نسخة احتياطية على Google Drive: {created.get('webViewLink')}")
+        return {"backed_up": True, "drive_file_id": created.get("id"), "drive_link": created.get("webViewLink")}
+    except Exception as e:
+        print(f"⚠️ تعذّر عمل نسخة احتياطية على Google Drive: {type(e).__name__}: {e}")
+        return {"backed_up": False, "reason": f"{type(e).__name__}: {e}"}
+
+
 def upload_and_verify_scheduled_youtube_video(
     video_path: str,
     title: str,
@@ -3193,6 +3262,7 @@ def run_production_pipeline() -> int:
 
     total_produced = 0
     total_uploaded = 0
+    upload_failures = 0
 
     for ep_idx, episode in enumerate(target_episodes):
         topic_id = episode["topic_id"]
@@ -3305,6 +3375,8 @@ def run_production_pipeline() -> int:
             scene_durations=scene_durations
         )
     
+        drive_backup = backup_video_to_google_drive(final_video_path, topic_id)
+
         documented_desc = build_documented_youtube_description(episode, scene_qa_reports)
         schedule_info = {
             "uploaded": False,
@@ -3336,6 +3408,7 @@ def run_production_pipeline() -> int:
                 print(f"   ✅ تم التحقق الفعلي من الرفع والجدولة! الرابط: {schedule_info['video_url']}")
             else:
                 print(f"   ⚠️ لم يكتمل الرفع/التحقق: {schedule_info.get('reason')}")
+                upload_failures += 1
     
         report_json_path = os.path.join(REPORTS_DIR, f"QA_Report_{topic_id}.json")
         full_qa_report = {
@@ -3379,6 +3452,12 @@ def run_production_pipeline() -> int:
         print(f"🚀 إجمالي الفيديوهات المرفوعة والمجدولة رسمياً: ({total_uploaded}) فيديو.")
     print(f"📊 لوحة المتابعة والتحليلات الدائمة: {ANALYTICS_CSV_FILE}")
     print("=" * 92)
+    if MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10") and upload_failures > 0:
+        print("=" * 92)
+        print(f"❌ فشل رفع ({upload_failures}) فيديو إلى يوتيوب. الدورة لا تُعدّ ناجحة، والمواعيد لم تُحجز.")
+        print("   السبب الأرجح: YOUTUBE_TOKEN_JSON منتهي أو غير صالح. لا يُجدَّد تلقائياً - يحتاج موافقة صاحب الحساب.")
+        print("=" * 92)
+        return 1
     return 0
 
 
