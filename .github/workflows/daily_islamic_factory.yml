@@ -9,6 +9,14 @@ on:
         description: 'Operation Mode'
         required: true
         default: 'DAILY_BATCH_5'
+      qa_gate:
+        description: 'Visual QA gate (1 = do not upload without APPROVED_<topic>.txt)'
+        required: false
+        default: '1'
+      start_date:
+        description: 'Force first schedule date (YYYY-MM-DD), empty = auto'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -52,6 +60,8 @@ jobs:
       - name: 6. Execute Production Factory
         env:
           ISLAMIC_FACTORY_MODE: ${{ github.event.inputs.factory_mode || 'DAILY_BATCH_5' }}
+          QA_GATE: ${{ github.event.inputs.qa_gate || '1' }}
+          SCHEDULE_START_DATE: ${{ github.event.inputs.start_date }}
           YOUTUBE_TOKEN_PATH: /tmp/token_manuscripts.json
         run: |
           python3 run_islamic_shorts_v3_production.py
@@ -71,7 +81,6 @@ jobs:
           git add -f Islamic_Shorts_Test_Lab/visual_dedup_registry_v2_2.json 2>/dev/null || true
           git add -f Islamic_Shorts_Test_Lab/analytics_dashboard.csv 2>/dev/null || true
           git add -f Islamic_Shorts_Test_Lab/analytics_dashboard.json 2>/dev/null || true
-          git add -f Islamic_Shorts_Test_Lab/qa_reports/ 2>/dev/null || true
           git commit -m "chore(scheduler): update production ledger [skip ci]" || echo "No changes to commit"
           git push origin main || echo "Push skipped"
 
