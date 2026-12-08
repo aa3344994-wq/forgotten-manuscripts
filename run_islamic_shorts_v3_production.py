@@ -2623,7 +2623,20 @@ def generate_voiceover_and_get_duration(full_text: str, output_mp3: str) -> floa
         "--text", full_text,
         "--write-media", raw_mp3
     ]
-    subprocess.run(cmd, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    _tts_last_err = None
+    for _attempt in range(1, 5):
+        try:
+            _r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+            if _r.returncode == 0 and os.path.exists(raw_mp3) and os.path.getsize(raw_mp3) > 2000:
+                _tts_last_err = None
+                break
+            _tts_last_err = f"rc={_r.returncode} stderr={(_r.stderr or '')[-300:]}"
+        except Exception as _e:
+            _tts_last_err = repr(_e)
+        print(f"   WARN edge-tts attempt {_attempt} failed: {_tts_last_err} - retrying")
+        time.sleep(4 * _attempt)
+    if _tts_last_err is not None:
+        raise RuntimeError(f"edge-tts failed after 4 attempts: {_tts_last_err}")
 
     probe_cmd = [
         "ffprobe", "-v", "error",
@@ -3315,6 +3328,10 @@ def run_production_pipeline() -> int:
             print(f"   📊 الأبعاد الأصلية: {qa_entry['native_resolution']} -> النهائية: {qa_entry['output_resolution']}")
             print(f"   💡 السطوع: {qa_entry['luma_mean']} | التباين (Std): {qa_entry['luma_std']} | dHash: {qa_entry['dhash']}")
     
+        # === FIX14: بوابة الصور قبل الرندر (ترفض العناصر الحديثة وتشترط اعتماد كل صورة) ===
+        if not pre_render_image_gate(topic_id, scene_qa_reports, verified_scene_paths):
+            return 0
+
         print("\n🎙️ جاري توليد التعليق الصوتي العربي الموثق وحساب التوقيت النسبي للمشاهد (المستهدف 45-60 ثانية)...")
         full_narration = " ".join(s["arabic_sentence"] for s in scenes)
         vo_mp3_path = os.path.join(SCENES_CACHE_DIR, f"{topic_id}_narration.mp3")
@@ -3519,6 +3536,89 @@ try:
             print(f"[FIX12] patched scenes for {_tid}: " + ", ".join(f"{k}={v[0]}" for k, v in sorted(_FIX12[_tid].items())))
 except Exception as _e:
     print(f"[FIX12] patch skipped: {_e}")
+
+
+# === FIX14: فلتر العناصر الحديثة + بوابة اعتماد الصور قبل الرندر ===
+MODERN_CUE_PATTERNS = [
+    r"stair", r"escalat", r"elevator", r"\blift\b", r"cctv", r"camera", r"cámara",
+    r"surveillance", r"antenna", r"antena", r"satellite", r"street ?light",
+    r"lamp ?post", r"billboard", r"traffic sign", r"signage", r"parking",
+    r"car park", r"glass", r"modern", r"wheelchair", r"air ?condition",
+    r"bus stop", r"railway", r"asphalt", r"supermarket", r"handrail", r"railing",
+]
+
+
+def _scene_image_modern_cues(source_text: str) -> List[str]:
+    low = (source_text or "").lower()
+    return [p for p in MODERN_CUE_PATTERNS if re.search(p, low)]
+
+
+def build_scene_preview_sheet(topic_id: str, scene_qa_reports: List[Dict[str, Any]],
+                              verified_scene_paths: Dict[int, str]) -> str:
+    tw, th = 360, 640
+    cols, rows = 5, 2
+    sheet = Image.new("RGB", (tw * cols, th * rows), (15, 15, 15))
+    draw = ImageDraw.Draw(sheet)
+    for q in scene_qa_reports:
+        n = q.get("scene_num")
+        p = verified_scene_paths.get(n)
+        if not p or not os.path.exists(p):
+            continue
+        im = Image.open(p).convert("RGB").resize((tw, th))
+        c = (int(n) - 1) % cols
+        r = (int(n) - 1) // cols
+        sheet.paste(im, (c * tw, r * th))
+        draw.rectangle([c * tw, r * th, c * tw + 96, r * th + 24], fill=(0, 0, 0))
+        draw.text((c * tw + 5, r * th + 6), f"Scene {n}", fill=(255, 215, 0))
+    out = os.path.join(REPORTS_DIR, f"PREVIEW_scenes_{topic_id}.jpg")
+    sheet.save(out, quality=88)
+    print(f"🖼️ لوحة معاينة الصور (قبل أي رندر): {out}")
+    return out
+
+
+def pre_render_image_gate(topic_id: str, scene_qa_reports: List[Dict[str, Any]],
+                          verified_scene_paths: Dict[int, str]) -> bool:
+    """بوابة قبل الرندر: ترفض الصور ذات الدلائل الحديثة وتشترط اعتمادًا بصريًا مسجلاً لكل صورة."""
+    strict = os.environ.get("IMAGE_APPROVAL", "strict").strip().lower() != "off"
+    blocked: List[tuple] = []
+    for q in scene_qa_reports:
+        hits = _scene_image_modern_cues(q.get("source", ""))
+        if hits:
+            blocked.append((q.get("scene_num"), "دلائل عناصر حديثة: " + ",".join(hits), q.get("source", "")))
+    try:
+        build_scene_preview_sheet(topic_id, scene_qa_reports, verified_scene_paths)
+    except Exception as _e:
+        print(f"⚠️ تعذر بناء لوحة معاينة الصور: {_e}")
+    appr_path = os.path.join(REPORTS_DIR, "approved_scene_images.json")
+    approved: Dict[str, Any] = {}
+    if os.path.exists(appr_path):
+        try:
+            with open(appr_path, encoding="utf-8") as f:
+                approved = json.load(f)
+        except Exception:
+            approved = {}
+    if strict:
+        for q in scene_qa_reports:
+            sha = q.get("sha256")
+            if sha not in approved:
+                blocked.append((q.get("scene_num"), "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)", q.get("source", "")))
+    if blocked:
+        print("\n🛑 بوابة الصور قبل الرندر: الإنتاج متوقف قبل أي رندر أو رفع.")
+        for s, reason, src in blocked:
+            print(f"   - المشهد {s}: {reason} | {src}")
+        print(f"   راجع: {os.path.join(REPORTS_DIR, f'PREVIEW_scenes_{topic_id}.jpg')}")
+        print(f"   الاعتماد: أضف sha256 لكل صورة إلى {appr_path}")
+        rep = os.path.join(REPORTS_DIR, f"PREVIEW_BLOCKED_{topic_id}.json")
+        with open(rep, "w", encoding="utf-8") as f:
+            json.dump({
+                "status": "BLOCKED_BEFORE_RENDER",
+                "topic_id": topic_id,
+                "blocked": [{"scene": s, "reason": r, "source": src} for s, r, src in blocked],
+                "scenes": scene_qa_reports,
+            }, f, ensure_ascii=False, indent=2)
+        return False
+    print("\n✅ بوابة الصور قبل الرندر: كل الصور معتمدة وخالية من العناصر الحديثة.")
+    return True
 
 if __name__ == "__main__":
     sys.exit(run_production_pipeline())
