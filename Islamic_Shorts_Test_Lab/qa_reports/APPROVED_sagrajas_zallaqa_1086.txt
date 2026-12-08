@@ -1,0 +1,14 @@
+APPROVED_sagrajas_zallaqa_1086
+approved_at: 2026-12-08 19:26 Cairo
+basis: full 10-scene visual check on qa_reports/PREVIEW_scenes_sagrajas_zallaqa_1086.jpg (pre-render preview of the processed 2160x3840 images)
+scene_1: Puerta Nueva de Bisagra, Toledo - old walls and tower, no metal stair/glass door/CCTV
+scene_2: Arabic manuscript page (Book of Curiosities)
+scene_3: Strait of Gibraltar chart
+scene_4: Alcazaba of Badajoz walls and tower
+scene_5: Battle of Auray painting
+scene_6: Battle of Bosworth engraving
+scene_7: Battle of Crecy crossbowmen
+scene_8: Mucius Scaevola miniature
+scene_9: B Osma 85v manuscript page
+scene_10: map of Al-Andalus in 1086 (replaced per owner request; Arabic labels, no modern elements)
+verdict: PASS - render and schedule for 2026-12-09 19:30 Cairo
