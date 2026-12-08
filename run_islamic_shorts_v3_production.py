@@ -3498,5 +3498,26 @@ try:
 except Exception as _patch_err:
     print("PATCH WARNING:", _patch_err)
 
+
+# === FIX12: تطبيق تبديل المشاهد 1 و 9 قبل تشغيل الپايبلاين (البلوك القديم كان متأخراً بعد الرندر) ===
+try:
+    _FIX12 = {
+        "sagrajas_zallaqa_1086": {
+            1: ["File:Puerta Nueva de Bisagra, Toledo.jpg"],
+            9: ["File:B Osma 85v.jpg"],
+        }
+    }
+    for _ep in DOCUMENTED_HISTORICAL_EPISODES:
+        _tid = _ep.get("topic_id")
+        if _tid in _FIX12:
+            for _sc in _ep.get("scenes", []):
+                _n = int(_sc.get("scene_num", _sc.get("scene_number", 0)) or 0)
+                if _n in _FIX12[_tid]:
+                    _sc["wikimedia_exact_files"] = _FIX12[_tid][_n]
+                    _sc["wikimedia_queries"] = []
+            print(f"[FIX12] patched scenes for {_tid}: 1={_FIX12[_tid][1]} 9={_FIX12[_tid][9]}")
+except Exception as _e:
+    print(f"[FIX12] patch skipped: {_e}")
+
 if __name__ == "__main__":
     sys.exit(run_production_pipeline())
