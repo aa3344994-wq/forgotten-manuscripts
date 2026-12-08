@@ -2982,6 +2982,53 @@ def build_contact_sheet_from_rendered_video(
     sheet.save(output_contact_sheet, format="JPEG", quality=92)
 
 
+def backup_video_to_google_drive(video_path: str, topic_id: str) -> Dict[str, Any]:
+    """نسخة احتياطية من الفيديو على Google Drive قبل الرفع، عشان مايضيعش لو رفع يوتيوب فشل."""
+    try:
+        from googleapiclient.discovery import build
+        from googleapiclient.http import MediaFileUpload
+        from google.oauth2.credentials import Credentials
+        from google.auth.transport.requests import Request
+
+        token_candidates = [
+            os.environ.get("YOUTUBE_TOKEN_PATH", ""),
+            os.path.join(DRIVE_ROOT, "token_manuscripts.json"),
+            os.path.join(DRIVE_ROOT, "token.json")
+        ]
+        token_path = next((p for p in token_candidates if p and os.path.exists(p)), None)
+        if not token_path:
+            print("⚠️ نسخة Drive: ملف التوكن غير موجود، تم التخطي.")
+            return {"backed_up": False, "reason": "no token file"}
+
+        creds = Credentials.from_authorized_user_file(token_path)
+        if creds and creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+
+        drive = build("drive", "v3", credentials=creds)
+        folder_name = "Shorts_Bank_Manuscripts"
+        q = "name='" + folder_name + "' and mimeType='application/vnd.google-apps.folder' and trashed=false"
+        found = drive.files().list(q=q, spaces="drive", fields="files(id,name)").execute().get("files", [])
+        if found:
+            folder_id = found[0]["id"]
+        else:
+            folder_id = drive.files().create(
+                body={"name": folder_name, "mimeType": "application/vnd.google-apps.folder"},
+                fields="id"
+            ).execute()["id"]
+
+        media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
+        created = drive.files().create(
+            body={"name": os.path.basename(video_path), "parents": [folder_id]},
+            media_body=media,
+            fields="id,webViewLink"
+        ).execute()
+        print(f"✅ نسخة احتياطية على Google Drive: {created.get('webViewLink')}")
+        return {"backed_up": True, "drive_file_id": created.get("id"), "drive_link": created.get("webViewLink")}
+    except Exception as e:
+        print(f"⚠️ تعذّر عمل نسخة احتياطية على Google Drive: {type(e).__name__}: {e}")
+        return {"backed_up": False, "reason": f"{type(e).__name__}: {e}"}
+
+
 def upload_and_verify_scheduled_youtube_video(
     video_path: str,
     title: str,
@@ -3328,6 +3375,8 @@ def run_production_pipeline() -> int:
             scene_durations=scene_durations
         )
     
+        drive_backup = backup_video_to_google_drive(final_video_path, topic_id)
+
         documented_desc = build_documented_youtube_description(episode, scene_qa_reports)
         schedule_info = {
             "uploaded": False,
