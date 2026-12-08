@@ -186,6 +186,18 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-06T19:30:20+02:00",
       "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-06 19:34 Cairo"
+    },
+    "2026-12-08": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "j-ND8xI36Ok",
+      "video_url": "https://youtube.com/shorts/j-ND8xI36Ok",
+      "target_date": "2026-12-08",
+      "cairo_local_schedule": "2026-12-08T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-08T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-08T17:30:00Z",
+      "privacy_status_confirmed": "private"
     }
   },
   "uploaded_topics": {
@@ -375,7 +387,99 @@
       "aspect": "1080x1920",
       "published_confirmed_at_cairo": "2026-12-06T19:30:20+02:00",
       "publish_confirmed_via": "public YouTube channel feed <published> timestamp, checked 2026-12-06 19:34 Cairo"
+    },
+    "cordoba_lost_library_v3": {
+      "verified": true,
+      "title": "خزانة قرطبة العظمى"
+    },
+    "cordoba_lost_library": {
+      "verified": true,
+      "title": "خزانة قرطبة العظمى"
+    },
+    "yarmouk_khaled_v3": {
+      "verified": true,
+      "title": "معركة اليرموك"
+    },
+    "yarmouk_khaled": {
+      "verified": true,
+      "title": "معركة اليرموك"
+    },
+    "ain_jalut_mongols_v3": {
+      "verified": true,
+      "title": "معركة عين جالوت"
+    },
+    "ain_jalut_mongols": {
+      "verified": true,
+      "title": "معركة عين جالوت"
+    },
+    "hattin_saladin_v3": {
+      "verified": true,
+      "title": "معركة حطين"
+    },
+    "hattin_saladin": {
+      "verified": true,
+      "title": "معركة حطين"
+    },
+    "damascus_steel_nanotech_v3": {
+      "verified": true,
+      "title": "الفولاذ الدمشقي"
+    },
+    "damascus_steel": {
+      "verified": true,
+      "title": "الفولاذ الدمشقي"
+    },
+    "constantinople_conquest_v3": {
+      "verified": true,
+      "title": "فتح القسطنطينية"
+    },
+    "constantinople_conquest": {
+      "verified": true,
+      "title": "فتح القسطنطينية"
+    },
+    "tariq_andalus_v3": {
+      "verified": true,
+      "title": "طارق بن زياد وفتح الأندلس"
+    },
+    "tariq_andalus": {
+      "verified": true,
+      "title": "طارق بن زياد وفتح الأندلس"
+    },
+    "house_of_wisdom_baghdad_v3": {
+      "verified": true,
+      "title": "بيت الحكمة في بغداد"
+    },
+    "house_of_wisdom_baghdad": {
+      "verified": true,
+      "title": "بيت الحكمة في بغداد"
+    },
+    "malazgirt_alp_arslan_v3": {
+      "verified": true,
+      "title": "معركة ملاذكرد"
+    },
+    "malazgirt_alp_arslan": {
+      "verified": true,
+      "title": "معركة ملاذكرد"
+    },
+    "wadi_makhazin_three_kings_v3": {
+      "verified": true,
+      "title": "معركة الملوك الثلاثة"
+    },
+    "wadi_makhazin_three_kings": {
+      "verified": true,
+      "title": "معركة الملوك الثلاثة"
+    },
+    "sagrajas_zallaqa_1086": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "j-ND8xI36Ok",
+      "video_url": "https://youtube.com/shorts/j-ND8xI36Ok",
+      "target_date": "2026-12-08",
+      "cairo_local_schedule": "2026-12-08T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-08T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-08T17:30:00Z",
+      "privacy_status_confirmed": "private"
     }
   },
-  "last_scheduled_date": "2026-12-06"
+  "last_scheduled_date": "2026-12-08"
 }
