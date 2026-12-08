@@ -3505,6 +3505,7 @@ try:
         "sagrajas_zallaqa_1086": {
             1: ["File:Puerta Nueva de Bisagra, Toledo.jpg"],
             9: ["File:B Osma 85v.jpg"],
+            10: ["File:The Almoravid Koubba. 03.jpg"],
         }
     }
     for _ep in DOCUMENTED_HISTORICAL_EPISODES:
@@ -3515,7 +3516,7 @@ try:
                 if _n in _FIX12[_tid]:
                     _sc["wikimedia_exact_files"] = _FIX12[_tid][_n]
                     _sc["wikimedia_queries"] = []
-            print(f"[FIX12] patched scenes for {_tid}: 1={_FIX12[_tid][1]} 9={_FIX12[_tid][9]}")
+            print(f"[FIX12] patched scenes for {_tid}: " + ", ".join(f"{k}={v[0]}" for k, v in sorted(_FIX12[_tid].items())))
 except Exception as _e:
     print(f"[FIX12] patch skipped: {_e}")
 
