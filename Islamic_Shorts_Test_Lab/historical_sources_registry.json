@@ -485,7 +485,7 @@
     ]
   },
   "sagrajas_zallaqa_1086": {
-    "updated_at": "2026-12-08T16:34:46.142729",
+    "updated_at": "2026-12-08T17:01:41.268135",
     "title": "معركة الزلاقة 1086: كيف أوقف المرابطون زحف ألفونسو السادس؟ #التاريخ_الإسلامي #shorts",
     "historical_metadata": {
       "event_name": "معركة الزلاقة (الساجراس) بين المرابطين وملوك الطوائف من جهة وألفونسو السادس ملك قشتالة وليون من جهة أخرى",
@@ -516,10 +516,10 @@
     "visual_sources": [
       {
         "scene_num": 1,
-        "source": "Wikimedia Commons (File:Castillo-concepcion-ct11.jpg, source 909x682)",
-        "license": "Public domain (Author: Nanosanchez)",
-        "sha256": "dbcb2757d7c4c72015a49039736e51aaa391b303e1a3667fd3f7b43c7cd8442b",
-        "dhash": "0c49c8ccc6c3f0db"
+        "source": "Wikimedia Commons (File:Puerta Nueva de Bisagra, Toledo.jpg, source 3456x2592)",
+        "license": "CC BY-SA 3.0 (Author: Bernard Gagnon)",
+        "sha256": "50fcc77434ec35f579dda5abe1df8ff579afc1324359b192115f3480b1298edd",
+        "dhash": "00106366d05a5af5"
       },
       {
         "scene_num": 2,
@@ -567,22 +567,22 @@
         "scene_num": 8,
         "source": "Wikimedia Commons (File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png, source 3489x1548)",
         "license": "PDM-owner (Author: Florentine Master ca. 1480)",
-        "sha256": "b5525058729708aedaabfa7059de668c6716652a48abaefa5f4191c43d2670ce",
+        "sha256": "a3c07de2fa43b0ae2d224d0a42a0a9cb1e252cfa14130afc109c94359d10db8a",
         "dhash": "c3cfcb1b17279d1f"
       },
       {
         "scene_num": 9,
-        "source": "Wikimedia Commons (File:Albion Cluny Medieval Sword 04 (6092951556).jpg, source 5440x4080)",
-        "license": "CC BY 2.0 (Author: Søren Niedziella from Denmark)",
-        "sha256": "a143fc147492bf3d93896bf550e5de5884ec3e3fdf5c1900bc64e7d48f95afd8",
-        "dhash": "e020202929202820"
+        "source": "Wikimedia Commons (File:B Osma 85v.jpg, source 1211x1829)",
+        "license": "Public domain (Author: Martinus (Scribe=Petrus))",
+        "sha256": "7f9ccf5fdbda9e2ff68c806eb81f9ab612836fce02635fa562d4ddd67b309ce1",
+        "dhash": "b6929293c3a631e5"
       },
       {
         "scene_num": 10,
-        "source": "Wikimedia Commons (File:Castillo-concepcion-ct15.jpg, source 596x795)",
-        "license": "Public domain (Author: Nanosanchez)",
-        "sha256": "f51f1475f89a1ab0b6b7dd81fd6a7c659dc0e1c1b3762430258885f06a011b96",
-        "dhash": "98787cdcc8c8ccc0"
+        "source": "Wikimedia Commons (File:Concepción Castle model.jpg, source 2536x1902)",
+        "license": "CC BY 2.0 (Author: John Hughes)",
+        "sha256": "808e25ba384cba414070342c973405fdd251e6f38d383ce64c6e0d3c227b09d8",
+        "dhash": "8ca488127490a9b0"
       }
     ]
   },

@@ -84,7 +84,10 @@
     "f51f1475f89a1ab0b6b7dd81fd6a7c659dc0e1c1b3762430258885f06a011b96": "sagrajas_zallaqa_1086_scene_10",
     "9f307da9a4336087732c2fec9b770bd8577d19a63417d1bdd89a26b3c7ef47e1": "sagrajas_zallaqa_1086_scene_4",
     "42d50b24d28b1cd72a13d9d4c9e0cb5111df0da385a879444731bf750288393f": "fatima_al_fihri_qarawiyyin_859_scene_5",
-    "3f8d3e391cb36f5a294aa5293cfc51a851b5eda65a45bb771de2a674ad5aee5d": "fatima_al_fihri_qarawiyyin_859_scene_6"
+    "3f8d3e391cb36f5a294aa5293cfc51a851b5eda65a45bb771de2a674ad5aee5d": "fatima_al_fihri_qarawiyyin_859_scene_6",
+    "50fcc77434ec35f579dda5abe1df8ff579afc1324359b192115f3480b1298edd": "sagrajas_zallaqa_1086_scene_1",
+    "a3c07de2fa43b0ae2d224d0a42a0a9cb1e252cfa14130afc109c94359d10db8a": "sagrajas_zallaqa_1086_scene_8",
+    "7f9ccf5fdbda9e2ff68c806eb81f9ab612836fce02635fa562d4ddd67b309ce1": "sagrajas_zallaqa_1086_scene_9"
   },
   "dhash_to_scene": {
     "c0c4f9d8d8f82d48": "harim_battle_1164_scene_1",
@@ -168,7 +171,9 @@
     "33cccc6872713311": "al_biruni_earth_radius_nandana_scene_9",
     "f0f8e61e1ad9d4f8": "al_biruni_earth_radius_nandana_scene_10",
     "98787cdcc8c8ccc0": "sagrajas_zallaqa_1086_scene_10",
-    "786866e1d6363470": "sagrajas_zallaqa_1086_scene_4"
+    "786866e1d6363470": "sagrajas_zallaqa_1086_scene_4",
+    "00106366d05a5af5": "sagrajas_zallaqa_1086_scene_1",
+    "b6929293c3a631e5": "sagrajas_zallaqa_1086_scene_9"
   },
   "history_log": []
 }
