@@ -50,7 +50,7 @@
     {
       "scene": 10,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:The Almoravid Koubba. 03.jpg, source 4016x5906)"
+      "source": "Wikimedia Commons (File:الأندلس في عام 1086.png, source 2500x2500)"
     }
   ],
   "scenes": [
@@ -226,16 +226,16 @@
       "shot_type": "لقطة ختامية لبرج إشبيلية الذهبي وقت الغروب (Finale Sunset Shot)",
       "arabic_sentence": "وهكذا أوقفت الزلاقة زحف قشتالة، وبدأ عصر المرابطين. اشترك الآن.",
       "file_name": "sagrajas_zallaqa_1086_scene_10_4k.jpg",
-      "source": "Wikimedia Commons (File:The Almoravid Koubba. 03.jpg, source 4016x5906)",
-      "license": "CC BY-SA 4.0 (Author: Holger Uwe Schmitt)",
-      "native_resolution": "1920x2824",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2824 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:الأندلس في عام 1086.png, source 2500x2500)",
+      "license": "CC BY-SA 3.0 (Author: معتز الوحيشي)",
+      "native_resolution": "1920x1920",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1920 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "00e71df0a2c03f5c83a176c79121f9a9d10760fc8795d49f65fc993daf2f6692",
-      "dhash": "e04db246e1b1234e",
+      "sha256": "fd6192d3909c67b8b3f0d7ab77422d39f77ea5891d9700cd94d6a50637acd817",
+      "dhash": "1dcee6d7663c3a93",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 126.93,
-      "luma_std": 66.71,
+      "luma_mean": 183.03,
+      "luma_std": 55.51,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     }
