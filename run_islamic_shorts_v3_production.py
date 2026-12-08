@@ -2761,6 +2761,7 @@ def build_documented_youtube_description(episode: Dict[str, Any], scene_qa_repor
         f"📚 تدقيق تاريخي:\n{meta['historiographical_notes']}\n\n"
         f"📖 المصادر والمراجع التاريخية:\n{sources_str}\n\n"
         f"🖼️ إفصاح وتوثيق المصادر البصرية:\n{meta['visual_disclosure']}\n{visual_credits}\n\n"
+        "الرسومات من تصميمنا. الصوت مولّد بالذكاء الاصطناعي.\n\n"
         + meta.get("hashtags", "#التاريخ_الإسلامي #مخطوطات_منسية #وثائقي #shorts")
     )
     return desc[:4900]
@@ -3420,7 +3421,13 @@ def run_production_pipeline() -> int:
             if not _qa_approved:
                 print(f"\n🚦 بوابة الفحص البصري: الفيديو ولوحة المعاينة جاهزين ({contact_sheet_path}) — الرفع متوقف لحد الاعتماد البصري. اعتمد بإنشاء الملف: {_approve_path}")
 
-        if final_verification["all_passed"] and _qa_approved and MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10"):
+        # === FIX18: منع الجدولة لو سطر الإفصاح الصوتي مش موجود في الوصف ===
+        _DISCLOSURE = "الرسومات من تصميمنا. الصوت مولّد بالذكاء الاصطناعي"
+        _disclosure_ok = _DISCLOSURE in documented_desc
+        if not _disclosure_ok:
+            print("\n🛑 سطر الإفصاح الصوتي («الرسومات من تصميمنا. الصوت مولّد بالذكاء الاصطناعي») مش موجود في الوصف — الرفع والجدولة متوقفين.")
+
+        if _disclosure_ok and final_verification["all_passed"] and _qa_approved and MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10"):
             print(f"\n📤 جاري رفع وجدولة الفيديو على يوتيوب لموعد: {slot_local_cairo}...")
             schedule_info = upload_and_verify_scheduled_youtube_video(
                 video_path=final_video_path,
