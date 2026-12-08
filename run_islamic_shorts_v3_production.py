@@ -3463,17 +3463,19 @@ def run_production_pipeline() -> int:
 
 
 # ===== PATCH 2026-12-08: sagrajas scenes/hashtags (scene 4 pulled a modern portrait) =====
-_SAGRAJAS_HASHTAGS = ("#التاريخ_الإسلامي #مخطوطات_منسية #معركة_الزلاقة #المرابطون "
-                      "#الأندلس #يوسف_بن_تاشفين #وثائقي #short #viral #fyp")
-for _ep in EPISODES:
-    if _ep.get("topic_id") == "sagrajas_zallaqa_1086":
-        _md = _ep.setdefault("historical_metadata", {})
-        _md.setdefault("hashtags", _SAGRAJAS_HASHTAGS)
-        for _sc in _ep.get("scenes", []):
-            if _sc.get("scene_num") == 4:
-                _sc["wikimedia_exact_files"] = ["File:Badajoz - Walls and tower of the Alcazaba.jpg"]
-                _sc["wikimedia_queries"] = ["Alcazaba Badajoz walls", "Badajoz Alcazaba tower"]
-# ===== END PATCH =====
+try:
+    _SAGRAJAS_HASHTAGS = ("#التاريخ_الإسلامي #مخطوطات_منسية #معركة_الزلاقة #المرابطون "
+                          "#الأندلس #يوسف_بن_تاشفين #وثائقي #short #viral #fyp")
+    for _ep in DOCUMENTED_HISTORICAL_EPISODES:
+        if _ep.get("topic_id") == "sagrajas_zallaqa_1086":
+            _md = _ep.setdefault("historical_metadata", {})
+            _md.setdefault("hashtags", _SAGRAJAS_HASHTAGS)
+            for _sc in _ep.get("scenes", []):
+                if _sc.get("scene_num") == 4:
+                    _sc["wikimedia_exact_files"] = ["File:Badajoz - Walls and tower of the Alcazaba.jpg"]
+                    _sc["wikimedia_queries"] = ["Alcazaba Badajoz walls", "Badajoz Alcazaba tower"]
+except Exception as _patch_err:
+    print("PATCH WARNING:", _patch_err)
 
 if __name__ == "__main__":
     sys.exit(run_production_pipeline())
