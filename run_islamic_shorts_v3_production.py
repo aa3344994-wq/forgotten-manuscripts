@@ -3522,7 +3522,7 @@ try:
         "sagrajas_zallaqa_1086": {
             1: ["File:Puerta Nueva de Bisagra, Toledo.jpg"],
             9: ["File:B Osma 85v.jpg"],
-            10: ["File:The Almoravid Koubba. 03.jpg"],
+            10: ["File:الأندلس في عام 1086.png"],
         }
     }
     for _ep in DOCUMENTED_HISTORICAL_EPISODES:
