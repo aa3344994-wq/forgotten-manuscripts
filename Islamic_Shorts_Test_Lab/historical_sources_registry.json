@@ -485,7 +485,7 @@
     ]
   },
   "sagrajas_zallaqa_1086": {
-    "updated_at": "2026-12-08T17:10:01.959482",
+    "updated_at": "2026-12-08T17:31:31.822528",
     "title": "معركة الزلاقة 1086: كيف أوقف المرابطون زحف ألفونسو السادس؟ #التاريخ_الإسلامي #shorts",
     "historical_metadata": {
       "event_name": "معركة الزلاقة (الساجراس) بين المرابطين وملوك الطوائف من جهة وألفونسو السادس ملك قشتالة وليون من جهة أخرى",
@@ -567,7 +567,7 @@
         "scene_num": 8,
         "source": "Wikimedia Commons (File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png, source 3489x1548)",
         "license": "PDM-owner (Author: Florentine Master ca. 1480)",
-        "sha256": "a3c07de2fa43b0ae2d224d0a42a0a9cb1e252cfa14130afc109c94359d10db8a",
+        "sha256": "b5525058729708aedaabfa7059de668c6716652a48abaefa5f4191c43d2670ce",
         "dhash": "c3cfcb1b17279d1f"
       },
       {
@@ -579,10 +579,10 @@
       },
       {
         "scene_num": 10,
-        "source": "Wikimedia Commons (File:Castillo-concepcion-ct11.jpg, source 909x682)",
-        "license": "Public domain (Author: Nanosanchez)",
-        "sha256": "dbcb2757d7c4c72015a49039736e51aaa391b303e1a3667fd3f7b43c7cd8442b",
-        "dhash": "0c49c8ccc6c3f0db"
+        "source": "Wikimedia Commons (File:الأندلس في عام 1086.png, source 2500x2500)",
+        "license": "CC BY-SA 3.0 (Author: معتز الوحيشي)",
+        "sha256": "fd6192d3909c67b8b3f0d7ab77422d39f77ea5891d9700cd94d6a50637acd817",
+        "dhash": "1dcee6d7663c3a93"
       }
     ]
   },
