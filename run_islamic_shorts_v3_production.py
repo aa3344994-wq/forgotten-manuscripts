@@ -3104,8 +3104,8 @@ def upload_and_verify_scheduled_youtube_video(
             "video_id": vid_id,
             "video_url": f"https://youtube.com/shorts/{vid_id}" if vid_id else None,
             "target_date": target_day.isoformat(),
-            "cairo_local_schedule": slot_local_cairo,
-            "utc_publish_at_requested": slot_utc_publish,
+            "cairo_local_schedule": local_cairo_iso,
+            "utc_publish_at_requested": utc_publish_at_iso,
             "utc_publish_at_confirmed": returned_publish_at,
             "privacy_status_confirmed": returned_privacy
         }
@@ -3460,6 +3460,20 @@ def run_production_pipeline() -> int:
         return 1
     return 0
 
+
+
+# ===== PATCH 2026-12-08: sagrajas scenes/hashtags (scene 4 pulled a modern portrait) =====
+_SAGRAJAS_HASHTAGS = ("#التاريخ_الإسلامي #مخطوطات_منسية #معركة_الزلاقة #المرابطون "
+                      "#الأندلس #يوسف_بن_تاشفين #وثائقي #short #viral #fyp")
+for _ep in EPISODES:
+    if _ep.get("topic_id") == "sagrajas_zallaqa_1086":
+        _md = _ep.setdefault("historical_metadata", {})
+        _md.setdefault("hashtags", _SAGRAJAS_HASHTAGS)
+        for _sc in _ep.get("scenes", []):
+            if _sc.get("scene_num") == 4:
+                _sc["wikimedia_exact_files"] = ["File:Badajoz - Walls and tower of the Alcazaba.jpg"]
+                _sc["wikimedia_queries"] = ["Alcazaba Badajoz walls", "Badajoz Alcazaba tower"]
+# ===== END PATCH =====
 
 if __name__ == "__main__":
     sys.exit(run_production_pipeline())
