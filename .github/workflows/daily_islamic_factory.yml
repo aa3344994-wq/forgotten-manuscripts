@@ -85,3 +85,4 @@ jobs:
             Islamic_Shorts_Test_Lab/qa_reports/*
             Islamic_Shorts_Test_Lab/*.json
             Islamic_Shorts_Test_Lab/*.csv
+            Islamic_Shorts_Test_Lab/*.mp4
