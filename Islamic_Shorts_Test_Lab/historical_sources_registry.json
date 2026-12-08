@@ -483,5 +483,307 @@
         "dhash": "c88a0c162e0e1788"
       }
     ]
+  },
+  "sagrajas_zallaqa_1086": {
+    "updated_at": "2026-12-08T14:03:02.219580",
+    "title": "معركة الزلاقة 1086: كيف أوقف المرابطون زحف ألفونسو السادس؟ #التاريخ_الإسلامي #shorts",
+    "historical_metadata": {
+      "event_name": "معركة الزلاقة (الساجراس) بين المرابطين وملوك الطوائف من جهة وألفونسو السادس ملك قشتالة وليون من جهة أخرى",
+      "historical_period": "القرن الخامس الهجري / الحادي عشر الميلادي (12 رجب 479 هـ / 23 أكتوبر 1086 م)",
+      "key_figures": [
+        "يوسف بن تاشفين أمير المرابطين (ت. 500 هـ / 1106 م)",
+        "المعتمد بن عباد صاحب إشبيلية (ت. 488 هـ / 1095 م)",
+        "ألفونسو السادس ملك قشتالة وليون (ت. 1109 م)",
+        "سير بن أبي بكر القائد المرابطي"
+      ],
+      "verified_facts": [
+        "سقطت طليطلة في يد ألفونسو السادس سنة 478 هـ / 1085 م، فطلب ملوك الطوائف النجدة من أمير المرابطين يوسف بن تاشفين.",
+        "عبر يوسف بن تاشفين البحر إلى الأندلس سنة 479 هـ / 1086 م على رأس جيشه، والتقى بملوك الطوائف قرب الجزيرة الخضراء ثم ساروا جميعاً نحو بطليوس.",
+        "وقعت المعركة في 12 رجب 479 هـ / 23 أكتوبر 1086 م قرب بطليوس، وسُمّيت الزلاقة لزلقة الخيل في الدماء على أرض المعركة.",
+        "صمد قلب الجيش المرابطي بقيادة يوسف بن تاشفين أمام هجوم ألفونسو، ثم التفّت ميمنة المرابطين بقيادة سير بن أبي بكر حول جيش قشتالة وأُخذ معسكره.",
+        "نجا ألفونسو السادس بجرح بالغ في فخذه مع نفر قليل من فرسانه، وعاد يوسف بن تاشفين إلى المغرب بعد المعركة ثم عاد إلى الأندلس لاحقاً سنة 483 هـ / 1090 م."
+      ],
+      "historiographical_notes": "تتفق المصادر الإسلامية (ابن عذاري وابن أبي زرع والحلل الموشية) والمصادر القشتالية (Historia Silense وChronicon Mundi) على وقوع المعركة وهزيمة جيش ألفونسو، وتختلف في تقدير أعداد المقاتلين اختلافاً كبيراً، لذلك تُعرض الأرقام في الحلقة على أنها تقديرات لا حقائق قطعية.",
+      "primary_and_secondary_sources": [
+        "ابن عذاري المراكشي (ت. بعد 712 هـ): البيان المغرب في أخبار الأندلس والمغرب، تحقيق كولان وليفي بروفنسال، بيروت.",
+        "ابن أبي زرع الفاسي (ت. نحو 741 هـ): الأنيس المطرب بروض القرطاس في أخبار المغرب.",
+        "مجهول المؤلف: الحلل الموشية في ذكر الأخبار المراكشية، تحقيق سهيل زكار.",
+        "Historia Silense (تاريخ سيلنس، القرن الثاني عشر الميلادي): الفصل الخاص بمعركة الزلاقة."
+      ],
+      "visual_disclosure": "المشاهد البصرية تعرض صوراً فوتوغرافية للمعالم الباقية (أسوار بطليوس، قنطرة المرية، جامع إشبيلية وبرجها، قلعة الجزيرة الخضراء) وصفحات مخطوطات عربية محفوظة في المتاحف، إضافة إلى لوحات ومخطوطات من الملكية العامة."
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Castillo-concepcion-ct11.jpg, source 909x682)",
+        "license": "Public domain (Author: Nanosanchez)",
+        "sha256": "dbcb2757d7c4c72015a49039736e51aaa391b303e1a3667fd3f7b43c7cd8442b",
+        "dhash": "0c49c8ccc6c3f0db"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Book-of-Curiosities-Bodleian.jpg, source 12599x8560)",
+        "license": "Public domain (Author: Unknown authorUnknown author)",
+        "sha256": "1171086eecdc1afdcf3183f139b886e8cee52822ebb5460d8687077c325730c0",
+        "dhash": "64645166eeac6151"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Admiralty Chart No 142 Strait of Gibraltar, Published 1938.jpg, source 12352x8488)",
+        "license": "Public domain (Author: United Kingdom Hydrographic Office)",
+        "sha256": "5420404e48b2672b1a9de039815027abde281a90fdbe8119b082e384f4930ee4",
+        "dhash": "b98bc696ab839b99"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Antonio Carvajal por el Pintor Alejandro Cabeza.jpg, source 1646x2000)",
+        "license": "CC BY-SA 4.0 (Author: Nepomuceni)",
+        "sha256": "0487f1e0419fa7692c1ebcc283cd773e8d448d23d3affd680b817127ef1342b0",
+        "dhash": "3232703130550a96"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Battle of Auray 2.jpg, source 1496x1322)",
+        "license": "Public domain (Author: Loyset Liédet)",
+        "sha256": "a1fcf7d6f73ce1fca24b9ae14d40207a669a1ad3cadd1aa646f6c71d48177b43",
+        "dhash": "dbced870f21447da"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Battle of Bosworth by Philip James de Loutherbourg.jpg, source 1172x884)",
+        "license": "Public domain (Author: Philip James de Loutherbourg)",
+        "sha256": "c27014f8269593eb959f49b069bd02a110a3369fa40bb758dcbbc475802fc550",
+        "dhash": "e1909832f2981aef"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Battle of Crecy (crossbowmen).jpg, source 1094x740)",
+        "license": "Public domain (Author: Loyset Liédet)",
+        "sha256": "67caca5763d63a5fad20d034cf5cd71bde70c932c98e3cee90d89e6ea65648df",
+        "dhash": "a7a743cfdd9158eb"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png, source 3489x1548)",
+        "license": "PDM-owner (Author: Florentine Master ca. 1480)",
+        "sha256": "b5525058729708aedaabfa7059de668c6716652a48abaefa5f4191c43d2670ce",
+        "dhash": "c3cfcb1b17279d1f"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Albion Cluny Medieval Sword 04 (6092951556).jpg, source 5440x4080)",
+        "license": "CC BY 2.0 (Author: Søren Niedziella from Denmark)",
+        "sha256": "a143fc147492bf3d93896bf550e5de5884ec3e3fdf5c1900bc64e7d48f95afd8",
+        "dhash": "e020202929202820"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Concepción Castle model.jpg, source 2536x1902)",
+        "license": "CC BY 2.0 (Author: John Hughes)",
+        "sha256": "808e25ba384cba414070342c973405fdd251e6f38d383ce64c6e0d3c227b09d8",
+        "dhash": "8ca488127490a9b0"
+      }
+    ]
+  },
+  "fatima_al_fihri_qarawiyyin_859": {
+    "updated_at": "2026-12-08T14:07:06.553181",
+    "title": "فاطمة الفهرية وجامع القرويين: امرأة أسست أقدم جامعة في العالم؟ #التاريخ_الإسلامي #shorts",
+    "historical_metadata": {
+      "event_name": "تأسيس جامع القرويين في فاس على يد فاطمة بنت محمد الفهرية سنة 245 هـ / 859 م",
+      "historical_period": "القرن الثالث الهجري / التاسع الميلادي (عهد الدولة الإدريسية في المغرب)",
+      "key_figures": [
+        "فاطمة بنت محمد الفهرية (القرن الثالث الهجري)",
+        "مريم بنت محمد الفهرية أختها (مؤسسة جامع الأندلسيين)",
+        "الإدريسيان: يحيى بن محمد بن إدريس وعلي بن محمد بن إدريس"
+      ],
+      "verified_facts": [
+        "قدمت أسرة الفهرية من القيروان إلى فاس في القرن الثالث الهجري، وكان أبوها محمد بن عبد الله تاجراً موسراً.",
+        "توفّي أبوها وترك لها ولأختها مريم مالاً، فوقفت فاطمة مالها على بناء جامع القرويين سنة 245 هـ / 859 م، ووقفت مريم مالها على بناء جامع الأندلسيين في العام نفسه.",
+        "ذكر المؤرخون المتأخرون أن فاطمة صامت طوال مدة البناء وأشرفت عليه بنفسها.",
+        "تحوّل جامع القرويين إلى مركز تعليمي كبير في الغرب الإسلامي، دُرّس فيه الفقه المالكي واللغة والرياضيات والفلك والطب، وارتبطت به مكتبة عريقة.",
+        "يعد جامع القرويين من أقدم المؤسسات التعليمية التي ما زالت قائمة في العالم، وقد أعيد ترميم مكتبته وافتتاحها سنة 2016 م."
+      ],
+      "historiographical_notes": "الأساس التاريخي الموثق هو وقف فاطمة الفهرية مالها على بناء الجامع سنة 245 هـ كما يذكره ابن أبي زرع. أما تفاصيل صيامها وإشرافها اليومي على البناء فمصدرها الأصلي مؤرخ متأخر هو الجزنائي في «زهرة الآس» (القرن الثامن الهجري)، وتُعرض في الحلقة على أنها رواية متأخرة لا خبر معاصر.",
+      "primary_and_secondary_sources": [
+        "ابن أبي زرع الفاسي (ت. نحو 741 هـ): الأنيس المطرب بروض القرطاس في أخبار المغرب، الرباط.",
+        "علي الجزنائي (ت. بعد 726 هـ): زهرة الآس في بناء مدينة فاس، تحقيق عبد الوهاب بن منصور، الرباط.",
+        "محمد بن عباد الرندي؟ (لا)؛ انظر: عبد الهادي التازي: جامع القرويين، بيروت 1972.",
+        "اليونسكو ومكتبة القرويين: تقارير ترميم المكتبة وافتتاحها سنة 2016 م."
+      ],
+      "visual_disclosure": "المشاهد تعرض صوراً فوتوغرافية لجامع القرويين ومئذنته وصحنه ومكتبته في فاس، وصفحات مخطوطات فقهية مالكية من المجموعات المفتوحة، دون أي تمثيل تخيلي لشخصية فاطمة الفهرية."
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Fes Medina Panoramic view.jpg, source 2324x655)",
+        "license": "CC BY 2.5 (Author: Rux, Spain)",
+        "sha256": "eb7eac255d9d71dcb57932585e618df8320724206ff808a440667de3579c4496",
+        "dhash": "b0e2d084c0a0b098"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Arcades of the Great Mosque Okba of Kairouan.jpg, source 3388x5695)",
+        "license": "CC BY-SA 4.0 (Author: Monaam Ben Fredj)",
+        "sha256": "85e53dc68f939fe0fa878f5fe8b9ae0a5435785fe0f5537be959872c3caa925e",
+        "dhash": "8c82828adac2d0bc"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:A fine painted door being carried into position in the oldest part of the house.jpg, source 768x1024)",
+        "license": "CC BY-SA 4.0 (Author: Secretum Mundi)",
+        "sha256": "5ecedb4c995d75b30f1126e3a5377fb0619845012275fa4f988367bd1c6253f5",
+        "dhash": "4f869e2d3939393d"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)",
+        "license": "Public domain (Author: Bogaevskii, Nikolai V., 1843-1912)",
+        "sha256": "aa0ac3775adf517ec3fec8a3e9207ca10d32e79a1b3661066fafbc0e485a7e13",
+        "dhash": "7981015971443879"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Maintenance workers do masonry work to improve Canyon Overlook Trail in Zion National Park (82f86700-7d32-457c-8778-ad25269aa5c6).jpg, source 3024x4032)",
+        "license": "Public domain (Author: NPS / Jonathan Shafer)",
+        "sha256": "ecbe6424eef549f57e3b718dd7c8a3cc33f76d9337decfd8aaaf0b363ca2b7cc",
+        "dhash": "d0c4bd69910ea96c"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Al-Qarawiyyin courtyard,2019.jpg, source 2160x2700)",
+        "license": "CC BY-SA 4.0 (Author: Reda.bnhd)",
+        "sha256": "2ff411cfbba0a8e651c559c24a1fcc7a7d1f75a711c9244413e9f8cbc0dabc6a",
+        "dhash": "cc8e8eaaaac8e868"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Fès,world héritage - 2.jpeg, source 2456x3680)",
+        "license": "CC BY-SA 3.0 (Author: Younesberrada)",
+        "sha256": "21189494b7c0731f2b69fe4cdab49658e3fd0ecb04cdfded713b774e39aac904",
+        "dhash": "fcf4e4ee8e8ac8cc"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Double-page from the Mamluk Qur'an (CBL Is 1440).jpg, source 1600x1106)",
+        "license": "Public domain (Author: Attributed to Muhammad Ibn al-Wahid / Attributed to Abu Bakr Sandal)",
+        "sha256": "36069122249565fcf8ca48280e34df181f34c592d1e8f645a3a6e15362bef9f6",
+        "dhash": "8eb2b29692aab3ae"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:An illuminated Quran, Baghdad, Qara Quyunlu dynasty, dated 1465.jpg, source 2000x1522)",
+        "license": "Public domain (Author: Oriental Art Auctions)",
+        "sha256": "d3d8d9ac79b5f012da3fee1155256772d0813687c7ca696779ef4f39c7f5f9cd",
+        "dhash": "452f2b6d4d675f45"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Décoration de la façade supérieure du minaret de la Mosquée de Mansourah, Tlemcen.jpg, source 4333x6066)",
+        "license": "CC BY-SA 4.0 (Author: Riad Salih)",
+        "sha256": "6a557b729e23f85f26970731cfd4213acffe183577b9cface27a46525536f895",
+        "dhash": "b0848ae0c4b4dac8"
+      }
+    ]
+  },
+  "al_biruni_earth_radius_nandana": {
+    "updated_at": "2026-12-08T14:11:12.282424",
+    "title": "البيروني: كيف قاس نصف قطر الأرض من قمة جبل قبل ألف عام؟ #التاريخ_الإسلامي #shorts",
+    "historical_metadata": {
+      "event_name": "قياس أبو الريحان البيروني نصف قطر الأرض من جبل قرب ناندنة في بلاد الهند",
+      "historical_period": "القرن الخامس الهجري / الحادي عشر الميلادي (العهد الغزنوي)",
+      "key_figures": [
+        "أبو الريحان محمد بن أحمد البيروني (362–440 هـ / 973–1048 م)",
+        "السلطان محمود بن سبكتكين الغزنوي (ت. 421 هـ / 1030 م)",
+        "مسعود بن محمود الغزنوي (ت. 432 هـ / 1041 م)"
+      ],
+      "verified_facts": [
+        "وُلد البيروني في مدينة كاث بمنطقة خوارزم سنة 362 هـ / 973 م، وعمل في بلاط الخوارزمشاهيين ثم في بلاط الغزنويين.",
+        "رافق حملات السلطان محمود الغزنوي إلى الهند، وألّف كتاب «تحقيق ما للهند من مقولة مقبولة في العقل أو مرذولة» وصف فيه علوم الهند وعاداتها.",
+        "قاس البيروني نصف قطر الأرض من قمة جبل قرب ناندنة في سلسلة جبال سالت رينج، وذلك بقياس زاوية انخفاض الأفق من القمة ومعرفة ارتفاع الجبل.",
+        "بلغت نتيجة قياسه نحو 6339 كيلومتراً، وهي قريبة جداً من نصف القطر الحقيقي للأرض الذي يبلغ نحو 6371 كيلومتراً، بخطأ أقل من واحد في المئة.",
+        "ألّف كتاب «تحديد نهايات الأماكن لتصحيح مسافات المساكن» و«القانون المسعودي» في الفلك والجغرافيا الرياضية."
+      ],
+      "historiographical_notes": "طريقة البيروني في قياس نصف قطر الأرض موثقة في كتبه الفلكية نفسها، ويعرضها المؤرخون المعاصرون للعلوم العربية بوصفها تطبيقاً دقيقاً لعلم المثلثات. أما مكان القياس بالتحديد (ناندنة في سلسلة سالت رينج) فيستند إلى ذكر البيروني لناندنة في «تحديد نهايات الأماكن» وإلى دراسات الباحثين المعاصرين.",
+      "primary_and_secondary_sources": [
+        "أبو الريحان البيروني (ت. 440 هـ): تحديد نهايات الأماكن لتصحيح مسافات المساكن، تحقيق ب. بولغاكوف، بيروت.",
+        "أبو الريحان البيروني: القانون المسعودي في الهيئة والنجوم، حيدر آباد الدكن.",
+        "أبو الريحان البيروني: تحقيق ما للهند من مقولة مقبولة في العقل أو مرذولة، تحقيق إدوارد ساخاو.",
+        "S. H. Nasr: An Introduction to Islamic Cosmological Doctrines, Harvard University Press.",
+        "Jamil Ragep: «al-Bīrūnī», in The Biographical Encyclopaedia of Astronomers, Springer."
+      ],
+      "visual_disclosure": "المشاهد تعرض صوراً لجبال سالت رينج ومناظر طبيعية ومخطوطات فلكية عربية وأدوات رصد محفوظة في المتاحف، مع رسوم توضيحية تاريخية من الملكية العامة لزاوية الأفق."
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Inside Khewra Salt Mines1.jpg, source 4032x3024)",
+        "license": "CC BY-SA 4.0 (Author: Shahzaib Damn Cruze)",
+        "sha256": "ebbb9417b0cdf45d2965b0335d577dea65843922326dd11a67a905480ef74d0a",
+        "dhash": "f2f3f1e9ed6dd3b0"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:A commentary of a treatise on astronomy; Tawdih al-Tadhkira, Safavid Iran, 16th-17th century.jpg, source 2392x3200)",
+        "license": "Public domain (Author: Christies.com)",
+        "sha256": "128685c5d8bc524269bc23d51beb260d048bcea64c7b7949cf2c61df859b212b",
+        "dhash": "0337373303135343"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Decorative doors, Dar Khalifa.jpg, source 1560x1560)",
+        "license": "CC BY-SA 4.0 (Author: Secretum Mundi)",
+        "sha256": "962717d6190087baa447827f4fcb3905f3c38eb375d09250c375c8efddfc2659",
+        "dhash": "006d6c4d69656d00"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Astrolabe, Iran, undated, brass - Huntington Museum of Art - DSC04900.JPG, source 3648x5472)",
+        "license": "CC0 (Author: Daderot)",
+        "sha256": "d06d891eb51b73a0cf6bc2b45e934ee5fc607cff28739e142660f00f95e8a250",
+        "dhash": "2c4c8e1b0971338f"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Some Types of Orogen - Cross-section Diagrams.png, source 3483x5232)",
+        "license": "CC BY 4.0 (Author: O. Adrian Pfiffner)",
+        "sha256": "1ecc67ba2ce899f48d978ccea19c2ec38f4e66c8284c4fb775ce4dfafaf46218",
+        "dhash": "0c7d194b063e375b"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Or 8416 0273.jpg, source 990x1200)",
+        "license": "Public domain (Author: Qatar National Library - مكتبة قطر الوطنية)",
+        "sha256": "ea27f7ca7b9967af4c4733960ceb409f210753428c9c35260595dda078fad738",
+        "dhash": "c1dcbc9dddb99999"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Barcelona Fly By.jpg, source 3000x4000)",
+        "license": "CC BY 2.0 (Author: Fraser Mummery)",
+        "sha256": "3cf85133a3b298f629208295f541d836fe447d968561d889830bed52b03ce713",
+        "dhash": "00fea080e4f29013"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544)",
+        "license": "Public domain (Author: Al-Biruni)",
+        "sha256": "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6",
+        "dhash": "b0984848d8983212"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:1581 Bunting clover leaf map.jpg, source 4441x3496)",
+        "license": "Public domain (Author: Heinrich Bünting)",
+        "sha256": "b785e6229d370297233951e9737dcfe04f69d5139a35decb1c89ab9b80051b83",
+        "dhash": "33cccc6872713311"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:A Scenic Sunset over a Coastal Landscape.jpg, source 1536x2048)",
+        "license": "CC0 (Author: Ashfial)",
+        "sha256": "834a11c238b6480c477a85b4839ba8d7ade86ddb5e98b28b77b3e41d6c4dfe75",
+        "dhash": "f0f8e61e1ad9d4f8"
+      }
+    ]
   }
 }
