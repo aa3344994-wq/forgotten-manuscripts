@@ -485,7 +485,7 @@
     ]
   },
   "sagrajas_zallaqa_1086": {
-    "updated_at": "2026-12-08T14:03:02.219580",
+    "updated_at": "2026-12-08T15:20:21.992424",
     "title": "معركة الزلاقة 1086: كيف أوقف المرابطون زحف ألفونسو السادس؟ #التاريخ_الإسلامي #shorts",
     "historical_metadata": {
       "event_name": "معركة الزلاقة (الساجراس) بين المرابطين وملوك الطوائف من جهة وألفونسو السادس ملك قشتالة وليون من جهة أخرى",
@@ -578,10 +578,10 @@
       },
       {
         "scene_num": 10,
-        "source": "Wikimedia Commons (File:Concepción Castle model.jpg, source 2536x1902)",
-        "license": "CC BY 2.0 (Author: John Hughes)",
-        "sha256": "808e25ba384cba414070342c973405fdd251e6f38d383ce64c6e0d3c227b09d8",
-        "dhash": "8ca488127490a9b0"
+        "source": "Wikimedia Commons (File:Castillo-concepcion-ct15.jpg, source 596x795)",
+        "license": "Public domain (Author: Nanosanchez)",
+        "sha256": "f51f1475f89a1ab0b6b7dd81fd6a7c659dc0e1c1b3762430258885f06a011b96",
+        "dhash": "98787cdcc8c8ccc0"
       }
     ]
   },
