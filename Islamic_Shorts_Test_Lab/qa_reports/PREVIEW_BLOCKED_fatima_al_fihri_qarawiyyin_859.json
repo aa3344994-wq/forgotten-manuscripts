@@ -20,12 +20,12 @@
     {
       "scene": 4,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)"
+      "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)"
     },
     {
       "scene": 5,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:جامع القرويين بفاس.jpg, source 4080x3060)"
+      "source": "Wikimedia Commons (File:Qarawiyyin floor plan.png, source 1714x1943)"
     },
     {
       "scene": 6,
@@ -35,7 +35,7 @@
     {
       "scene": 7,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg, source 3000x4000)"
+      "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)"
     },
     {
       "scene": 8,
@@ -113,34 +113,36 @@
       "shot_type": "لقطة واسعة لبناء قيد الإنشاء (Construction Shot)",
       "arabic_sentence": "وفي سنة خمس وأربعين ومئتين، بدأ بناء جامع القرويين.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_04_4k.jpg",
-      "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)",
-      "license": "CC BY-SA 4.0 (Author: RACHID BAYA)",
-      "native_resolution": "1920x2560",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)",
+      "license": "Public domain (Author: Bogaevskii, Nikolai V., 1843-1912)",
+      "native_resolution": "1419x1024",
+      "output_resolution": "2160x3840 (Upscaled from 1419x1024 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0",
-      "dhash": "6167c7c393130e5a",
+      "sha256": "aa0ac3775adf517ec3fec8a3e9207ca10d32e79a1b3661066fafbc0e485a7e13",
+      "dhash": "7981015971443879",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 85.27,
-      "luma_std": 57.02,
+      "luma_mean": 98.7,
+      "luma_std": 55.09,
       "decision": "مقبول (Approved)",
-      "attempt_history": []
+      "attempt_history": [
+        "بحث Wikimedia Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Plan, Elevation, and Sections WDL3580.png, source 1359x1024) مرفوضة بصرياً: مشهد سادة أو باهت عديم التفاصيل (التباين المعياري=14.8 < 16.0)"
+      ]
     },
     {
       "scene_num": 5,
       "shot_type": "لقطة متوسطة لعمال بناء بالحجر (Masonry Work Shot)",
       "arabic_sentence": "وتذكر رواية متأخرة أن فاطمة صامت طوال البناء وأشرفت عليه.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_05_4k.jpg",
-      "source": "Wikimedia Commons (File:جامع القرويين بفاس.jpg, source 4080x3060)",
-      "license": "CC BY-SA 4.0 (Author: Ideophagous)",
-      "native_resolution": "1920x1440",
-      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Qarawiyyin floor plan.png, source 1714x1943)",
+      "license": "CC BY-SA 4.0 (Author: Robert Prazeres)",
+      "native_resolution": "1714x1943",
+      "output_resolution": "2160x3840 (Upscaled from 1714x1943 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "045b3aa703febabd222b6a06c27a35aaef29c916c8bf52a44512be16422a9fb5",
-      "dhash": "c0c4e4e4a4060958",
+      "sha256": "1164f4a48ed18254b2f7ea8a44e1dd1eee2a8ca115d073e23c2ad181997e3a8c",
+      "dhash": "2c3f3b4d4d6e3733",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 147.81,
-      "luma_std": 52.91,
+      "luma_mean": 231.92,
+      "luma_std": 59.8,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     },
@@ -167,16 +169,16 @@
       "shot_type": "لقطة لمئذنة الجامع المربعة (Minaret Shot)",
       "arabic_sentence": "وتحول القرويين إلى مركز للفقه واللغة والرياضيات.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_07_4k.jpg",
-      "source": "Wikimedia Commons (File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg, source 3000x4000)",
+      "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)",
       "license": "CC BY-SA 4.0 (Author: RACHID BAYA)",
       "native_resolution": "1920x2560",
       "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "e7adef62d52a87b8486a9306a14c50beae63355e9373e2963d5c24693296fb13",
-      "dhash": "b01133313124c683",
+      "sha256": "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0",
+      "dhash": "6167c7c393130e5a",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 93.73,
-      "luma_std": 63.51,
+      "luma_mean": 85.27,
+      "luma_std": 57.02,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     },
