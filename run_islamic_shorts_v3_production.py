@@ -2049,7 +2049,317 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'wikimedia_queries': ['sunset over mountains silhouette',
                                    'old map Mediterranean',
                                    'brass astrolabe']}]}
-]
+,
+  {'topic_id': 'ibn_khaldun_meets_timur_1401',
+  'legacy_id': 'ibn_khaldun_timur',
+  'title': 'ابن خلدون أمام تيمور لنك: لقاء المؤرخ والفاتح أمام دمشق! #مخطوطات_منسية #shorts',
+  'historical_metadata': {'event_name': 'لقاء ابن خلدون مع تيمور لنك في حصار دمشق',
+                          'historical_period': 'سنة 803 هـ / 1401 م (أوائل القرن الخامس عشر '
+                                               'الميلادي)',
+                          'key_figures': ['عبد الرحمن بن خلدون (732-808 هـ / 1332-1406 م)',
+                                          'تيمور لنك (736-807 هـ / 1336-1405 م)',
+                                          'السلطان المملوكي فرج بن برقوق (ت. 815 هـ / 1412 م)'],
+                          'verified_facts': ['رافق ابن خلدون سنة 1401 م حملة السلطان المملوكي فرج '
+                                             'بن برقوق إلى الشام لمواجهة تيمور الذي حاصر دمشق.',
+                                             'سجّل ابن خلدون لقاءاته بتيمور بنفسه في سيرته «التعريف '
+                                             'بابن خلدون ورحلته غرباً وشرقاً».',
+                                             'أنزل ابن خلدون من سور دمشق بحبل للتفاوض مع تيمور، ثم '
+                                             'دارت بينهما سلسلة لقاءات سأله فيها تيمور عن أحوال '
+                                             'بلاد المغرب.',
+                                             'كتب ابن خلدون تقريراً عن تاريخ التتار وعن شخصية '
+                                             'تيمور، وأرسله إلى حكام فاس المرينيين.',
+                                             'احترقت دمشق بعد رحيل ابن خلدون عنها في أثناء الحصار '
+                                             'سنة 1401 م.'],
+                          'historiographical_notes': 'تفاصيل الحوار ومجرياته مصدرها ابن خلدون نفسه '
+                                                     'في «التعريف»، فتُنسب إليه بصيغة «يروي ابن '
+                                                     'خلدون» ولا تُعرض كرواية محايدة. أما تاريخ '
+                                                     'سقوط دمشق سنة 1401 م فمتفق عليه في المصادر '
+                                                     'المملوكية والفارسية.',
+                          'primary_and_secondary_sources': ['ابن خلدون: التعريف بابن خلدون ورحلته '
+                                                            'غرباً وشرقاً، تحقيق محمد بن تاويت '
+                                                            'الطنجي، القاهرة.',
+                                                            'ابن خلدون: كتاب العبر وديوان المبتدأ '
+                                                            'والخبر (المقدمة).',
+                                                            'ابن حجر العسقلاني: إنباء الغمر بأبناء '
+                                                            'العمر (أحداث سنة 803 هـ).',
+                                                            'المقريزي: السلوك لمعرفة دول الملوك.',
+                                                            'Walter J. Fischel: Ibn Khaldun and '
+                                                            'Tamerlane, University of California '
+                                                            'Press, 1952.'],
+                          'visual_disclosure': 'المشاهد تعرض صفحات بخط ابن خلدون من نسخة «المقدمة» '
+                                               'المحفوظة في مكتبة عاطف أفندي، ومنمنمات فارسية '
+                                               'ومغولية من القرن الخامس عشر فصاعداً تصور تيمور '
+                                               'وحصار دمشق، وكلها من الملكية العامة أو بترخيص حر، '
+                                               'وهي تصوير لاحق للحدث وليست معاصرة له.'},
+  'scenes': [{'scene_num': 1,
+              'shot_type': 'لقطة قريبة لصفحة مخطوطة بخط المؤلف (Autograph Manuscript Close-Up)',
+              'is_night_scene': False,
+              'arabic_sentence': 'في سنة ثمانمئة وثلاث، وقف أعظم مؤرخ عربي أمام تيمور لنك.',
+              'caption_chunks': ['في سنة ٨٠٣ هـ (١٤٠١ م):', 'وقف أعظم مؤرخ عربي', 'أمام تيمور لنك!'],
+              'wikimedia_exact_files': ['File:Ibn Khaldūn autograph, al-Muqaddima, MS Atıf Efendi '
+                                        '1936, f. 7a.png',
+                                        'File:Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf '
+                                        'Efendi 1936, f. 7a.png'],
+              'wikimedia_queries': ['Ibn Khaldun autograph Muqaddima',
+                                    'Muqaddima manuscript Atif Efendi',
+                                    'Ibn Khaldun handwriting']},
+             {'scene_num': 2,
+              'shot_type': 'لقطة لصفحة عنوان من المقدمة (Title Page Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'هو ابن خلدون، صاحب «المقدمة» ومؤسس علم العمران البشري.',
+              'caption_chunks': ['هو ابن خلدون', 'صاحب «المقدمة»', 'ومؤسس علم العمران البشري!'],
+              'wikimedia_exact_files': ['File:Ibn Khaldūn, Sayr mulhimah min al-Sharq '
+                                        'wa-al-Gharb.png',
+                                        'File:Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf '
+                                        'Efendi 1936, f. 7a.png'],
+              'wikimedia_queries': ['Ibn Khaldun portrait',
+                                    'Muqaddima manuscript page',
+                                    'Ibn Khaldun book']},
+             {'scene_num': 3,
+              'shot_type': 'لقطة قريبة لصفحة مخطوطة عربية (Arabic Manuscript Page)',
+              'is_night_scene': False,
+              'arabic_sentence': 'رافق حملة السلطان المملوكي فرج بن برقوق إلى دمشق.',
+              'caption_chunks': ['رافق حملة السلطان فرج بن برقوق', 'إلى دمشق', 'سنة ٨٠٣ هـ!'],
+              'wikimedia_exact_files': ['File:Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf '
+                                        'Efendi 1936, f. 7a.png',
+                                        'File:Ibn Khaldūn autograph, al-Muqaddima, MS Atıf Efendi '
+                                        '1936, f. 7a.png'],
+              'wikimedia_queries': ['Mamluk Sultan Faraj',
+                                    'Arabic historical manuscript',
+                                    'Damascus old city']},
+             {'scene_num': 4,
+              'shot_type': 'لقطة لمنمنمة تصور تيمور (Timur Miniature Portrait)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وكان تيمور قد حاصر دمشق بجيشه، فخاف الناس وطلبوا الأمان.',
+              'caption_chunks': ['وكان تيمور قد حاصر دمشق', 'فخاف الناس', 'وطلبوا الأمان!'],
+              'wikimedia_exact_files': ['File:Timur (earliest known portrait), Timurid genealogy, '
+                                        '1405-1409, Samarkand (TSMK, H2152).jpg',
+                                        'File:Timur seated (earliest known portrait), Timurid '
+                                        'genealogy, 1405-1409, Samarkand (TSMK, H2152).jpg'],
+              'wikimedia_queries': ['Timur portrait Timurid genealogy',
+                                    'Timur seated portrait',
+                                    'Tamerlane miniature']},
+             {'scene_num': 5,
+              'shot_type': 'لقطة لمنمنمة حصار مدينة (Siege Miniature Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'فأنزل ابن خلدون من سور المدينة بحبل ليتفاوض مع تيمور.',
+              'caption_chunks': ['فأنزل ابن خلدون من السور', 'بحبل', 'ليتفاوض مع تيمور!'],
+              'wikimedia_exact_files': ['File:The defeat of Damascus. Timur watches the flames as '
+                                        'the city burns. Ẓafarnāmah, 16th century, Shiraz (British '
+                                        'Library, IO Islamic 137), f. 358r.png',
+                                        'File:Behzad timur egyptian.jpg'],
+              'wikimedia_queries': ['Zafarnama Timur Damascus',
+                                    'Timur miniature siege',
+                                    'Behzad Timur']},
+             {'scene_num': 6,
+              'shot_type': 'لقطة لمنمنمة لقاء بين حاكم وعالم (Meeting Miniature Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وسجّل ابن خلدون في سيرته «التعريف» سلسلة لقاءات مع تيمور.',
+              'caption_chunks': ['وسجّل في سيرته «التعريف»', 'سلسلة لقاءات', 'مع تيمور لنك!'],
+              'wikimedia_exact_files': ['File:Behzad timur egyptian.jpg',
+                                        'File:Portret van Timur, ook wel genoemd Tamerlan, '
+                                        'RP-T-00-3186-1B.jpg'],
+              'wikimedia_queries': ['Timur meeting miniature',
+                                    'Timur portrait drawing',
+                                    'Timur and scholars']},
+             {'scene_num': 7,
+              'shot_type': 'لقطة لمنمنمة بلاط شرقي (Court Miniature Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'سأله تيمور بالتفصيل عن بلاد المغرب وأحوال ملوكها.',
+              'caption_chunks': ['سأله تيمور بالتفصيل', 'عن بلاد المغرب', 'وأحوال ملوكها!'],
+              'wikimedia_exact_files': ['File:Timur, 1630 artist, India.jpg',
+                                        'File:"Sultan Bayazid before Timur", Folio from an '
+                                        'Akbarnama (History of Akbar) MET ISL96.jpg'],
+              'wikimedia_queries': ['Sultan Bayazid before Timur Akbarnama',
+                                    'Timur court miniature',
+                                    'Timur India portrait']},
+             {'scene_num': 8,
+              'shot_type': 'لقطة قريبة لمنمنمة تيمور على العرش (Timur Enthroned Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وكتب تقريراً عن تاريخ التتار وشخصية تيمور أرسله لحكام فاس.',
+              'caption_chunks': ['وكتب تقريراً عن التتار', 'وعن شخصية تيمور', 'أرسله لحكام فاس!'],
+              'wikimedia_exact_files': ['File:Timur genealogical portrait, 1405-1409, Samarkand '
+                                        '(TSMK, H2152).jpg',
+                                        'File:Portret van Timur, ook wel genoemd Tamerlan, '
+                                        'RP-T-00-3186-1B.jpg'],
+              'wikimedia_queries': ['Timur genealogical portrait Samarkand',
+                                    'Tamerlane portrait',
+                                    'Timur drawing']},
+             {'scene_num': 9,
+              'shot_type': 'لقطة لمنمنمة مدينة تحترق (Burning City Miniature)',
+              'is_night_scene': False,
+              'arabic_sentence': 'لكن دمشق احترقت بعدها، وبقيت روايته شاهداً على اللقاء.',
+              'caption_chunks': ['لكن دمشق احترقت بعدها', 'وبقيت روايته', 'شاهداً على اللقاء!'],
+              'wikimedia_exact_files': ['File:The defeat of Damascus. Timur watches the flames as '
+                                        'the city burns. Ẓafarnāmah, 16th century, Shiraz (British '
+                                        'Library, IO Islamic 137), f. 358r.png',
+                                        'File:Timur seated (earliest known portrait), Timurid '
+                                        'genealogy, 1405-1409, Samarkand (TSMK, H2152).jpg'],
+              'wikimedia_queries': ['Timur Damascus flames Zafarnama',
+                                    'Damascus siege miniature',
+                                    'Timur burning city']},
+             {'scene_num': 10,
+              'shot_type': 'لقطة ختامية لصفحة المقدمة بخط المؤلف (Finale Autograph Page)',
+              'is_night_scene': False,
+              'arabic_sentence': 'فالتقى المؤرخ والفاتح، وبقي التاريخ وحده الحكم! اشترك الآن.',
+              'caption_chunks': ['فالتقى المؤرخ والفاتح',
+                                 'وبقي التاريخ وحده الحكم!',
+                                 'اشترك الآن لمزيد من التاريخ الموثق!'],
+              'wikimedia_exact_files': ['File:Ibn Khaldūn autograph, al-Muqaddima, MS Atıf Efendi '
+                                        '1936, f. 7a.png',
+                                        'File:Ibn Khaldūn, Sayr mulhimah min al-Sharq '
+                                        'wa-al-Gharb.png'],
+              'wikimedia_queries': ['Ibn Khaldun Muqaddima autograph',
+                                    'Ibn Khaldun portrait',
+                                    'Muqaddima manuscript']}]},
+  {'topic_id': 'sankore_timbuktu_manuscripts',
+  'legacy_id': 'timbuktu_manuscripts',
+  'title': 'تمبكتو: مدينة المخطوطات التي كانت الكتب فيها أغلى من الذهب! #مخطوطات_منسية #shorts',
+  'historical_metadata': {'event_name': 'جامع سنكري ومدرسة تمبكتو في عهدي مالي وسنغاي',
+                          'historical_period': 'القرنان الثامن والعاشر الهجريان / الرابع عشر '
+                                               'والسادس عشر الميلاديان',
+                          'key_figures': ['علماء سنكري ومدرسي تمبكتو',
+                                          'الحسن الوزان (ليو الأفريقي، ت. نحو 957 هـ / 1550 م)',
+                                          'أسكيا محمد الأول حاكم سنغاي (ت. 945 هـ / 1538 م)'],
+                          'verified_facts': ['أُسس جامع سنكري في تمبكتو في القرن الرابع عشر أو '
+                                             'أوائل الخامس عشر الميلادي وتطور إلى محور تعليمي في '
+                                             'المدينة.',
+                                             'ازدهرت حركة العلم في تمبكتو في عهد مالي ثم في عهد '
+                                             'سنغاي، وتراجعت بعد معركة تونديبي سنة 1591 م.',
+                                             'لم تكن مدرسة سنكري جامعة مركزية، بل حلقات لعلماء لكل '
+                                             'منهم طلابه، ويروي الحسن الوزان أن سوق الكتب كان من أر '
+                                             'بح أسواق المدينة.',
+                                             'نسخ الطلاب المخطوطات ليكسبوا رزقهم، وجمع بعض العلماء '
+                                             'مكتبات خاصة تجاوزت ألفاً وستمئة مخطوط.',
+                                             'شملت المخطوطات الفلك والرياضيات والطب والفقه والتاريخ '
+                                             'والأدب، وكُتبت بحروف عربية.'],
+                          'historiographical_notes': 'عبارة «جامعة سنكري» شائعة في الكتابات '
+                                                     'الشعبية، لكن لا دليل على مؤسسة مركزية منظمة '
+                                                     'كجامعات أوروبا؛ والمصادر تصف حلقات علماء '
+                                                     'متفرقة. وتقديرات عدد المخطوطات الباقية تتفاوت '
+                                                     'بين مئات الآلاف، فتُعرض على أنها تقديرات.',
+                          'primary_and_secondary_sources': ['الحسن الوزان: وصف أفريقيا (ترجمة '
+                                                            'عربية).',
+                                                            'عبد الرحمن السعدي: تاريخ السودان.',
+                                                            'إسحاق بن الحاج: تاريخ الفتاش (تاريخ '
+                                                            'البحث في علوم السودان).',
+                                                            'John O. Hunwick: Timbuktu and the '
+                                                            'Songhay Empire, Brill.',
+                                                            'Shamil Jeppie & Souleymane Bachir '
+                                                            'Diagne (eds): The Meanings of '
+                                                            'Timbuktu, HSRC Press.'],
+                          'visual_disclosure': 'المشاهد تعرض صوراً لجامع سنكري وجامع جنقريبر في '
+                                               'تمبكتو وصفحات من مخطوطات تمبكتو المصورة، مع رسوم '
+                                               'وطبوعات تاريخية من القرن التاسع عشر، وكلها من '
+                                               'الملكية العامة أو بترخيص حر.'},
+  'scenes': [{'scene_num': 1,
+              'shot_type': 'لقطة قريبة لصفحات مخطوطات تمبكتو (Manuscript Pages Close-Up)',
+              'is_night_scene': False,
+              'arabic_sentence': 'في قلب الصحراء، كانت مدينة تمبكتو تشتري الكتب بأغلى من الذهب.',
+              'caption_chunks': ['في قلب الصحراء الكبرى:',
+                                 'كانت تمبكتو تشتري الكتب',
+                                 'بأغلى من الذهب!'],
+              'wikimedia_exact_files': ['File:Timbuktu Manuscript (48522180467).jpg',
+                                        'File:Timbuktu-manuscripts-astronomy-mathematics.jpg'],
+              'wikimedia_queries': ['Timbuktu manuscripts',
+                                    'Timbuktu manuscript astronomy',
+                                    'Timbuktu Arabic manuscript']},
+             {'scene_num': 2,
+              'shot_type': 'لقطة واسعة لجامع سنكري الطيني (Wide Mosque Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وفي القرن الرابع عشر، أُسس جامع سنكري ليصبح مدرسة علمية.',
+              'caption_chunks': ['وفي القرن الرابع عشر', 'أُسس جامع سنكري', 'ليصبح مدرسة علمية!'],
+              'wikimedia_exact_files': ['File:Sankore Mosque in Timbuktu.jpg',
+                                        'File:Sankore Madrasah.jpg'],
+              'wikimedia_queries': ['Sankore mosque Timbuktu',
+                                    'Sankore Madrasah',
+                                    'Timbuktu mosque mud']},
+             {'scene_num': 3,
+              'shot_type': 'لقطة تاريخية لجامع سنكري (Historical Engraving Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'تجدد في عهد مالي، ثم في عهد سنغاي بعدها.',
+              'caption_chunks': ['تجدد في عهد مالي', 'ثم في عهد سنغاي', 'وبلغ أوجه!'],
+              'wikimedia_exact_files': ['File:Dubois 1896 p279 Timbuktu Sankore Mosque.jpg',
+                                        'File:Tombouctou-La mosquée de Sankore (AOF).jpg'],
+              'wikimedia_queries': ['Dubois 1896 Timbuktu Sankore',
+                                    'Timbuktu Sankore old photograph',
+                                    'Mali empire Timbuktu']},
+             {'scene_num': 4,
+              'shot_type': 'لقطة معمارية لأقواس الجامع (Architecture Detail Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'لكنها لم تكن جامعة مركزية، بل حلقات لعلماء لكل منهم طلابه.',
+              'caption_chunks': ['لكنها لم تكن جامعة مركزية', 'بل حلقات لعلماء', 'لكل منهم طلابه!'],
+              'wikimedia_exact_files': ['File:Sankore Madrasah.jpg',
+                                        'File:Djinguereber Mosque, Timbuktu.jpg'],
+              'wikimedia_queries': ['Sankore Madrasah courtyard',
+                                    'Djinguereber mosque Timbuktu',
+                                    'Timbuktu mosque architecture']},
+             {'scene_num': 5,
+              'shot_type': 'لقطة قريبة لصفحة مخطوطة مكتوبة بخط اليد (Handwritten Page Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'كان الطلاب ينسخون المخطوطات بأيديهم ليكسبوا رزقهم من الورق.',
+              'caption_chunks': ['كان الطلاب ينسخون المخطوطات', 'بأيديهم', 'ليكسبوا رزقهم!'],
+              'wikimedia_exact_files': ['File:Timbuktu-139070.jpg',
+                                        'File:Timbuktu Manuscript (48522180467).jpg'],
+              'wikimedia_queries': ['Timbuktu manuscript page',
+                                    'Timbuktu manuscripts collection',
+                                    'Arabic manuscript copy']},
+             {'scene_num': 6,
+              'shot_type': 'لقطة لرفوف مخطوطات (Manuscript Shelves Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وجمع بعض العلماء مكتبات خاصة تجاوزت ألفاً وستمئة مخطوط.',
+              'caption_chunks': ['وجمع بعض العلماء', 'مكتبات خاصة تجاوزت', '١٦٠٠ مخطوط!'],
+              'wikimedia_exact_files': ['File:Timbuktu-139073.jpg',
+                                        'File:Timbuktu-manuscripts-astronomy-tables.jpg'],
+              'wikimedia_queries': ['Timbuktu library manuscripts',
+                                    'Timbuktu astronomy tables manuscript',
+                                    'private manuscript library']},
+             {'scene_num': 7,
+              'shot_type': 'لقطة قريبة لصفحة فلكية بجداول (Astronomy Tables Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'فيها الفلك والرياضيات والطب والفقه والتاريخ، علوم كاملة بحروف '
+                                 'عربية.',
+              'caption_chunks': ['فيها الفلك والرياضيات',
+                                 'والطب والفقه والتاريخ',
+                                 'علوم كاملة بحروف عربية!'],
+              'wikimedia_exact_files': ['File:Timbuktu-manuscripts-astronomy-mathematics.jpg',
+                                        'File:Timbuktu-139076.jpg'],
+              'wikimedia_queries': ['Timbuktu manuscript astronomy mathematics',
+                                    'Timbuktu manuscripts science',
+                                    'Arabic astronomy table']},
+             {'scene_num': 8,
+              'shot_type': 'لقطة واسعة لجامع جنقريبر (Wide Mosque Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'ووصف الحسن الوزان رواج سوق الكتب في تمبكتو قبل خمسة قرون.',
+              'caption_chunks': ['ووصف الحسن الوزان', 'رواج سوق الكتب في تمبكتو', 'قبل خمسة قرون!'],
+              'wikimedia_exact_files': ['File:Fortier 372 Timbuktu Djingereber Mosque.jpg',
+                                        'File:Timbuktu-139070.jpg'],
+              'wikimedia_queries': ['Djinguereber mosque old photograph',
+                                    'Leo Africanus Timbuktu',
+                                    'Timbuktu book trade']},
+             {'scene_num': 9,
+              'shot_type': 'لقطة قريبة لحبر ومحبرة (Ink and Reed Pen Shot)',
+              'is_night_scene': False,
+              'arabic_sentence': 'ثم جاءت معركة تونديبي سنة ألف وخمسمئة وواحد وتسعين، فتراجعت '
+                                 'المدينة.',
+              'caption_chunks': ['ثم معركة تونديبي ١٥٩١ م', 'فتراجعت المدينة', 'وخفت نور العلم!'],
+              'wikimedia_exact_files': ['File:Timbuktu Ink.jpg',
+                                        'File:Dubois 1896 p279 Timbuktu Sankore Mosque.jpg'],
+              'wikimedia_queries': ['Timbuktu ink manuscript',
+                                    'Battle of Tondibi',
+                                    'Songhai empire Timbuktu']},
+             {'scene_num': 10,
+              'shot_type': 'لقطة ختامية لصفحات مخطوطة محفوظة (Finale Manuscript Pages)',
+              'is_night_scene': False,
+              'arabic_sentence': 'لكن مئات آلاف المخطوطات بقيت شاهدة على تلك المدينة! اشترك الآن.',
+              'caption_chunks': ['لكن مئات آلاف المخطوطات',
+                                 'بقيت شاهدة على تلك المدينة!',
+                                 'اشترك الآن لمزيد من التاريخ الموثق!'],
+              'wikimedia_exact_files': ['File:Timbuktu Manuscript (48522180467).jpg',
+                                        'File:Timbuktu-manuscripts-astronomy-tables.jpg'],
+              'wikimedia_queries': ['Timbuktu manuscripts preserved',
+                                    'Timbuktu manuscript collection',
+                                    'Timbuktu Arabic manuscripts']}]}]
 
 # حلقات مؤجلة: شخصيات شديدة الشهرة لا تناسب اتجاه القناة الجديد (شخصيات وأحداث ومعارك غير مشهورة).
 # لا تُنتج ولا تُنشر ما دامت في هذه القائمة؛ إزالة المعرّف منها تعيدها للتداول.
