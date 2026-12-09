@@ -1757,49 +1757,58 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
                                    'mosque minaret Morocco']}]},
  {'topic_id': 'fatima_al_fihri_qarawiyyin_859',
  'legacy_id': 'fatima_al_fihri_qarawiyyin',
- 'title': 'فاطمة الفهرية وجامع القرويين: امرأة أسست أقدم جامعة في العالم؟ #التاريخ_الإسلامي #shorts',
- 'historical_metadata': {'event_name': 'تأسيس جامع القرويين في فاس على يد فاطمة بنت محمد الفهرية سنة 245 هـ / '
-                                       '859 م',
-                         'historical_period': 'القرن الثالث الهجري / التاسع الميلادي (عهد الدولة الإدريسية في '
-                                              'المغرب)',
+ 'title': 'فاطمة الفهرية وجامع القرويين: امرأة أسست أقدم جامعة في العالم؟ #التاريخ_الإسلامي '
+          '#shorts',
+ 'historical_metadata': {'event_name': 'تأسيس جامع القرويين في فاس على يد فاطمة بنت محمد الفهرية '
+                                       'سنة 245 هـ / 859 م',
+                         'historical_period': 'القرن الثالث الهجري / التاسع الميلادي (عهد الدولة '
+                                              'الإدريسية في المغرب)',
                          'key_figures': ['فاطمة بنت محمد الفهرية (القرن الثالث الهجري)',
                                          'مريم بنت محمد الفهرية أختها (مؤسسة جامع الأندلسيين)',
                                          'الإدريسيان: يحيى بن محمد بن إدريس وعلي بن محمد بن إدريس'],
-                         'verified_facts': ['قدمت أسرة الفهرية من القيروان إلى فاس في القرن الثالث الهجري، '
-                                            'وكان أبوها محمد بن عبد الله تاجراً موسراً.',
-                                            'توفّي أبوها وترك لها ولأختها مريم مالاً، فوقفت فاطمة مالها على '
-                                            'بناء جامع القرويين سنة 245 هـ / 859 م، ووقفت مريم مالها على بناء '
-                                            'جامع الأندلسيين في العام نفسه.',
-                                            'ذكر المؤرخون المتأخرون أن فاطمة صامت طوال مدة البناء وأشرفت عليه '
-                                            'بنفسها.',
-                                            'تحوّل جامع القرويين إلى مركز تعليمي كبير في الغرب الإسلامي، دُرّس '
-                                            'فيه الفقه المالكي واللغة والرياضيات والفلك والطب، وارتبطت به '
-                                            'مكتبة عريقة.',
-                                            'يعد جامع القرويين من أقدم المؤسسات التعليمية التي ما زالت قائمة '
-                                            'في العالم، وقد أعيد ترميم مكتبته وافتتاحها سنة 2016 م.'],
-                         'historiographical_notes': 'الأساس التاريخي الموثق هو وقف فاطمة الفهرية مالها على '
-                                                    'بناء الجامع سنة 245 هـ كما يذكره ابن أبي زرع. أما تفاصيل '
-                                                    'صيامها وإشرافها اليومي على البناء فمصدرها الأصلي مؤرخ '
-                                                    'متأخر هو الجزنائي في «زهرة الآس» (القرن الثامن الهجري)، '
-                                                    'وتُعرض في الحلقة على أنها رواية متأخرة لا خبر معاصر.',
-                         'primary_and_secondary_sources': ['ابن أبي زرع الفاسي (ت. نحو 741 هـ): الأنيس المطرب '
-                                                           'بروض القرطاس في أخبار المغرب، الرباط.',
-                                                           'علي الجزنائي (ت. بعد 726 هـ): زهرة الآس في بناء '
-                                                           'مدينة فاس، تحقيق عبد الوهاب بن منصور، الرباط.',
-                                                           'محمد بن عباد الرندي؟ (لا)؛ انظر: عبد الهادي '
-                                                           'التازي: جامع القرويين، بيروت 1972.',
-                                                           'اليونسكو ومكتبة القرويين: تقارير ترميم المكتبة '
-                                                           'وافتتاحها سنة 2016 م.'],
-                         'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية لجامع القرويين ومئذنته وصحنه '
-                                              'ومكتبته في فاس، وصفحات مخطوطات فقهية مالكية من المجموعات '
-                                              'المفتوحة، دون أي تمثيل تخيلي لشخصية فاطمة الفهرية.'},
+                         'verified_facts': ['قدمت أسرة الفهرية من القيروان إلى فاس في القرن الثالث '
+                                            'الهجري، وكان أبوها محمد بن عبد الله تاجراً موسراً.',
+                                            'توفّي أبوها وترك لها ولأختها مريم مالاً، فوقفت فاطمة '
+                                            'مالها على بناء جامع القرويين سنة 245 هـ / 859 م، '
+                                            'ووقفت مريم مالها على بناء جامع الأندلسيين في العام '
+                                            'نفسه.',
+                                            'ذكر المؤرخون المتأخرون أن فاطمة صامت طوال مدة البناء '
+                                            'وأشرفت عليه بنفسها.',
+                                            'تحوّل جامع القرويين إلى مركز تعليمي كبير في الغرب '
+                                            'الإسلامي، دُرّس فيه الفقه المالكي واللغة والرياضيات '
+                                            'والفلك والطب، وارتبطت به مكتبة عريقة.',
+                                            'يعد جامع القرويين من أقدم المؤسسات التعليمية التي ما '
+                                            'زالت قائمة في العالم، وقد أعيد ترميم مكتبته وافتتاحها '
+                                            'سنة 2016 م.'],
+                         'historiographical_notes': 'الأساس التاريخي الموثق هو وقف فاطمة الفهرية '
+                                                    'مالها على بناء الجامع سنة 245 هـ كما يذكره '
+                                                    'ابن أبي زرع. أما تفاصيل صيامها وإشرافها '
+                                                    'اليومي على البناء فمصدرها الأصلي مؤرخ متأخر '
+                                                    'هو الجزنائي في «زهرة الآس» (القرن الثامن '
+                                                    'الهجري)، وتُعرض في الحلقة على أنها رواية '
+                                                    'متأخرة لا خبر معاصر.',
+                         'primary_and_secondary_sources': ['ابن أبي زرع الفاسي (ت. نحو 741 هـ): '
+                                                           'الأنيس المطرب بروض القرطاس في أخبار '
+                                                           'المغرب، الرباط.',
+                                                           'علي الجزنائي (ت. بعد 726 هـ): زهرة '
+                                                           'الآس في بناء مدينة فاس، تحقيق عبد '
+                                                           'الوهاب بن منصور، الرباط.',
+                                                           'محمد بن عباد الرندي؟ (لا)؛ انظر: عبد '
+                                                           'الهادي التازي: جامع القرويين، بيروت '
+                                                           '1972.',
+                                                           'اليونسكو ومكتبة القرويين: تقارير ترميم '
+                                                           'المكتبة وافتتاحها سنة 2016 م.'],
+                         'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية لجامع القرويين '
+                                              'ومئذنته وصحنه ومكتبته في فاس، وصفحات مخطوطات فقهية '
+                                              'مالكية من المجموعات المفتوحة، دون أي تمثيل تخيلي '
+                                              'لشخصية فاطمة الفهرية.'},
  'scenes': [{'scene_num': 1,
              'shot_type': 'لقطة واسعة لمدينة فاس القديمة (Wide Establishing Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'في قلب فاس، يقف جامع القرويين شاهداً على امرأة غيّرت العلم.',
-             'caption_chunks': [                         'في قلب مدينة فاس القديمة:',
-                         'يقف جامع القرويين شاهداً',
-                         'على قصة امرأة غيّرت تاريخ العلم!'],
+             'caption_chunks': ['في قلب مدينة فاس القديمة:',
+                                'يقف جامع القرويين شاهداً',
+                                'على قصة امرأة غيّرت تاريخ العلم!'],
              'wikimedia_exact_files': [],
              'wikimedia_queries': ['Fes el Bali medina view',
                                    'mosque minaret Morocco',
@@ -1808,9 +1817,9 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة قريبة لصفحة مخطوطة (Manuscript Detail Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'قدمت أسرتها من القيروان إلى فاس، وكان أبوها تاجراً موسراً.',
-             'caption_chunks': [                         'قدمت أسرة الفهرية من القيروان',
-                         'إلى مدينة فاس',
-                         'وكان أبوها تاجراً موسراً!'],
+             'caption_chunks': ['قدمت أسرة الفهرية من القيروان',
+                                'إلى مدينة فاس',
+                                'وكان أبوها تاجراً موسراً!'],
              'wikimedia_exact_files': [],
              'wikimedia_queries': ['Kairouan Great Mosque Tunisia',
                                    'mosque courtyard Morocco',
@@ -1819,10 +1828,11 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة معمارية لباب جامع قديم (Architectural Door Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'وتوفّي أبوها وترك لها ولأختها مالاً، فأوقفته فاطمة على جامع.',
-             'caption_chunks': [                         'وتوفّي أبوها وترك لها ولأختها مريم مالاً',
-                         'فقررت فاطمة أن توقف مالها',
-                         'على بناء جامع لله!'],
-             'wikimedia_exact_files': [],
+             'caption_chunks': ['وتوفّي أبوها وترك لها ولأختها مريم مالاً',
+                                'فقررت فاطمة أن توقف مالها',
+                                'على بناء جامع لله!'],
+             'wikimedia_exact_files': ['File:Qarawiyyin sahn pavilion.jpg',
+                                       'File:Karouine Mosque Fez Morocco.jpg'],
              'wikimedia_queries': ['carved wooden door mosque Morocco',
                                    'carved door Morocco',
                                    'stone wall masonry']},
@@ -1830,10 +1840,11 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة واسعة لبناء قيد الإنشاء (Construction Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'وفي سنة خمس وأربعين ومئتين، بدأ بناء جامع القرويين.',
-             'caption_chunks': [                         'في سنة ٢٤٥ هـ (٨٥٩ م):',
-                         'بدأ بناء جامع القرويين',
-                         'وبدأت حكاية مدينة من العلم!'],
-             'wikimedia_exact_files': [],
+             'caption_chunks': ['في سنة ٢٤٥ هـ (٨٥٩ م):',
+                                'بدأ بناء جامع القرويين',
+                                'وبدأت حكاية مدينة من العلم!'],
+             'wikimedia_exact_files': ['File:Karouine Mosque Fez Morocco.jpg',
+                                       'File:Minaret of the Al-Qarawiyyin Mosque.jpg'],
              'wikimedia_queries': ['mosque construction illustration',
                                    'stone wall masonry',
                                    'carved door Morocco']},
@@ -1841,10 +1852,11 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة متوسطة لعمال بناء بالحجر (Masonry Work Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'وتذكر رواية متأخرة أن فاطمة صامت طوال البناء وأشرفت عليه.',
-             'caption_chunks': [                         'وتذكر رواية متأخرة:',
-                         'أن فاطمة صامت طوال البناء',
-                         'وأشرفت عليه بنفسها!'],
-             'wikimedia_exact_files': [],
+             'caption_chunks': ['وتذكر رواية متأخرة:',
+                                'أن فاطمة صامت طوال البناء',
+                                'وأشرفت عليه بنفسها!'],
+             'wikimedia_exact_files': ['File:جامع القرويين بفاس.jpg',
+                                       'File:Fountain in Kairaouine Mosque.jpg'],
              'wikimedia_queries': ['stone masonry workers historic',
                                    'stone wall masonry',
                                    'carved door Morocco']},
@@ -1852,9 +1864,9 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة واسعة لصحن الجامع وأقواسه (Courtyard Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'ووقفت أختها مريم مالها على جامع الأندلسيين في العام نفسه.',
-             'caption_chunks': [                         'ووقفت أختها مريم مالها',
-                         'على بناء جامع الأندلسيين',
-                         'فصار لفاس جامعان في عام واحد!'],
+             'caption_chunks': ['ووقفت أختها مريم مالها',
+                                'على بناء جامع الأندلسيين',
+                                'فصار لفاس جامعان في عام واحد!'],
              'wikimedia_exact_files': [],
              'wikimedia_queries': ['Qarawiyyin courtyard Fes',
                                    'mosque courtyard Morocco',
@@ -1863,10 +1875,11 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة لمئذنة الجامع المربعة (Minaret Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'وتحول القرويين إلى مركز للفقه واللغة والرياضيات.',
-             'caption_chunks': [                         'وتحول القرويين إلى مركز تعليمي كبير',
-                         'يُدرّس فيه الفقه واللغة',
-                         'والرياضيات والفلك!'],
-             'wikimedia_exact_files': [],
+             'caption_chunks': ['وتحول القرويين إلى مركز تعليمي كبير',
+                                'يُدرّس فيه الفقه واللغة',
+                                'والرياضيات والفلك!'],
+             'wikimedia_exact_files': ['File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg',
+                                       'File:جامع القرويين بفاس (51704).jpg'],
              'wikimedia_queries': ['Qarawiyyin minaret Fes',
                                    'mosque minaret Morocco',
                                    'mosque courtyard Morocco']},
@@ -1874,9 +1887,9 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة قريبة لكتب ومخطوطات في مكتبة (Library Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'وارتبطت به مكتبة عريقة حافظت على مخطوطات نادرة قروناً.',
-             'caption_chunks': [                         'وارتبطت بالجامع مكتبة عريقة',
-                         'حافظت على مخطوطات نادرة',
-                         'قروناً طويلة!'],
+             'caption_chunks': ['وارتبطت بالجامع مكتبة عريقة',
+                                'حافظت على مخطوطات نادرة',
+                                'قروناً طويلة!'],
              'wikimedia_exact_files': [],
              'wikimedia_queries': ['Qarawiyyin library interior',
                                    'Quran manuscript page',
@@ -1885,9 +1898,9 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة لمخطوطة فقهية مذهبة (Illuminated Manuscript Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'ويعد القرويين من أقدم المؤسسات التعليمية الباقية.',
-             'caption_chunks': [                         'ويعد جامع القرويين',
-                         'من أقدم المؤسسات التعليمية',
-                         'التي ما زالت قائمة حتى اليوم!'],
+             'caption_chunks': ['ويعد جامع القرويين',
+                                'من أقدم المؤسسات التعليمية',
+                                'التي ما زالت قائمة حتى اليوم!'],
              'wikimedia_exact_files': [],
              'wikimedia_queries': ['illuminated Quran manuscript page',
                                    'Quran manuscript page',
@@ -1896,10 +1909,11 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'shot_type': 'لقطة ختامية لمدينة فاس عند الغروب (Finale Shot)',
              'is_night_scene': False,
              'arabic_sentence': 'ومن وقف امرأة واحدة خرج قرون من العلماء. اشترك الآن.',
-             'caption_chunks': [                         'ومن وقف امرأة واحدة',
-                         'خرج قرون من العلماء!',
-                         'اشترك الآن لمزيد من التاريخ الموثق!'],
-             'wikimedia_exact_files': [],
+             'caption_chunks': ['ومن وقف امرأة واحدة',
+                                'خرج قرون من العلماء!',
+                                'اشترك الآن لمزيد من التاريخ الموثق!'],
+             'wikimedia_exact_files': ['File:جامع القرويين بفاس (51704).jpg',
+                                       'File:Minaret of the Al-Qarawiyyin Mosque.jpg'],
              'wikimedia_queries': ['Fes Morocco sunset panorama',
                                    'mosque minaret Morocco',
                                    'mosque courtyard Morocco']}]},
