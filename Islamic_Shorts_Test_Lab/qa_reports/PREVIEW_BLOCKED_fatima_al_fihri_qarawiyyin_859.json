@@ -20,12 +20,12 @@
     {
       "scene": 4,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)"
+      "source": "Wikimedia Commons (File:جامع القرويين بفاس (28447).jpg, source 3060x4080)"
     },
     {
       "scene": 5,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Qarawiyyin floor plan.png, source 1714x1943)"
+      "source": "Wikimedia Commons (File:Fountain in Kairaouine Mosque.jpg, source 4032x1960)"
     },
     {
       "scene": 6,
@@ -113,36 +113,34 @@
       "shot_type": "لقطة واسعة لبناء قيد الإنشاء (Construction Shot)",
       "arabic_sentence": "وفي سنة خمس وأربعين ومئتين، بدأ بناء جامع القرويين.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_04_4k.jpg",
-      "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)",
-      "license": "Public domain (Author: Bogaevskii, Nikolai V., 1843-1912)",
-      "native_resolution": "1419x1024",
-      "output_resolution": "2160x3840 (Upscaled from 1419x1024 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:جامع القرويين بفاس (28447).jpg, source 3060x4080)",
+      "license": "CC BY-SA 4.0 (Author: Ideophagous)",
+      "native_resolution": "1920x2560",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "aa0ac3775adf517ec3fec8a3e9207ca10d32e79a1b3661066fafbc0e485a7e13",
-      "dhash": "7981015971443879",
+      "sha256": "fdec1e88d3332750431bd39562703c7825e61e0505cb73cee9d9bca4f4d8362a",
+      "dhash": "e0433f8909290010",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 98.7,
-      "luma_std": 55.09,
+      "luma_mean": 115.59,
+      "luma_std": 74.0,
       "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "بحث Wikimedia Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Plan, Elevation, and Sections WDL3580.png, source 1359x1024) مرفوضة بصرياً: مشهد سادة أو باهت عديم التفاصيل (التباين المعياري=14.8 < 16.0)"
-      ]
+      "attempt_history": []
     },
     {
       "scene_num": 5,
       "shot_type": "لقطة متوسطة لعمال بناء بالحجر (Masonry Work Shot)",
       "arabic_sentence": "وتذكر رواية متأخرة أن فاطمة صامت طوال البناء وأشرفت عليه.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_05_4k.jpg",
-      "source": "Wikimedia Commons (File:Qarawiyyin floor plan.png, source 1714x1943)",
-      "license": "CC BY-SA 4.0 (Author: Robert Prazeres)",
-      "native_resolution": "1714x1943",
-      "output_resolution": "2160x3840 (Upscaled from 1714x1943 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Fountain in Kairaouine Mosque.jpg, source 4032x1960)",
+      "license": "CC BY-SA 4.0 (Author: Amosaad1)",
+      "native_resolution": "1920x933",
+      "output_resolution": "2160x3840 (Upscaled from 1920x933 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "1164f4a48ed18254b2f7ea8a44e1dd1eee2a8ca115d073e23c2ad181997e3a8c",
-      "dhash": "2c3f3b4d4d6e3733",
+      "sha256": "de8140e6f7c921a05ce89c6abb31fe66eeb0f2107694ab3969883790c4bdfd39",
+      "dhash": "168cc8c8aa2a082c",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 231.92,
-      "luma_std": 59.8,
+      "luma_mean": 117.88,
+      "luma_std": 74.54,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     },
