@@ -1,0 +1,17 @@
+APPROVED_fatima_al_fihri_qarawiyyin_859
+approved_at: 2026-12-09 17:52 Cairo
+basis: full 10-scene visual check on qa_reports/PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg (pre-render preview of the processed 2160x3840 images)
+approved_by: owner (Main) after agent visual check
+scene_1: File:Fes Medina Panoramic view.jpg, source 2324x655 - لقطة واسعة لمدينة فاس القديمة (Wide Establishing Shot)
+scene_2: File:Arcades of the Great Mosque Okba of Kairouan.jpg, source 3388x5695 - لقطة قريبة لصفحة مخطوطة (Manuscript Detail Shot)
+scene_3: File:Qarawiyyin sahn pavilion.jpg, source 3173x3362 - لقطة معمارية لباب جامع قديم (Architectural Door Shot)
+scene_4: File:جامع القرويين بفاس (28447.jpg, source 3060x4080 - لقطة واسعة لبناء قيد الإنشاء (Construction Shot)
+scene_5: File:Fountain in Kairaouine Mosque.jpg, source 4032x1960 - لقطة متوسطة لعمال بناء بالحجر (Masonry Work Shot)
+scene_6: File:Al-Qarawiyyin courtyard,2019.jpg, source 2160x2700 - لقطة واسعة لصحن الجامع وأقواسه (Courtyard Shot)
+scene_7: File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000 - لقطة لمئذنة الجامع المربعة (Minaret Shot)
+scene_8: File:Double-page from the Mamluk Qur'an (CBL Is 1440.jpg, source 1600x1106 - لقطة قريبة لكتب ومخطوطات في مكتبة (Library Shot)
+scene_9: File:An illuminated Quran, Baghdad, Qara Quyunlu dynasty, dated 1465.jpg, source 2000x1522 - لقطة لمخطوطة فقهية مذهبة (Illuminated Manuscript Shot)
+scene_10: File:جامع القرويين بفاس (51704.jpg, source 4080x3060 - لقطة ختامية لمدينة فاس عند الغروب (Finale Shot)
+verdict: PASS - render and schedule for 2026-12-10 19:30 Cairo
+notes: scenes 3,4,5,7,10 were replaced with exact Commons files after the first preview showed modern people (men carrying a painted door), an unrelated Samarkand tomb, park maintenance workers in Zion National Park, and the Tlemcen minaret instead of Fes.
+scene_5: one distant traditional-dressed man at the fountain, accepted by owner.
