@@ -58,7 +58,7 @@
         "Viking ship burial painting",
         "Abbasid dirham Volga"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "published"
     },
     {
       "topic_id": "shajar_al_durr_sultana_1250",
@@ -119,7 +119,7 @@
         "Topkapi Palace",
         "Kitab-i Bahriye manuscript"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "published"
     },
     {
       "topic_id": "battle_of_talas_751_paper",
@@ -149,7 +149,7 @@
         "Tang dynasty soldiers",
         "Abbasid manuscript paper"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "published"
     },
     {
       "topic_id": "zanj_rebellion_869",
@@ -209,7 +209,7 @@
         "Heart and lungs anatomy Islamic manuscript",
         "Qalawun complex"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "published"
     },
     {
       "topic_id": "sagrajas_zallaqa_1086",
@@ -239,7 +239,7 @@
         "Alfonso VI",
         "Badajoz alcazaba"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "published"
     },
     {
       "topic_id": "qalawun_bimaristan_1284",
@@ -295,7 +295,8 @@
         "Timbuktu manuscripts",
         "Timbuktu 19th century drawing"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "documented_in_script",
+      "documented_in_script": true
     },
     {
       "topic_id": "siege_of_acre_1291",
@@ -354,7 +355,8 @@
         "Siege of Damascus 1400",
         "Muqaddimah manuscript"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "documented_in_script",
+      "documented_in_script": true
     },
     {
       "topic_id": "al_biruni_earth_radius_nandana",
@@ -383,7 +385,8 @@
         "Nandana fort Pakistan",
         "Astrolabe Islamic"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "documented_in_script",
+      "documented_in_script": true
     },
     {
       "topic_id": "banu_musa_ingenious_devices",
@@ -440,10 +443,11 @@
         "University of al-Qarawiyyin library",
         "Kairouan"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "documented_in_script",
+      "documented_in_script": true
     },
     {
-      "topic_id": "ibn_al_haytham_book_of_optics",
+      "topic_id": "ibn_al_haytham_optics_camera_obscura",
       "title": "ابن الهيثم: الرجل الذي فسّر كيف نرى قبل ألف عام! #مخطوطات_منسية #shorts",
       "event_name": "تأليف ابن الهيثم كتاب المناظر (نحو 1011-1021م)",
       "historical_period": "القرن الخامس الهجري / الحادي عشر الميلادي (القاهرة الفاطمية)",
@@ -468,7 +472,8 @@
         "Camera obscura diagram",
         "Fatimid Cairo"
       ],
-      "status": "topic_vetted_images_pending"
+      "status": "documented_in_script",
+      "documented_in_script": true
     },
     {
       "topic_id": "mariam_al_ijliya_astrolabe_aleppo",
@@ -497,6 +502,64 @@
         "Astrolabe manuscript"
       ],
       "status": "topic_vetted_images_pending"
+    },
+    {
+      "topic_id": "al_khwarizmi_algebra_algorithms",
+      "title": "محمد بن موسى الخوارزمي: مخترع الجبر ومؤسس ثورة البرمجة والحواسيب! #مخطوطات_منسية #shorts",
+      "event_name": "تأسيس علم الجبر وابتكار الخوارزميات في بيت الحكمة ببغداد",
+      "historical_period": "القرن الثالث الهجري / التاسع الميلادي (عهد الخليفة العباسي المأمون)",
+      "key_figures": [
+        "محمد بن موسى الخوارزمي (ت. 232 هـ / 847 م)"
+      ],
+      "verified_facts": [
+        "ألف كتاب المختصر في حساب الجبر والمقابلة، واشتق اسم الجبر (Algebra) في جميع لغات الأرض من عنوان كتابه.",
+        "ابتكر مفهوم الخوارزميات (Algorithms) المشتق من اسمه مباشرة، وهو الكود الأساسي الذي تعمل به كل لغات البرمجة والذكاء الاصطناعي.",
+        "أدخل نظام الصفر والأرقام العربية إلى العالم وحسب محيط الكرة الأرضية بدقة مذهلة بتكليف من المأمون."
+      ],
+      "historiographical_notes": "كتاب الخوارزمي في الحساب الهندي وترجمته اللاتينية Algoritmi de numero Indorum نشرت نظام العد الموضعي والصفر في أوروبا والعالم.",
+      "sources": [
+        "الخوارزمي: كتاب المختصر في حساب الجبر والمقابلة، تحقيق مشرفة وأحمد، القاهرة.",
+        "ابن النديم: الفهرست، دار المعرفة، بيروت.",
+        "Roshdi Rashed: Al-Khwarizmi: The Beginnings of Algebra, Saqi Books."
+      ],
+      "hook_first_2s": "في كل مرة تستخدم فيها هاتفك:",
+      "commons_search_terms": [
+        "Al-Khwarizmi algebra manuscript",
+        "House of wisdom Baghdad illustration",
+        "Al-Khwarizmi book title manuscript",
+        "Arabic numerals history manuscript"
+      ],
+      "status": "documented_in_script",
+      "documented_in_script": true
+    },
+    {
+      "topic_id": "al_idrisi_world_map_tabula_rogeriana",
+      "title": "خريطة الشريف الإدريسي: كيف رسم المسلمون أدق خريطة لكروية الأرض في صقلية؟ #مخطوطات_منسية #shorts",
+      "event_name": "صناعة خريطة العالم الفضية وكتاب نزهة المشتاق في صقلية",
+      "historical_period": "منتصف القرن السادس الهجري / الثاني عشر الميلادي (548 هـ / 1154 م)",
+      "key_figures": [
+        "الشريف الإدريسي السبتي (ت. 560 هـ / 1165 م)",
+        "الملك روجر الثاني (ملك صقلية النورماندي)"
+      ],
+      "verified_facts": [
+        "نقش الإدريسي خريطة العالم الكروية على قرص دائري ضخم من الفضة الخالصة وزنه 400 رطل.",
+        "أثبت كروية الأرض وقسم العالم لسبعة أقاليم مناخية دقيقة، ورسم منابع نهر النيل في بحيرات إفريقيا الاستوائية قبل أن يكتشفها الأوروبيون بسبعة قرون.",
+        "ألف كتابه الجغرافي الخالد نزهة المشتاق في اختراق الآفاق الذي ظل أدق أطلس جغرافي للبشرية لأكثر من 300 عام."
+      ],
+      "historiographical_notes": "خريطة الإدريسي رسمت الجنوب في الأعلى والشمال في الأسفل وفق التقاليد الجغرافية الإسلامية، وتعد قمة الإنجاز الخرائطي في العصور الوسطى.",
+      "sources": [
+        "الشريف الإدريسي: نزهة المشتاق في اختراق الآفاق، دار صادر، بيروت.",
+        "المقري التلمساني: نفح الطيب من غصن الأندلس الرطيب، تحقيق إحسان عباس."
+      ],
+      "hook_first_2s": "في سنة ١١٥٤ م:",
+      "commons_search_terms": [
+        "Tabula Rogeriana Al-Idrisi 1154 map",
+        "Palazzo dei Normanni Palermo architecture",
+        "Antique celestial globe silver brass",
+        "Idrisi map Nile sources mountains of the moon"
+      ],
+      "status": "documented_in_script",
+      "documented_in_script": true
     }
   ]
 }
