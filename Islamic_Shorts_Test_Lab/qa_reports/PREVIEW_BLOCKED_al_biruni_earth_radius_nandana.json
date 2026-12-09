@@ -1,0 +1,245 @@
+{
+  "status": "BLOCKED_BEFORE_RENDER",
+  "topic_id": "al_biruni_earth_radius_nandana",
+  "blocked": [
+    {
+      "scene": 1,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Inside Khewra Salt Mines1.jpg, source 4032x3024)"
+    },
+    {
+      "scene": 2,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:A commentary of a treatise on astronomy; Tawdih al-Tadhkira, Safavid Iran, 16th-17th century.jpg, source 2392x3200)"
+    },
+    {
+      "scene": 3,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Decorative doors, Dar Khalifa.jpg, source 1560x1560)"
+    },
+    {
+      "scene": 4,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Astrolabe, Iran, undated, brass - Huntington Museum of Art - DSC04900.JPG, source 3648x5472)"
+    },
+    {
+      "scene": 5,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Some Types of Orogen - Cross-section Diagrams.png, source 3483x5232)"
+    },
+    {
+      "scene": 6,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Or 8416 0273.jpg, source 990x1200)"
+    },
+    {
+      "scene": 7,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Barcelona Fly By.jpg, source 3000x4000)"
+    },
+    {
+      "scene": 8,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544)"
+    },
+    {
+      "scene": 9,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:1581 Bunting clover leaf map.jpg, source 4441x3496)"
+    },
+    {
+      "scene": 10,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Arizona Desert Sunset Over Mountain Silhouette - photo by ryannike101@gmail.com 2026.jpg, source 4000x3000)"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_num": 1,
+      "shot_type": "لقطة واسعة لجبال عند الفجر (Wide Mountain Shot)",
+      "arabic_sentence": "قبل ألف عام، وقف عالم مسلم على قمة جبل ليحسب حجم الأرض.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_01_4k.jpg",
+      "source": "Wikimedia Commons (File:Inside Khewra Salt Mines1.jpg, source 4032x3024)",
+      "license": "CC BY-SA 4.0 (Author: Shahzaib Damn Cruze)",
+      "native_resolution": "1920x1440",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "ebbb9417b0cdf45d2965b0335d577dea65843922326dd11a67a905480ef74d0a",
+      "dhash": "f2f3f1e9ed6dd3b0",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 76.77,
+      "luma_std": 54.5,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 2,
+      "shot_type": "لقطة قريبة لصفحة مخطوطة فلكية (Manuscript Close-Up)",
+      "arabic_sentence": "هو أبو الريحان البيروني، وُلد في خوارزم سنة اثنتين وستين وثلاثمئة.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_02_4k.jpg",
+      "source": "Wikimedia Commons (File:A commentary of a treatise on astronomy; Tawdih al-Tadhkira, Safavid Iran, 16th-17th century.jpg, source 2392x3200)",
+      "license": "Public domain (Author: Christies.com)",
+      "native_resolution": "1920x2569",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2569 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "128685c5d8bc524269bc23d51beb260d048bcea64c7b7949cf2c61df859b212b",
+      "dhash": "0337373303135343",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 214.59,
+      "luma_std": 53.14,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 3,
+      "shot_type": "لقطة واسعة لمدينة قديمة في آسيا الوسطى (Historic City Shot)",
+      "arabic_sentence": "وعمل في بلاط الغزنويين، ورافق حملاتهم إلى بلاد الهند.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_03_4k.jpg",
+      "source": "Wikimedia Commons (File:Decorative doors, Dar Khalifa.jpg, source 1560x1560)",
+      "license": "CC BY-SA 4.0 (Author: Secretum Mundi)",
+      "native_resolution": "1560x1560",
+      "output_resolution": "2160x3840 (Upscaled from 1560x1560 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "962717d6190087baa447827f4fcb3905f3c38eb375d09250c375c8efddfc2659",
+      "dhash": "006d6c4d69656d00",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 179.58,
+      "luma_std": 78.65,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «Khiva Khwarezm old city» لم يرجع صوراً مطابقة للأبعاد",
+        "بحث Wikimedia Wikimedia Commons (File:A fine painted door being carried into position in the oldest part of the house.jpg, source 768x1024) مكررة: تطابق تام SHA-256 مع فيديو سابق (fatima_al_fihri_qarawiyyin_859_scene_3)"
+      ]
+    },
+    {
+      "scene_num": 4,
+      "shot_type": "لقطة متوسطة لأدوات رصد فلكية قديمة (Scientific Instruments Shot)",
+      "arabic_sentence": "وهناك قاس ارتفاع الجبل، ثم زاوية انخفاض الأفق من قمته.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_04_4k.jpg",
+      "source": "Wikimedia Commons (File:Astrolabe, Iran, undated, brass - Huntington Museum of Art - DSC04900.JPG, source 3648x5472)",
+      "license": "CC0 (Author: Daderot)",
+      "native_resolution": "1920x2880",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2880 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "d06d891eb51b73a0cf6bc2b45e934ee5fc607cff28739e142660f00f95e8a250",
+      "dhash": "2c4c8e1b0971338f",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 155.33,
+      "luma_std": 56.53,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «antique astrolabe quadrant museum» لم يرجع صوراً مطابقة للأبعاد"
+      ]
+    },
+    {
+      "scene_num": 5,
+      "shot_type": "لقطة توضيحية لزاوية الأفق على قمة جبل (Diagram Shot)",
+      "arabic_sentence": "وبهذين القياسين حسب نصف قطر الأرض بحساب مثلثي.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_05_4k.jpg",
+      "source": "Wikimedia Commons (File:Some Types of Orogen - Cross-section Diagrams.png, source 3483x5232)",
+      "license": "CC BY 4.0 (Author: O. Adrian Pfiffner)",
+      "native_resolution": "1920x2884",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2884 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "1ecc67ba2ce899f48d978ccea19c2ec38f4e66c8284c4fb775ce4dfafaf46218",
+      "dhash": "0c7d194b063e375b",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 216.54,
+      "luma_std": 43.98,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 6,
+      "shot_type": "لقطة قريبة لرقم مكتوب بمخطوطة (Number Detail Shot)",
+      "arabic_sentence": "فكانت نتيجته ستة آلاف وثلاثمئة وتسعة وثلاثين كيلومتراً.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_06_4k.jpg",
+      "source": "Wikimedia Commons (File:Or 8416 0273.jpg, source 990x1200)",
+      "license": "Public domain (Author: Qatar National Library - مكتبة قطر الوطنية)",
+      "native_resolution": "990x1200",
+      "output_resolution": "2160x3840 (Upscaled from 990x1200 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "ea27f7ca7b9967af4c4733960ceb409f210753428c9c35260595dda078fad738",
+      "dhash": "c1dcbc9dddb99999",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 196.55,
+      "luma_std": 42.51,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 7,
+      "shot_type": "لقطة واسعة للأرض من ارتفاع (Aerial Earth Shot)",
+      "arabic_sentence": "والقياس الحديث يقول إنها ستة آلاف وثلاثمئة وواحد وسبعين.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_07_4k.jpg",
+      "source": "Wikimedia Commons (File:Barcelona Fly By.jpg, source 3000x4000)",
+      "license": "CC BY 2.0 (Author: Fraser Mummery)",
+      "native_resolution": "1920x2560",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "3cf85133a3b298f629208295f541d836fe447d968561d889830bed52b03ce713",
+      "dhash": "00fea080e4f29013",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 100.74,
+      "luma_std": 78.87,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 8,
+      "shot_type": "لقطة قريبة لكتاب مخطوط مفتوح (Book Shot)",
+      "arabic_sentence": "ودوّن البيروني طريقته في كتاب «تحديد نهايات الأماكن».",
+      "file_name": "al_biruni_earth_radius_nandana_scene_08_4k.jpg",
+      "source": "Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544)",
+      "license": "Public domain (Author: Al-Biruni)",
+      "native_resolution": "1920x1352",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1352 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6",
+      "dhash": "b0984848d8983212",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 190.65,
+      "luma_std": 40.44,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "بحث Wikimedia Wikimedia Commons (File:Book-of-Curiosities-Bodleian.jpg, source 12599x8560) مكررة: تطابق تام SHA-256 مع فيديو سابق (sagrajas_zallaqa_1086_scene_2)"
+      ]
+    },
+    {
+      "scene_num": 9,
+      "shot_type": "لقطة واسعة لخريطة قديمة (Map Shot)",
+      "arabic_sentence": "ولم يتوقف عند الأرض، فقد نقد بطليموس في «القانون المسعودي».",
+      "file_name": "al_biruni_earth_radius_nandana_scene_09_4k.jpg",
+      "source": "Wikimedia Commons (File:1581 Bunting clover leaf map.jpg, source 4441x3496)",
+      "license": "Public domain (Author: Heinrich Bünting)",
+      "native_resolution": "1920x1511",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1511 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "b785e6229d370297233951e9737dcfe04f69d5139a35decb1c89ab9b80051b83",
+      "dhash": "33cccc6872713311",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 146.01,
+      "luma_std": 58.45,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 10,
+      "shot_type": "لقطة ختامية لغروب الشمس على الجبال (Finale Shot)",
+      "arabic_sentence": "عالم واحد سبق عصره بألف عام. اشترك الآن.",
+      "file_name": "al_biruni_earth_radius_nandana_scene_10_4k.jpg",
+      "source": "Wikimedia Commons (File:Arizona Desert Sunset Over Mountain Silhouette - photo by ryannike101@gmail.com 2026.jpg, source 4000x3000)",
+      "license": "CC BY 4.0 (Author: ryannike101@gmail.com)",
+      "native_resolution": "1920x1440",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "b1d7d9d52ac63cf3e72177f839cb8b3f3860f6ac2e6827df27adb5e7b31c13f3",
+      "dhash": "a8a0a1b75e5cbc23",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 90.18,
+      "luma_std": 52.59,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    }
+  ]
+}

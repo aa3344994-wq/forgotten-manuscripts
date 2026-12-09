@@ -198,6 +198,18 @@
       "utc_publish_at_requested": "2026-12-09T17:30:00Z",
       "utc_publish_at_confirmed": "2026-12-09T17:30:00Z",
       "privacy_status_confirmed": "private"
+    },
+    "2026-12-10": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "LjOOllEXkt8",
+      "video_url": "https://youtube.com/shorts/LjOOllEXkt8",
+      "target_date": "2026-12-10",
+      "cairo_local_schedule": "2026-12-10T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-10T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-10T17:30:00Z",
+      "privacy_status_confirmed": "private"
     }
   },
   "uploaded_topics": {
@@ -479,9 +491,21 @@
       "utc_publish_at_requested": "2026-12-09T17:30:00Z",
       "utc_publish_at_confirmed": "2026-12-09T17:30:00Z",
       "privacy_status_confirmed": "private"
+    },
+    "fatima_al_fihri_qarawiyyin_859": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "LjOOllEXkt8",
+      "video_url": "https://youtube.com/shorts/LjOOllEXkt8",
+      "target_date": "2026-12-10",
+      "cairo_local_schedule": "2026-12-10T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-10T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-10T17:30:00Z",
+      "privacy_status_confirmed": "private"
     }
   },
-  "last_scheduled_date": "2026-12-09",
+  "last_scheduled_date": "2026-12-10",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",

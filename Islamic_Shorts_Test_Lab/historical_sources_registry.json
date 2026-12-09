@@ -587,7 +587,7 @@
     ]
   },
   "fatima_al_fihri_qarawiyyin_859": {
-    "updated_at": "2026-12-08T16:48:38.325677",
+    "updated_at": "2026-12-09T15:56:28.784255",
     "title": "فاطمة الفهرية وجامع القرويين: امرأة أسست أقدم جامعة في العالم؟ #التاريخ_الإسلامي #shorts",
     "historical_metadata": {
       "event_name": "تأسيس جامع القرويين في فاس على يد فاطمة بنت محمد الفهرية سنة 245 هـ / 859 م",
@@ -630,24 +630,24 @@
       },
       {
         "scene_num": 3,
-        "source": "Wikimedia Commons (File:A fine painted door being carried into position in the oldest part of the house.jpg, source 768x1024)",
-        "license": "CC BY-SA 4.0 (Author: Secretum Mundi)",
-        "sha256": "5ecedb4c995d75b30f1126e3a5377fb0619845012275fa4f988367bd1c6253f5",
-        "dhash": "4f869e2d3939393d"
+        "source": "Wikimedia Commons (File:Qarawiyyin sahn pavilion.jpg, source 3173x3362)",
+        "license": "CC BY-SA 4.0 (Author: Ahmed.magdy)",
+        "sha256": "8fe63d6b0875890140c5b02aaeb879735519708142b100d8a5cbc286c564a41b",
+        "dhash": "0c077b32b2e2e2c2"
       },
       {
         "scene_num": 4,
-        "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)",
-        "license": "Public domain (Author: Bogaevskii, Nikolai V., 1843-1912)",
-        "sha256": "aa0ac3775adf517ec3fec8a3e9207ca10d32e79a1b3661066fafbc0e485a7e13",
-        "dhash": "7981015971443879"
+        "source": "Wikimedia Commons (File:جامع القرويين بفاس (28447).jpg, source 3060x4080)",
+        "license": "CC BY-SA 4.0 (Author: Ideophagous)",
+        "sha256": "fdec1e88d3332750431bd39562703c7825e61e0505cb73cee9d9bca4f4d8362a",
+        "dhash": "e0433f8909290010"
       },
       {
         "scene_num": 5,
-        "source": "Wikimedia Commons (File:Maintenance workers do masonry work to improve Canyon Overlook Trail in Zion National Park (82f86700-7d32-457c-8778-ad25269aa5c6).jpg, source 3024x4032)",
-        "license": "Public domain (Author: NPS / Jonathan Shafer)",
-        "sha256": "ecbe6424eef549f57e3b718dd7c8a3cc33f76d9337decfd8aaaf0b363ca2b7cc",
-        "dhash": "d0c4bd69910ea96c"
+        "source": "Wikimedia Commons (File:Fountain in Kairaouine Mosque.jpg, source 4032x1960)",
+        "license": "CC BY-SA 4.0 (Author: Amosaad1)",
+        "sha256": "de8140e6f7c921a05ce89c6abb31fe66eeb0f2107694ab3969883790c4bdfd39",
+        "dhash": "168cc8c8aa2a082c"
       },
       {
         "scene_num": 6,
@@ -658,10 +658,10 @@
       },
       {
         "scene_num": 7,
-        "source": "Wikimedia Commons (File:Fès,world héritage - 2.jpeg, source 2456x3680)",
-        "license": "CC BY-SA 3.0 (Author: Younesberrada)",
-        "sha256": "21189494b7c0731f2b69fe4cdab49658e3fd0ecb04cdfded713b774e39aac904",
-        "dhash": "fcf4e4ee8e8ac8cc"
+        "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)",
+        "license": "CC BY-SA 4.0 (Author: RACHID BAYA)",
+        "sha256": "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0",
+        "dhash": "6167c7c393130e5a"
       },
       {
         "scene_num": 8,
@@ -679,10 +679,10 @@
       },
       {
         "scene_num": 10,
-        "source": "Wikimedia Commons (File:Décoration de la façade supérieure du minaret de la Mosquée de Mansourah, Tlemcen.jpg, source 4333x6066)",
-        "license": "CC BY-SA 4.0 (Author: Riad Salih)",
-        "sha256": "6a557b729e23f85f26970731cfd4213acffe183577b9cface27a46525536f895",
-        "dhash": "b0848ae0c4b4dac8"
+        "source": "Wikimedia Commons (File:جامع القرويين بفاس (51704).jpg, source 4080x3060)",
+        "license": "CC BY-SA 4.0 (Author: Ideophagous)",
+        "sha256": "24dc9e74dcc76217183e65844f2ebb60b54c097d32fa28c94da160e018a3ea44",
+        "dhash": "d10f8fd3d6d6dc49"
       }
     ]
   },
