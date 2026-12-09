@@ -15,17 +15,17 @@
     {
       "scene": 3,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:A fine painted door being carried into position in the oldest part of the house.jpg, source 768x1024)"
+      "source": "Wikimedia Commons (File:Qarawiyyin sahn pavilion.jpg, source 3173x3362)"
     },
     {
       "scene": 4,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)"
+      "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)"
     },
     {
       "scene": 5,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Maintenance workers do masonry work to improve Canyon Overlook Trail in Zion National Park (82f86700-7d32-457c-8778-ad25269aa5c6).jpg, source 3024x4032)"
+      "source": "Wikimedia Commons (File:جامع القرويين بفاس.jpg, source 4080x3060)"
     },
     {
       "scene": 6,
@@ -35,7 +35,7 @@
     {
       "scene": 7,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Fès,world héritage - 2.jpeg, source 2456x3680)"
+      "source": "Wikimedia Commons (File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg, source 3000x4000)"
     },
     {
       "scene": 8,
@@ -50,7 +50,7 @@
     {
       "scene": 10,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Décoration de la façade supérieure du minaret de la Mosquée de Mansourah, Tlemcen.jpg, source 4333x6066)"
+      "source": "Wikimedia Commons (File:جامع القرويين بفاس (51704).jpg, source 4080x3060)"
     }
   ],
   "scenes": [
@@ -95,56 +95,52 @@
       "shot_type": "لقطة معمارية لباب جامع قديم (Architectural Door Shot)",
       "arabic_sentence": "وتوفّي أبوها وترك لها ولأختها مالاً، فأوقفته فاطمة على جامع.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_03_4k.jpg",
-      "source": "Wikimedia Commons (File:A fine painted door being carried into position in the oldest part of the house.jpg, source 768x1024)",
-      "license": "CC BY-SA 4.0 (Author: Secretum Mundi)",
-      "native_resolution": "768x1024",
-      "output_resolution": "2160x3840 (Upscaled from 768x1024 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Qarawiyyin sahn pavilion.jpg, source 3173x3362)",
+      "license": "CC BY-SA 4.0 (Author: Ahmed.magdy)",
+      "native_resolution": "1920x2034",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2034 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "5ecedb4c995d75b30f1126e3a5377fb0619845012275fa4f988367bd1c6253f5",
-      "dhash": "4f869e2d3939393d",
+      "sha256": "8fe63d6b0875890140c5b02aaeb879735519708142b100d8a5cbc286c564a41b",
+      "dhash": "0c077b32b2e2e2c2",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 149.82,
-      "luma_std": 66.75,
+      "luma_mean": 101.19,
+      "luma_std": 65.6,
       "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "استعلام Wikimedia «carved wooden door mosque Morocco» لم يرجع صوراً مطابقة للأبعاد"
-      ]
+      "attempt_history": []
     },
     {
       "scene_num": 4,
       "shot_type": "لقطة واسعة لبناء قيد الإنشاء (Construction Shot)",
       "arabic_sentence": "وفي سنة خمس وأربعين ومئتين، بدأ بناء جامع القرويين.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_04_4k.jpg",
-      "source": "Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Tomb (sagana) of the Saint WDL3744.png, source 1419x1024)",
-      "license": "Public domain (Author: Bogaevskii, Nikolai V., 1843-1912)",
-      "native_resolution": "1419x1024",
-      "output_resolution": "2160x3840 (Upscaled from 1419x1024 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)",
+      "license": "CC BY-SA 4.0 (Author: RACHID BAYA)",
+      "native_resolution": "1920x2560",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "aa0ac3775adf517ec3fec8a3e9207ca10d32e79a1b3661066fafbc0e485a7e13",
-      "dhash": "7981015971443879",
+      "sha256": "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0",
+      "dhash": "6167c7c393130e5a",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 98.7,
-      "luma_std": 55.09,
+      "luma_mean": 85.27,
+      "luma_std": 57.02,
       "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "بحث Wikimedia Wikimedia Commons (File:Antiquities of Samarkand. Mosque of Khodzha Abdu-Berun. Plan, Elevation, and Sections WDL3580.png, source 1359x1024) مرفوضة بصرياً: مشهد سادة أو باهت عديم التفاصيل (التباين المعياري=14.8 < 16.0)"
-      ]
+      "attempt_history": []
     },
     {
       "scene_num": 5,
       "shot_type": "لقطة متوسطة لعمال بناء بالحجر (Masonry Work Shot)",
       "arabic_sentence": "وتذكر رواية متأخرة أن فاطمة صامت طوال البناء وأشرفت عليه.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_05_4k.jpg",
-      "source": "Wikimedia Commons (File:Maintenance workers do masonry work to improve Canyon Overlook Trail in Zion National Park (82f86700-7d32-457c-8778-ad25269aa5c6).jpg, source 3024x4032)",
-      "license": "Public domain (Author: NPS / Jonathan Shafer)",
-      "native_resolution": "1920x2560",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:جامع القرويين بفاس.jpg, source 4080x3060)",
+      "license": "CC BY-SA 4.0 (Author: Ideophagous)",
+      "native_resolution": "1920x1440",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "ecbe6424eef549f57e3b718dd7c8a3cc33f76d9337decfd8aaaf0b363ca2b7cc",
-      "dhash": "d0c4bd69910ea96c",
+      "sha256": "045b3aa703febabd222b6a06c27a35aaef29c916c8bf52a44512be16422a9fb5",
+      "dhash": "c0c4e4e4a4060958",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 115.24,
-      "luma_std": 66.02,
+      "luma_mean": 147.81,
+      "luma_std": 52.91,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     },
@@ -171,16 +167,16 @@
       "shot_type": "لقطة لمئذنة الجامع المربعة (Minaret Shot)",
       "arabic_sentence": "وتحول القرويين إلى مركز للفقه واللغة والرياضيات.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_07_4k.jpg",
-      "source": "Wikimedia Commons (File:Fès,world héritage - 2.jpeg, source 2456x3680)",
-      "license": "CC BY-SA 3.0 (Author: Younesberrada)",
-      "native_resolution": "1920x2877",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2877 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg, source 3000x4000)",
+      "license": "CC BY-SA 4.0 (Author: RACHID BAYA)",
+      "native_resolution": "1920x2560",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "21189494b7c0731f2b69fe4cdab49658e3fd0ecb04cdfded713b774e39aac904",
-      "dhash": "fcf4e4ee8e8ac8cc",
+      "sha256": "e7adef62d52a87b8486a9306a14c50beae63355e9373e2963d5c24693296fb13",
+      "dhash": "b01133313124c683",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 106.03,
-      "luma_std": 59.79,
+      "luma_mean": 93.73,
+      "luma_std": 63.51,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     },
@@ -227,20 +223,18 @@
       "shot_type": "لقطة ختامية لمدينة فاس عند الغروب (Finale Shot)",
       "arabic_sentence": "ومن وقف امرأة واحدة خرج قرون من العلماء. اشترك الآن.",
       "file_name": "fatima_al_fihri_qarawiyyin_859_scene_10_4k.jpg",
-      "source": "Wikimedia Commons (File:Décoration de la façade supérieure du minaret de la Mosquée de Mansourah, Tlemcen.jpg, source 4333x6066)",
-      "license": "CC BY-SA 4.0 (Author: Riad Salih)",
-      "native_resolution": "1920x2688",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2688 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:جامع القرويين بفاس (51704).jpg, source 4080x3060)",
+      "license": "CC BY-SA 4.0 (Author: Ideophagous)",
+      "native_resolution": "1920x1440",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "6a557b729e23f85f26970731cfd4213acffe183577b9cface27a46525536f895",
-      "dhash": "b0848ae0c4b4dac8",
+      "sha256": "24dc9e74dcc76217183e65844f2ebb60b54c097d32fa28c94da160e018a3ea44",
+      "dhash": "d10f8fd3d6d6dc49",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 116.02,
-      "luma_std": 40.25,
+      "luma_mean": 112.7,
+      "luma_std": 66.02,
       "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "استعلام Wikimedia «Fes Morocco sunset panorama» لم يرجع صوراً مطابقة للأبعاد"
-      ]
+      "attempt_history": []
     }
   ]
 }
