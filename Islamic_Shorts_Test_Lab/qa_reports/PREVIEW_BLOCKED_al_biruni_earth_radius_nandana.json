@@ -3,24 +3,9 @@
   "topic_id": "al_biruni_earth_radius_nandana",
   "blocked": [
     {
-      "scene": 4,
+      "scene": 10,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504)"
-    },
-    {
-      "scene": 5,
-      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Curvature of the Earth.png, source 2304x1296)"
-    },
-    {
-      "scene": 7,
-      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944)"
-    },
-    {
-      "scene": 8,
-      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)"
+      "source": "Wikimedia Commons (File:Arizona Desert Sunset Over Mountain Silhouette - photo by ryannike101@gmail.com 2026.jpg, source 4000x3000)"
     }
   ],
   "scenes": [
@@ -88,7 +73,7 @@
       "native_resolution": "1920x1444",
       "output_resolution": "2160x3840 (Upscaled from 1920x1444 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "2f84b43b7590969a9ab4e398b49592333385d438bb35f50e220e0232658e6e3f",
+      "sha256": "cc29ed9f01fc979de92bab704c09f90f8adc303f3b6c63b02037a71a08839b5c",
       "dhash": "4d0f1e3f5b490f0f",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 178.95,
@@ -106,7 +91,7 @@
       "native_resolution": "1920x1080",
       "output_resolution": "2160x3840 (Upscaled from 1920x1080 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "49124537456656c08ec7c055b50eb8267a5a6473f682e5777f36522b941d246d",
+      "sha256": "8bf42a4d743ea89816ed1d251dc3ff072f848a7056db08ea41f0fe8b0644d596",
       "dhash": "8006f0f003080004",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 119.12,
@@ -142,7 +127,7 @@
       "native_resolution": "1920x1440",
       "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "c083dd2ea6c454f73c6969a125f975af27a5aa831dfc3fe68487bb59bd4526d6",
+      "sha256": "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617",
       "dhash": "00200bf0bc3cfcf0",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 101.92,
@@ -160,7 +145,7 @@
       "native_resolution": "1920x1799",
       "output_resolution": "2160x3840 (Upscaled from 1920x1799 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "b63e4474fad9f26b0fb7910cfca81efb0e86aa7fec4443b030f5802d8c14527e",
+      "sha256": "ce96f7dbc819797f6cca11641f9df4ad4f06b1c7c637d63ea98c422daaf93d58",
       "dhash": "d9939787074ddb33",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 183.66,
@@ -191,16 +176,16 @@
       "shot_type": "لقطة ختامية لغروب الشمس على الجبال (Finale Shot)",
       "arabic_sentence": "عالم واحد سبق عصره بألف عام. اشترك الآن.",
       "file_name": "al_biruni_earth_radius_nandana_scene_10_4k.jpg",
-      "source": "Wikimedia Commons (File:Mountains-sunset-clouds-silhouette (23958528099).jpg, source 4488x2992)",
-      "license": "CC0 (Author: www.Pixel.la Free Stock Photos)",
-      "native_resolution": "1920x1280",
-      "output_resolution": "2160x3840 (Upscaled from 1920x1280 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Arizona Desert Sunset Over Mountain Silhouette - photo by ryannike101@gmail.com 2026.jpg, source 4000x3000)",
+      "license": "CC BY 4.0 (Author: ryannike101@gmail.com)",
+      "native_resolution": "1920x1440",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1",
-      "dhash": "fcfcfcfefefe76ce",
+      "sha256": "b1d7d9d52ac63cf3e72177f839cb8b3f3860f6ac2e6827df27adb5e7b31c13f3",
+      "dhash": "a8a0a1b75e5cbc23",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 84.72,
-      "luma_std": 51.69,
+      "luma_mean": 90.18,
+      "luma_std": 52.59,
       "decision": "مقبول (Approved)",
       "attempt_history": []
     }
