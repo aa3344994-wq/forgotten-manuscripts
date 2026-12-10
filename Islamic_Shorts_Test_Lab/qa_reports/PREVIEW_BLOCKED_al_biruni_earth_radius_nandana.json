@@ -20,7 +20,7 @@
     {
       "scene": 4,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Astrolabe, Iran, undated, brass - Huntington Museum of Art - DSC04900.JPG, source 3648x5472)"
+      "source": "Wikimedia Commons (File:Andalusian astrolabe 420 AH (rete).jpg, source 1199x1199)"
     },
     {
       "scene": 5,
@@ -116,16 +116,16 @@
       "shot_type": "لقطة متوسطة لأدوات رصد فلكية قديمة (Scientific Instruments Shot)",
       "arabic_sentence": "وهناك قاس ارتفاع الجبل، ثم زاوية انخفاض الأفق من قمته.",
       "file_name": "al_biruni_earth_radius_nandana_scene_04_4k.jpg",
-      "source": "Wikimedia Commons (File:Astrolabe, Iran, undated, brass - Huntington Museum of Art - DSC04900.JPG, source 3648x5472)",
-      "license": "CC0 (Author: Daderot)",
-      "native_resolution": "1920x2880",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2880 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Andalusian astrolabe 420 AH (rete).jpg, source 1199x1199)",
+      "license": "CC0 (Author: Wikimedia Contributor)",
+      "native_resolution": "1199x1199",
+      "output_resolution": "2160x3840 (Upscaled from 1199x1199 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "d06d891eb51b73a0cf6bc2b45e934ee5fc607cff28739e142660f00f95e8a250",
-      "dhash": "2c4c8e1b0971338f",
+      "sha256": "8243b319bd03c033056290a43c9b24701960a4eb3ecc8f4e58976cad89bd2a9d",
+      "dhash": "71e8965479b2d471",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 155.33,
-      "luma_std": 56.53,
+      "luma_mean": 43.41,
+      "luma_std": 40.38,
       "decision": "مقبول (Approved)",
       "attempt_history": [
         "استعلام Wikimedia «antique astrolabe quadrant museum» لم يرجع صوراً مطابقة للأبعاد"
@@ -141,7 +141,7 @@
       "native_resolution": "1920x2884",
       "output_resolution": "2160x3840 (Upscaled from 1920x2884 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "1ecc67ba2ce899f48d978ccea19c2ec38f4e66c8284c4fb775ce4dfafaf46218",
+      "sha256": "5552bc066c0783baed51a32427659e96291638132b44de11539690dcaa6a1026",
       "dhash": "0c7d194b063e375b",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 216.54,
