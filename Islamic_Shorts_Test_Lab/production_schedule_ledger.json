@@ -210,6 +210,18 @@
       "utc_publish_at_requested": "2026-12-10T17:30:00Z",
       "utc_publish_at_confirmed": "2026-12-10T17:30:00Z",
       "privacy_status_confirmed": "private"
+    },
+    "2026-12-11": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "KzN1hJPcSiI",
+      "video_url": "https://youtube.com/shorts/KzN1hJPcSiI",
+      "target_date": "2026-12-11",
+      "cairo_local_schedule": "2026-12-11T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-11T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-11T17:30:00Z",
+      "privacy_status_confirmed": "private"
     }
   },
   "uploaded_topics": {
@@ -503,9 +515,21 @@
       "utc_publish_at_requested": "2026-12-10T17:30:00Z",
       "utc_publish_at_confirmed": "2026-12-10T17:30:00Z",
       "privacy_status_confirmed": "private"
+    },
+    "al_biruni_earth_radius_nandana": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "KzN1hJPcSiI",
+      "video_url": "https://youtube.com/shorts/KzN1hJPcSiI",
+      "target_date": "2026-12-11",
+      "cairo_local_schedule": "2026-12-11T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-11T17:30:00Z",
+      "utc_publish_at_confirmed": "2026-12-11T17:30:00Z",
+      "privacy_status_confirmed": "private"
     }
   },
-  "last_scheduled_date": "2026-12-10",
+  "last_scheduled_date": "2026-12-11",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",

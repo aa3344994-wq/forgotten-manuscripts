@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T15:54:22.785848",
+  "timestamp": "2026-12-10T16:05:42.632230",
   "mode": "DAILY_BATCH_5",
   "topic_id": "al_biruni_earth_radius_nandana",
   "title": "البيروني: كيف قاس نصف قطر الأرض من قمة جبل قبل ألف عام؟ #التاريخ_الإسلامي #shorts",
@@ -84,13 +84,16 @@
     }
   ],
   "schedule_execution_result": {
-    "uploaded": false,
-    "verified": false,
-    "mode": "DAILY_BATCH_5",
+    "uploaded": true,
+    "verified": true,
+    "list_api_checked": true,
+    "video_id": "KzN1hJPcSiI",
+    "video_url": "https://youtube.com/shorts/KzN1hJPcSiI",
     "target_date": "2026-12-11",
     "cairo_local_schedule": "2026-12-11T19:30:00+02:00",
     "utc_publish_at_requested": "2026-12-11T17:30:00Z",
-    "note": "تم إيقاف الرفع في المرحلة الأولى (SINGLE_TEST) حتى مراجعة الفيديو التجريبي الجديد والموافقة على اختبار الرفع."
+    "utc_publish_at_confirmed": "2026-12-11T17:30:00Z",
+    "privacy_status_confirmed": "private"
   },
   "final_verification_10_points": {
     "file_exists_and_non_empty": true,
