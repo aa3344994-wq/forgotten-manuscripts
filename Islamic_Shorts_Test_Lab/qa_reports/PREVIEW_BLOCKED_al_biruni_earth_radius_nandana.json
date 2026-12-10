@@ -3,9 +3,24 @@
   "topic_id": "al_biruni_earth_radius_nandana",
   "blocked": [
     {
+      "scene": 4,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504)"
+    },
+    {
+      "scene": 5,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Curvature of the Earth.png, source 2304x1296)"
+    },
+    {
+      "scene": 7,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944)"
+    },
+    {
       "scene": 8,
       "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
-      "source": "Wikimedia Commons (File:Manuscript page by Maimonides Arabic in Hebrew letters.jpg, source 1129x1234)"
+      "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)"
     }
   ],
   "scenes": [
@@ -73,7 +88,7 @@
       "native_resolution": "1920x1444",
       "output_resolution": "2160x3840 (Upscaled from 1920x1444 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "cc29ed9f01fc979de92bab704c09f90f8adc303f3b6c63b02037a71a08839b5c",
+      "sha256": "2f84b43b7590969a9ab4e398b49592333385d438bb35f50e220e0232658e6e3f",
       "dhash": "4d0f1e3f5b490f0f",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 178.95,
@@ -91,7 +106,7 @@
       "native_resolution": "1920x1080",
       "output_resolution": "2160x3840 (Upscaled from 1920x1080 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "8bf42a4d743ea89816ed1d251dc3ff072f848a7056db08ea41f0fe8b0644d596",
+      "sha256": "49124537456656c08ec7c055b50eb8267a5a6473f682e5777f36522b941d246d",
       "dhash": "8006f0f003080004",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 119.12,
@@ -127,7 +142,7 @@
       "native_resolution": "1920x1440",
       "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617",
+      "sha256": "c083dd2ea6c454f73c6969a125f975af27a5aa831dfc3fe68487bb59bd4526d6",
       "dhash": "00200bf0bc3cfcf0",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
       "luma_mean": 101.92,
@@ -140,22 +155,18 @@
       "shot_type": "لقطة قريبة لكتاب مخطوط مفتوح (Book Shot)",
       "arabic_sentence": "ودوّن البيروني طريقته في كتاب «تحديد نهايات الأماكن».",
       "file_name": "al_biruni_earth_radius_nandana_scene_08_4k.jpg",
-      "source": "Wikimedia Commons (File:Manuscript page by Maimonides Arabic in Hebrew letters.jpg, source 1129x1234)",
-      "license": "Public domain (Author: Cambridge University Library)",
-      "native_resolution": "1129x1234",
-      "output_resolution": "2160x3840 (Upscaled from 1129x1234 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)",
+      "license": "CC BY-SA 4.0 (Author: Abu Rayhan AlBirūni)",
+      "native_resolution": "1920x1799",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1799 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "de7b6d7132cdf73cb8d890e433d78da578190b7b62552c8a988cccea1c854449",
-      "dhash": "57d7db4b7b6b4b79",
+      "sha256": "b63e4474fad9f26b0fb7910cfca81efb0e86aa7fec4443b030f5802d8c14527e",
+      "dhash": "d9939787074ddb33",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 139.4,
-      "luma_std": 52.46,
+      "luma_mean": 183.66,
+      "luma_std": 27.7,
       "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "ملف موثق Wikimedia Commons (File:Book-of-Curiosities-Bodleian.jpg, source 12599x8560) مكررة: تطابق تام SHA-256 مع فيديو سابق (sagrajas_zallaqa_1086_scene_2)",
-        "بحث Wikimedia Wikimedia Commons (File:Book-of-Curiosities-Bodleian.jpg, source 12599x8560) مكررة: تطابق تام SHA-256 مع فيديو سابق (sagrajas_zallaqa_1086_scene_2)",
-        "بحث Wikimedia Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_biruni_earth_radius_nandana_scene_2)"
-      ]
+      "attempt_history": []
     },
     {
       "scene_num": 9,
