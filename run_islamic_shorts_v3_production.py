@@ -3189,7 +3189,7 @@ def check_image_duplication(
     return False, "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة"
 
 
-def download_wikimedia_image_with_license(iinfo: Dict[str, Any], title: str, headers: Dict[str, str]) -> Optional[Tuple[bytes, str, str]]:
+def download_wikimedia_image_with_license(iinfo: Dict[str, Any], title: str, headers: Dict[str, str]) -> Optional[Tuple[bytes, str, str, str]]:
     title_low = title.lower()
     if any(k in title_low for k in FORBIDDEN_TITLE_SUBSTRINGS):
         return None
@@ -3216,13 +3216,15 @@ def download_wikimedia_image_with_license(iinfo: Dict[str, Any], title: str, hea
     try:
         r = requests.get(target_url, headers=headers, timeout=20)
         if r.status_code == 200 and len(r.content) > 8192:
-            return r.content, f"Wikimedia Commons ({title}, source {w}x{h})", license_info
+            # بصمة الملف الأصلي على كومنز (sha1 من imageinfo): لا تتغير عند إعادة توليد المصغّرات.
+            original_sha1 = str(iinfo.get("sha1", "") or "").strip().lower()
+            return r.content, f"Wikimedia Commons ({title}, source {w}x{h})", license_info, original_sha1
     except Exception:
         pass
     return None
 
 
-def fetch_wikimedia_exact_titles(file_titles: List[str]) -> List[Tuple[bytes, str, str]]:
+def fetch_wikimedia_exact_titles(file_titles: List[str]) -> List[Tuple[bytes, str, str, str]]:
     if not file_titles:
         return []
     api_url = "https://commons.wikimedia.org/w/api.php"
@@ -3235,7 +3237,7 @@ def fetch_wikimedia_exact_titles(file_titles: List[str]) -> List[Tuple[bytes, st
             "action": "query",
             "titles": title,
             "prop": "imageinfo",
-            "iiprop": "url|dimensions|mime|extmetadata",
+            "iiprop": "url|dimensions|mime|extmetadata|sha1",
             "iiurlwidth": 1920,
             "format": "json"
         }
@@ -3258,7 +3260,7 @@ def fetch_wikimedia_exact_titles(file_titles: List[str]) -> List[Tuple[bytes, st
     return candidates
 
 
-def fetch_wikimedia_candidates(query: str, max_results: int = 10) -> List[Tuple[bytes, str, str]]:
+def fetch_wikimedia_candidates(query: str, max_results: int = 10) -> List[Tuple[bytes, str, str, str]]:
     api_url = "https://commons.wikimedia.org/w/api.php"
     params = {
         "action": "query",
@@ -3267,7 +3269,7 @@ def fetch_wikimedia_candidates(query: str, max_results: int = 10) -> List[Tuple[
         "gsrnamespace": 6,
         "gsrlimit": max_results,
         "prop": "imageinfo",
-        "iiprop": "url|dimensions|mime|extmetadata",
+        "iiprop": "url|dimensions|mime|extmetadata|sha1",
         "iiurlwidth": 1920,
         "format": "json"
     }
@@ -3350,7 +3352,8 @@ def acquire_verified_scene_image(
 
     attempt_logs = []
 
-    def try_register_candidate(raw_bytes: bytes, src_desc: str, license_str: str, label_prefix: str) -> Optional[Dict[str, Any]]:
+    def try_register_candidate(raw_bytes: bytes, src_desc: str, license_str: str, label_prefix: str,
+                               orig_sha1: str = "") -> Optional[Dict[str, Any]]:
         qa = validate_and_analyze_image_bytes(raw_bytes, is_night_scene=is_night)
         if not qa["valid"]:
             attempt_logs.append(f"{label_prefix} مرفوضة بصرياً: {qa['reason']}")
@@ -3383,6 +3386,7 @@ def acquire_verified_scene_image(
             "output_resolution": f"{FINAL_WIDTH}x{FINAL_HEIGHT} (Upscaled from {qa['width']}x{qa['height']} via Lanczos + Mild UnsharpMask)",
             "file_integrity": "سليم (PIL Verified)",
             "sha256": qa["sha256"],
+            "original_sha1": str(orig_sha1 or "").strip().lower(),
             "dhash": qa["dhash"],
             "uniqueness": dup_reason,
             "luma_mean": qa["luma_mean"],
@@ -3392,8 +3396,8 @@ def acquire_verified_scene_image(
         }
 
     exact_candidates = fetch_wikimedia_exact_titles(scene_bp.get("wikimedia_exact_files", []))
-    for raw_bytes, src_desc, lic in exact_candidates:
-        accepted = try_register_candidate(raw_bytes, src_desc, lic, f"ملف موثق {src_desc}")
+    for raw_bytes, src_desc, lic, orig_sha1 in exact_candidates:
+        accepted = try_register_candidate(raw_bytes, src_desc, lic, f"ملف موثق {src_desc}", orig_sha1)
         if accepted:
             return accepted
 
@@ -3402,8 +3406,8 @@ def acquire_verified_scene_image(
         if not candidates:
             attempt_logs.append(f"استعلام Wikimedia «{wiki_q}» لم يرجع صوراً مطابقة للأبعاد")
             continue
-        for raw_bytes, src_desc, lic in candidates:
-            accepted = try_register_candidate(raw_bytes, src_desc, lic, f"بحث Wikimedia {src_desc}")
+        for raw_bytes, src_desc, lic, orig_sha1 in candidates:
+            accepted = try_register_candidate(raw_bytes, src_desc, lic, f"بحث Wikimedia {src_desc}", orig_sha1)
             if accepted:
                 return accepted
 
@@ -4428,16 +4432,30 @@ def pre_render_image_gate(topic_id: str, scene_qa_reports: List[Dict[str, Any]],
         except Exception:
             approved = {}
     if strict:
+        # أساس البوابة: بصمة الملف الأصلي على كومنز (sha1) وليس بصمة المصغّرة 1920،
+        # لأن كومنز يعيد توليد المصغّرات من غير إنذار فتتغير البصمة على صورة معتمدة.
+        file_sha1_map = approved.get("_file_sha1") if isinstance(approved.get("_file_sha1"), dict) else {}
         for q in scene_qa_reports:
-            sha = q.get("sha256")
-            if sha not in approved:
-                blocked.append((q.get("scene_num"), "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)", q.get("source", "")))
+            src = q.get("source", "")
+            orig_sha1 = str(q.get("original_sha1", "") or "").strip().lower()
+            if not orig_sha1:
+                m = re.match(r"^Wikimedia Commons \((File:.*), source \d+x\d+\)$", src or "")
+                if m:
+                    orig_sha1 = str(file_sha1_map.get(m.group(1), "") or "").strip().lower()
+            if orig_sha1 and ("orig:" + orig_sha1) in approved:
+                continue
+            if q.get("sha256") in approved:
+                continue  # اعتماد قديم محفوظ ببصمة المصغّرة
+            reason = "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)"
+            if not orig_sha1:
+                reason = "تعذر التحقق من بصمة الملف الأصلي للصورة (مش في approved_scene_images.json)"
+            blocked.append((q.get("scene_num"), reason, src))
     if blocked:
         print("\n🛑 بوابة الصور قبل الرندر: الإنتاج متوقف قبل أي رندر أو رفع.")
         for s, reason, src in blocked:
             print(f"   - المشهد {s}: {reason} | {src}")
         print(f"   راجع: {os.path.join(REPORTS_DIR, f'PREVIEW_scenes_{topic_id}.jpg')}")
-        print(f"   الاعتماد: أضف sha256 لكل صورة إلى {appr_path}")
+        print(f"   الاعتماد: أضف بصمة الملف الأصلي (orig:sha1) لكل صورة إلى {appr_path}")
         rep = os.path.join(REPORTS_DIR, f"PREVIEW_BLOCKED_{topic_id}.json")
         with open(rep, "w", encoding="utf-8") as f:
             json.dump({
