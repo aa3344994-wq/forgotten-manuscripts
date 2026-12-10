@@ -1,0 +1,238 @@
+{
+  "status": "BLOCKED_BEFORE_RENDER",
+  "topic_id": "chinguetti_desert_manuscript_libraries",
+  "blocked": [
+    {
+      "scene": 1,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Chinguetti-Vue Goblale Vieille ville.jpg, source 1700x1138)"
+    },
+    {
+      "scene": 2,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Chinguetti desert 2007.jpg, source 1840x1232)"
+    },
+    {
+      "scene": 3,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Men with camels at the Moorish Chinguetti.jpg, source 1024x573)"
+    },
+    {
+      "scene": 4,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Chinguetti-biblio.jpg, source 768x1024)"
+    },
+    {
+      "scene": 5,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Astronomy manuscripts of Chinguetti, Mauritania (31815650887).jpg, source 6240x4160)"
+    },
+    {
+      "scene": 6,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Quran in Chinguetti.jpg, source 3359x1866)"
+    },
+    {
+      "scene": 7,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Chinguetti-Manuscrit-Termites.jpg, source 3312x2466)"
+    },
+    {
+      "scene": 8,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Chinguetti-Ensablement.JPG, source 2736x3648)"
+    },
+    {
+      "scene": 9,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Photo View of the minaret of the Chinguetti mosque 1965 - Touring Club Italiano BBC 09.jpg, source 1448x1521)"
+    },
+    {
+      "scene": 10,
+      "reason": "الصورة غير معتمدة بصريًا (sha256 مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:A nine-century-old Koran in the Mauritanian library of Chinguetti.jpg, source 4261x2367)"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_num": 1,
+      "shot_type": "لقطة عامة لمدينة شنقيط القديمة وسط الرمال (Old Town Chinguetti Panorama)",
+      "arabic_sentence": "في قلب الصحراء الموريتانية، مدينة صغيرة تخفي آلاف المخطوطات النادرة.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_01_4k.jpg",
+      "source": "Wikimedia Commons (File:Chinguetti-Vue Goblale Vieille ville.jpg, source 1700x1138)",
+      "license": "CC BY-SA 2.5 (Author: François COLIN)",
+      "native_resolution": "1700x1138",
+      "output_resolution": "2160x3840 (Upscaled from 1700x1138 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "0b6cf052b3fb78127baae87764bb849eb73de120210003a3d47a3a68ac592158",
+      "dhash": "f0f0e0c8487c8dc0",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 169.92,
+      "luma_std": 57.84,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 2,
+      "shot_type": "لقطة لطريق صحراوي ورمال هضبة أدرار حول شنقيط (Sahara Road Adrar)",
+      "arabic_sentence": "شنقيط اتأسست في القرن الثالث عشر كمحطة لقوافل التجارة الصحراوية.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_02_4k.jpg",
+      "source": "Wikimedia Commons (File:Chinguetti desert 2007.jpg, source 1840x1232)",
+      "license": "CC BY 3.0 pl (Author: Radosław Botev)",
+      "native_resolution": "1840x1232",
+      "output_resolution": "2160x3840 (Upscaled from 1840x1232 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "67121bae73cb59373b2f7c47d10f0735bbd53877494d23ed08275458cc738141",
+      "dhash": "f0e0f0e2e3f8e0f0",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 172.28,
+      "luma_std": 33.76,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 3,
+      "shot_type": "لقطة لقافلة جمال في الصحراء الموريتانية (Camel Caravan Sahara)",
+      "arabic_sentence": "وكانت محطة للحجاج المغاربة، ومدرسة جمعت علماء الفلك والرياضيات والطب.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_03_4k.jpg",
+      "source": "Wikimedia Commons (File:Men with camels at the Moorish Chinguetti.jpg, source 1024x573)",
+      "license": "CC BY-SA 4.0 (Author: Dr. Ondřej Havelka (cestovatel))",
+      "native_resolution": "1024x573",
+      "output_resolution": "2160x3840 (Upscaled from 1024x573 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "d6d8e4f914fcfb83d70ec4376af4ea1e2fc361fe9cada85e042bcfcb231107fe",
+      "dhash": "887b33727393f2d1",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 173.76,
+      "luma_std": 59.84,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 4,
+      "shot_type": "لقطة لداخل مكتبة قرآنية تقليدية بشنقيط (Inside a Quranic Library)",
+      "arabic_sentence": "المكتبات جوه بيوت عائلات، ورثتها جيل ورا جيل.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_04_4k.jpg",
+      "source": "Wikimedia Commons (File:Chinguetti-biblio.jpg, source 768x1024)",
+      "license": "CC BY-SA 3.0 (Author: Wikimedia Contributor)",
+      "native_resolution": "768x1024",
+      "output_resolution": "2160x3840 (Upscaled from 768x1024 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "d2ffc0024a7e67cf2c41dc64308ad50b2724c2d61ef7269311020c33ff3eee5b",
+      "dhash": "d0394999199c97b3",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 68.32,
+      "luma_std": 45.09,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 5,
+      "shot_type": "لقطة لمخطوطات فلكية عربية مفتوحة (Arabic Astronomy Manuscripts)",
+      "arabic_sentence": "فيها مخطوطات في الفلك والحساب والفقه والشعر، بعضها من القرون الوسطى.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_05_4k.jpg",
+      "source": "Wikimedia Commons (File:Astronomy manuscripts of Chinguetti, Mauritania (31815650887).jpg, source 6240x4160)",
+      "license": "Public domain (Author: Valerian Guillot)",
+      "native_resolution": "1920x1280",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1280 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "d0ea556bac7476227e4ac4f2b929ca32cb493ad7c3a40e031e289b16598171a8",
+      "dhash": "64da211039810608",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 130.44,
+      "luma_std": 34.5,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 6,
+      "shot_type": "لقطة لمصحف مخطوط قديم مفتوح على صفحتين (Old Quran Manuscript Pages)",
+      "arabic_sentence": "كل نسخة كانت تتكتب باليد، والورق جاي من مصر والأندلس.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_06_4k.jpg",
+      "source": "Wikimedia Commons (File:Quran in Chinguetti.jpg, source 3359x1866)",
+      "license": "CC BY-SA 4.0 (Author: Dr. Ondřej Havelka (cestovatel))",
+      "native_resolution": "1920x1067",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1067 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "2032f05ea68cb5e061b86932e8fc3418bd71ae4d4fc39b8db6a51ed93d8b97b2",
+      "dhash": "f8cacde5e4c4a4a2",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 89.38,
+      "luma_std": 73.87,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 7,
+      "shot_type": "لقطة لمخطوط أكلته الأرضة والنمل الأبيض (Termite-Damaged Manuscript)",
+      "arabic_sentence": "لكن الصحراء عدو قديم: الرمل والنمل الأبيض بياكلوا الورق قرون.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_07_4k.jpg",
+      "source": "Wikimedia Commons (File:Chinguetti-Manuscrit-Termites.jpg, source 3312x2466)",
+      "license": "CC BY-SA 3.0 (Author: Ji-Elle)",
+      "native_resolution": "1920x1430",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1430 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "27af2e8045b842d5e89925ee985ba34324ea124d73b95b1f12b1846062784eb6",
+      "dhash": "bc395041cb4202c2",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 37.11,
+      "luma_std": 28.74,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 8,
+      "shot_type": "لقطة لبيوت غطتها الرمال في المدينة القديمة (Sand-Engulfed Houses)",
+      "arabic_sentence": "الرمال زحفت على المدينة، وأغلب البيوت القديمة اتهجرت أو اندفنت.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_08_4k.jpg",
+      "source": "Wikimedia Commons (File:Chinguetti-Ensablement.JPG, source 2736x3648)",
+      "license": "CC BY-SA 3.0 (Author: Ji-Elle)",
+      "native_resolution": "1920x2560",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2560 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "78e7f50b71185f9c88f61201ca91a5d3a6dfccd9b9ceea02b712d23b3802299f",
+      "dhash": "60fce8e99c98f0c0",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 127.67,
+      "luma_std": 70.52,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 9,
+      "shot_type": "لقطة لمئذنة المسجد العتيق بشنقيط (Friday Mosque Minaret)",
+      "arabic_sentence": "اليونسكو سجلت المدينة كتراث عالمي سنة ألف وتسعمية وستة وتسعين.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_09_4k.jpg",
+      "source": "Wikimedia Commons (File:Photo View of the minaret of the Chinguetti mosque 1965 - Touring Club Italiano BBC 09.jpg, source 1448x1521)",
+      "license": "CC BY-SA 4.0 (Author: Unknown authorUnknown author)",
+      "native_resolution": "1448x1521",
+      "output_resolution": "2160x3840 (Upscaled from 1448x1521 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "854f54f7971c091e59a1c0947999ee133c6254267dcd23504e13f074eac8d553",
+      "dhash": "2f34b2b53164e611",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 126.28,
+      "luma_std": 57.9,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 10,
+      "shot_type": "لقطة لمصحف عمره قرون في مكتبة شنقيط (Nine-Century-Old Quran)",
+      "arabic_sentence": "كتبوا العلم في الصحراء قبل المطابع بقرون، وما زال في بيوتهم.",
+      "file_name": "chinguetti_desert_manuscript_libraries_scene_10_4k.jpg",
+      "source": "Wikimedia Commons (File:A nine-century-old Koran in the Mauritanian library of Chinguetti.jpg, source 4261x2367)",
+      "license": "CC BY-SA 4.0 (Author: Dr. Ondřej Havelka (cestovatel))",
+      "native_resolution": "1920x1067",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1067 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "9e3fa639aa5a865fb1e03d8c3344d0a658908bbf3a3ebe38e05c7223741f8ac7",
+      "dhash": "fcd8d2d2d2d0e4f6",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 109.78,
+      "luma_std": 65.86,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    }
+  ]
+}

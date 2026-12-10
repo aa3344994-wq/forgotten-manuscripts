@@ -78,7 +78,7 @@
     "1ecc67ba2ce899f48d978ccea19c2ec38f4e66c8284c4fb775ce4dfafaf46218": "al_biruni_earth_radius_nandana_scene_5",
     "ea27f7ca7b9967af4c4733960ceb409f210753428c9c35260595dda078fad738": "al_biruni_earth_radius_nandana_scene_6",
     "3cf85133a3b298f629208295f541d836fe447d968561d889830bed52b03ce713": "al_biruni_earth_radius_nandana_scene_7",
-    "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6": "al_biruni_earth_radius_nandana_scene_8",
+    "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6": "al_biruni_earth_radius_nandana_scene_2",
     "b785e6229d370297233951e9737dcfe04f69d5139a35decb1c89ab9b80051b83": "al_biruni_earth_radius_nandana_scene_9",
     "834a11c238b6480c477a85b4839ba8d7ade86ddb5e98b28b77b3e41d6c4dfe75": "al_biruni_earth_radius_nandana_scene_10",
     "f51f1475f89a1ab0b6b7dd81fd6a7c659dc0e1c1b3762430258885f06a011b96": "sagrajas_zallaqa_1086_scene_10",
@@ -93,7 +93,16 @@
     "fdec1e88d3332750431bd39562703c7825e61e0505cb73cee9d9bca4f4d8362a": "fatima_al_fihri_qarawiyyin_859_scene_4",
     "de8140e6f7c921a05ce89c6abb31fe66eeb0f2107694ab3969883790c4bdfd39": "fatima_al_fihri_qarawiyyin_859_scene_5",
     "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0": "fatima_al_fihri_qarawiyyin_859_scene_7",
-    "24dc9e74dcc76217183e65844f2ebb60b54c097d32fa28c94da160e018a3ea44": "fatima_al_fihri_qarawiyyin_859_scene_10"
+    "24dc9e74dcc76217183e65844f2ebb60b54c097d32fa28c94da160e018a3ea44": "fatima_al_fihri_qarawiyyin_859_scene_10",
+    "d9cf6509b7506a098bcb3f3f3588e80081f49152868fb61b305022e4e0fd938b": "al_biruni_earth_radius_nandana_scene_1",
+    "5129b19dea73d1b5cac89e3c1c6a01d38b56d4763b08beb892db5f2de5991d54": "al_biruni_earth_radius_nandana_scene_3",
+    "cc29ed9f01fc979de92bab704c09f90f8adc303f3b6c63b02037a71a08839b5c": "al_biruni_earth_radius_nandana_scene_4",
+    "8bf42a4d743ea89816ed1d251dc3ff072f848a7056db08ea41f0fe8b0644d596": "al_biruni_earth_radius_nandana_scene_5",
+    "0e8e76e0602e32458c030abac44152ded43287b1cc057dbca35d456eb1663e3d": "al_biruni_earth_radius_nandana_scene_6",
+    "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617": "al_biruni_earth_radius_nandana_scene_7",
+    "ce96f7dbc819797f6cca11641f9df4ad4f06b1c7c637d63ea98c422daaf93d58": "al_biruni_earth_radius_nandana_scene_8",
+    "77fb8b742e36251674e5a40e05a4604a33e8c335b94356db7d16abb27c8579b8": "al_biruni_earth_radius_nandana_scene_9",
+    "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1": "al_biruni_earth_radius_nandana_scene_10"
   },
   "dhash_to_scene": {
     "c0c4f9d8d8f82d48": "harim_battle_1164_scene_1",
@@ -173,7 +182,7 @@
     "0c7d194b063e375b": "al_biruni_earth_radius_nandana_scene_5",
     "c1dcbc9dddb99999": "al_biruni_earth_radius_nandana_scene_6",
     "00fea080e4f29013": "al_biruni_earth_radius_nandana_scene_7",
-    "b0984848d8983212": "al_biruni_earth_radius_nandana_scene_8",
+    "b0984848d8983212": "al_biruni_earth_radius_nandana_scene_2",
     "33cccc6872713311": "al_biruni_earth_radius_nandana_scene_9",
     "f0f8e61e1ad9d4f8": "al_biruni_earth_radius_nandana_scene_10",
     "98787cdcc8c8ccc0": "sagrajas_zallaqa_1086_scene_10",
@@ -185,7 +194,16 @@
     "e0433f8909290010": "fatima_al_fihri_qarawiyyin_859_scene_4",
     "168cc8c8aa2a082c": "fatima_al_fihri_qarawiyyin_859_scene_5",
     "6167c7c393130e5a": "fatima_al_fihri_qarawiyyin_859_scene_7",
-    "d10f8fd3d6d6dc49": "fatima_al_fihri_qarawiyyin_859_scene_10"
+    "d10f8fd3d6d6dc49": "fatima_al_fihri_qarawiyyin_859_scene_10",
+    "7f7f5fdd2c262629": "al_biruni_earth_radius_nandana_scene_1",
+    "f8f0f2c31119189a": "al_biruni_earth_radius_nandana_scene_3",
+    "4d0f1e3f5b490f0f": "al_biruni_earth_radius_nandana_scene_4",
+    "8006f0f003080004": "al_biruni_earth_radius_nandana_scene_5",
+    "2b3727272b2b3b2f": "al_biruni_earth_radius_nandana_scene_6",
+    "00200bf0bc3cfcf0": "al_biruni_earth_radius_nandana_scene_7",
+    "d9939787074ddb33": "al_biruni_earth_radius_nandana_scene_8",
+    "eababc9c8987c68c": "al_biruni_earth_radius_nandana_scene_9",
+    "fcfcfcfefefe76ce": "al_biruni_earth_radius_nandana_scene_10"
   },
   "history_log": []
 }

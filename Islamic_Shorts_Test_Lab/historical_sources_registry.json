@@ -687,7 +687,7 @@
     ]
   },
   "al_biruni_earth_radius_nandana": {
-    "updated_at": "2026-12-08T14:11:12.282424",
+    "updated_at": "2026-12-10T15:54:22.788463",
     "title": "البيروني: كيف قاس نصف قطر الأرض من قمة جبل قبل ألف عام؟ #التاريخ_الإسلامي #shorts",
     "historical_metadata": {
       "event_name": "قياس أبو الريحان البيروني نصف قطر الأرض من جبل قرب ناندنة في بلاد الهند",
@@ -717,73 +717,73 @@
     "visual_sources": [
       {
         "scene_num": 1,
-        "source": "Wikimedia Commons (File:Inside Khewra Salt Mines1.jpg, source 4032x3024)",
-        "license": "CC BY-SA 4.0 (Author: Shahzaib Damn Cruze)",
-        "sha256": "ebbb9417b0cdf45d2965b0335d577dea65843922326dd11a67a905480ef74d0a",
-        "dhash": "f2f3f1e9ed6dd3b0"
+        "source": "Wikimedia Commons (File:Fort Nandana ruins.JPG, source 3600x2400)",
+        "license": "CC BY-SA 4.0 (Author: Amir Islam)",
+        "sha256": "d9cf6509b7506a098bcb3f3f3588e80081f49152868fb61b305022e4e0fd938b",
+        "dhash": "7f7f5fdd2c262629"
       },
       {
         "scene_num": 2,
-        "source": "Wikimedia Commons (File:A commentary of a treatise on astronomy; Tawdih al-Tadhkira, Safavid Iran, 16th-17th century.jpg, source 2392x3200)",
-        "license": "Public domain (Author: Christies.com)",
-        "sha256": "128685c5d8bc524269bc23d51beb260d048bcea64c7b7949cf2c61df859b212b",
-        "dhash": "0337373303135343"
-      },
-      {
-        "scene_num": 3,
-        "source": "Wikimedia Commons (File:Decorative doors, Dar Khalifa.jpg, source 1560x1560)",
-        "license": "CC BY-SA 4.0 (Author: Secretum Mundi)",
-        "sha256": "962717d6190087baa447827f4fcb3905f3c38eb375d09250c375c8efddfc2659",
-        "dhash": "006d6c4d69656d00"
-      },
-      {
-        "scene_num": 4,
-        "source": "Wikimedia Commons (File:Astrolabe, Iran, undated, brass - Huntington Museum of Art - DSC04900.JPG, source 3648x5472)",
-        "license": "CC0 (Author: Daderot)",
-        "sha256": "d06d891eb51b73a0cf6bc2b45e934ee5fc607cff28739e142660f00f95e8a250",
-        "dhash": "2c4c8e1b0971338f"
-      },
-      {
-        "scene_num": 5,
-        "source": "Wikimedia Commons (File:Some Types of Orogen - Cross-section Diagrams.png, source 3483x5232)",
-        "license": "CC BY 4.0 (Author: O. Adrian Pfiffner)",
-        "sha256": "1ecc67ba2ce899f48d978ccea19c2ec38f4e66c8284c4fb775ce4dfafaf46218",
-        "dhash": "0c7d194b063e375b"
-      },
-      {
-        "scene_num": 6,
-        "source": "Wikimedia Commons (File:Or 8416 0273.jpg, source 990x1200)",
-        "license": "Public domain (Author: Qatar National Library - مكتبة قطر الوطنية)",
-        "sha256": "ea27f7ca7b9967af4c4733960ceb409f210753428c9c35260595dda078fad738",
-        "dhash": "c1dcbc9dddb99999"
-      },
-      {
-        "scene_num": 7,
-        "source": "Wikimedia Commons (File:Barcelona Fly By.jpg, source 3000x4000)",
-        "license": "CC BY 2.0 (Author: Fraser Mummery)",
-        "sha256": "3cf85133a3b298f629208295f541d836fe447d968561d889830bed52b03ce713",
-        "dhash": "00fea080e4f29013"
-      },
-      {
-        "scene_num": 8,
         "source": "Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544)",
         "license": "Public domain (Author: Al-Biruni)",
         "sha256": "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6",
         "dhash": "b0984848d8983212"
       },
       {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Ghazni City during 1839-42.jpg, source 931x712)",
+        "license": "Public domain (Author: Lieutenant James Rattray)",
+        "sha256": "5129b19dea73d1b5cac89e3c1c6a01d38b56d4763b08beb892db5f2de5991d54",
+        "dhash": "f8f0f2c31119189a"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504)",
+        "license": "CC BY-SA 4.0 (Author: Didier Descouens)",
+        "sha256": "cc29ed9f01fc979de92bab704c09f90f8adc303f3b6c63b02037a71a08839b5c",
+        "dhash": "4d0f1e3f5b490f0f"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Curvature of the Earth.png, source 2304x1296)",
+        "license": "CC BY 4.0 (Author: Antonino Vara)",
+        "sha256": "8bf42a4d743ea89816ed1d251dc3ff072f848a7056db08ea41f0fe8b0644d596",
+        "dhash": "8006f0f003080004"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Kašf al-haqā’iq fī hisāb al-daraj wa-al-daqā’iq.png, source 786x1280)",
+        "license": "CC BY-SA 4.0 (Author: DrFO.Tn)",
+        "sha256": "0e8e76e0602e32458c030abac44152ded43287b1cc057dbca35d456eb1663e3d",
+        "dhash": "2b3727272b2b3b2f"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944)",
+        "license": "CC BY 2.0 (Author: k2gxt from Henrietta, NY, United States)",
+        "sha256": "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617",
+        "dhash": "00200bf0bc3cfcf0"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)",
+        "license": "CC BY-SA 4.0 (Author: Abu Rayhan AlBirūni)",
+        "sha256": "ce96f7dbc819797f6cca11641f9df4ad4f06b1c7c637d63ea98c422daaf93d58",
+        "dhash": "d9939787074ddb33"
+      },
+      {
         "scene_num": 9,
-        "source": "Wikimedia Commons (File:1581 Bunting clover leaf map.jpg, source 4441x3496)",
-        "license": "Public domain (Author: Heinrich Bünting)",
-        "sha256": "b785e6229d370297233951e9737dcfe04f69d5139a35decb1c89ab9b80051b83",
-        "dhash": "33cccc6872713311"
+        "source": "Wikimedia Commons (File:Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg, source 9555x6739)",
+        "license": "Public domain (Author: Ptolemy)",
+        "sha256": "77fb8b742e36251674e5a40e05a4604a33e8c335b94356db7d16abb27c8579b8",
+        "dhash": "eababc9c8987c68c"
       },
       {
         "scene_num": 10,
-        "source": "Wikimedia Commons (File:A Scenic Sunset over a Coastal Landscape.jpg, source 1536x2048)",
-        "license": "CC0 (Author: Ashfial)",
-        "sha256": "834a11c238b6480c477a85b4839ba8d7ade86ddb5e98b28b77b3e41d6c4dfe75",
-        "dhash": "f0f8e61e1ad9d4f8"
+        "source": "Wikimedia Commons (File:Mountains-sunset-clouds-silhouette (23958528099).jpg, source 4488x2992)",
+        "license": "CC0 (Author: www.Pixel.la Free Stock Photos)",
+        "sha256": "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1",
+        "dhash": "fcfcfcfefefe76ce"
       }
     ]
   }
