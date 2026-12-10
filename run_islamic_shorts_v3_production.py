@@ -2026,7 +2026,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'caption_chunks': ['قبل ألف عام تقريباً:',
                                  'وقف عالم مسلم على قمة جبل',
                                  'ليحسب حجم الكرة الأرضية بعصا وزاوية!'],
-              'wikimedia_exact_files': ['File:Swike A Jewel in Salt Range (8064410107).jpg'],
+              'wikimedia_exact_files': ['File:Fort Nandana ruins.JPG'],
               'wikimedia_queries': ['Salt Range Pakistan mountains', 'old map Mediterranean', 'brass astrolabe']},
              {'scene_num': 2,
               'shot_type': 'لقطة قريبة لصفحة مخطوطة فلكية (Manuscript Close-Up)',
