@@ -1,0 +1,16 @@
+APPROVED_al_biruni_earth_radius_nandana
+approved_at: 2026-12-10 18:00 Cairo
+basis: full 10-scene visual check on qa_reports/PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (pre-render preview of the processed 2160x3840 images)
+approved_by: owner (Main) after agent visual check
+scene_1: File:Fort Nandana ruins.JPG, source 3600x2400 - لقطة واسعة لجبال عند الفجر (Wide Mountain Shot)
+scene_2: File:Lunar phases al-Biruni.jpg, source 2192x1544 - لقطة قريبة لصفحة مخطوطة فلكية (Manuscript Close-Up)
+scene_3: File:Ghazni City during 1839-42.jpg, source 931x712 - لقطة واسعة لمدينة قديمة في آسيا الوسطى (Historic City Shot)
+scene_4: File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504 - لقطة متوسطة لأدوات رصد فلكية قديمة (Scientific Instruments Shot)
+scene_5: File:Curvature of the Earth.png, source 2304x1296 - لقطة توضيحية لزاوية الأفق على قمة جبل (Diagram Shot)
+scene_6: File:Kašf al-haqā’iq fī hisāb al-daraj wa-al-daqā’iq.png, source 786x1280 - لقطة قريبة لرقم مكتوب بمخطوطة (Number Detail Shot)
+scene_7: File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944 - لقطة واسعة للأرض من ارتفاع (Aerial Earth Shot)
+scene_8: File:Albiruni Alahwaz.png, source 2880x2699 - لقطة قريبة لكتاب مخطوط مفتوح (Book Shot)
+scene_9: File:Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg, source 9555x6739 - لقطة واسعة لخريطة قديمة (Map Shot)
+scene_10: File:Mountains-sunset-clouds-silhouette (23958528099).jpg, source 4488x2992 - لقطة ختامية لغروب الشمس على الجبال (Finale Shot)
+verdict: PASS - render and schedule for 2026-12-11 19:30 Cairo
+notes: scene 8 replaced (was a Maimonides page in Hebrew letters) with a fragment of al-Biruni's own Kitab al-Tafhim (File:Albiruni Alahwaz.png, CC BY-SA 4.0). Thumb hashes for scenes 4,5,7,8 changed after Commons re-rendered thumbnails; both old and new hashes are in approved_scene_images.json.
