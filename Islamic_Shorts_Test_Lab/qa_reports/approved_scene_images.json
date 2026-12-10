@@ -1,317 +1,707 @@
 {
- "00d3e3a9a4b7d2b8ffb1e5c0c7f659711e0d001a63564825d1f7fa602c6a42b5": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 10,
-  "source": "Wikimedia Commons (File:Formulas on an old blackboard (Unsplash).jpg, source 3264x2448)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
+ "_schema": 2,
+ "_basis": "original_file_sha1: Wikimedia Commons imageinfo sha1 for the ORIGINAL file (not the 1920px thumbnail, which Commons re-renders)",
+ "_file_sha1": {
+  "File:Formulas on an old blackboard (Unsplash).jpg": "2fb267364209ad991ad7ea670197d2d1e4e2048c",
+  "File:Bodleian MS. Huntington 214 roll332 frame36.jpg": "59569d5a72929b6acca92a8a3f903cc55dfb3609",
+  "File:Kašf al-haqā’iq fī hisāb al-daraj wa-al-daqā’iq.png": "57f965a10f50d0f808c3259e9e6d152cf711fce6",
+  "File:Book-of-Curiosities-Bodleian.jpg": "082619c8baa35a03fc10e4868892b426a8d0a694",
+  "File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg": "255622fd3b14c9696211dc7bac12b1d6abaa1251",
+  "File:جامع القرويين بفاس (51704).jpg": "e085bb85a6720b015b910431b6e9ff3b13692493",
+  "File:Mountains-sunset-clouds-silhouette (23958528099).jpg": "171269214eb81b73d0f65e27821e9b1d9c685a0f",
+  "File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg": "b0e2020979c9988042ccf8ee830301700ec99a23",
+  "File:Al-Qarawiyyin courtyard,2019.jpg": "2c4b0c611290a46d48a1a078d2790427339cdcb4",
+  "File:Lines of code (Unsplash).jpg": "271e5abfdc8a39e5e2ca5fdb9df8184e93af25c3",
+  "File:Double-page from the Mamluk Qur'an (CBL Is 1440).jpg": "e3cd0c8ef0bbd5c7359e4f5483f82c4d8975f131",
+  "File:EPROM Microchip SuperMacro.jpg": "3abb1f249202f91a8d9a9a74550cc0ab17fb8655",
+  "File:Curvature of the Earth.png": "f3a5a345674bba309b8dce3ee18030958f372759",
+  "File:Puerta Nueva de Bisagra, Toledo.jpg": "ca228d36df07192b2cac8064f36f5f8f1f8a195d",
+  "File:Ghazni City during 1839-42.jpg": "45961bdeb88cea368a32f59f060147ca1bf48f78",
+  "File:Admiralty Chart No 142 Strait of Gibraltar, Published 1938.jpg": "0d41fa099beda4e79778c58cfbbd71216dc7e835",
+  "File:Battle of Crecy (crossbowmen).jpg": "0c6a686e2158fa701e83d9962e2c0cb59967fd3d",
+  "File:Tehran, Sipahsālār Mosque MS 682 fol. 24v-25r The Astronomical Tables for Sanjar.jpg": "d5ba56169862b96dc76b31e205bc770f4e7ab540",
+  "File:Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg": "41e10982a5e5d513614ff1f3398629cf0c445423",
+  "File:B Osma 85v.jpg": "9e4b1e5f4a93f8616d21ac28ba35094972e191e3",
+  "File:Arcades of the Great Mosque Okba of Kairouan.jpg": "4c85a1dda58e2b3adcc6d88756aa8dfbafddf868",
+  "File:Maqamat al-Hariri, BNF Arabe 3924, first page. Dated 1188, by al-Qāsim ibn ʿAlī al- Ḥarīrī al-Baṣrī (1054-1122).jpg": "bafe842e8956f132ebc7f8d180818661241dbc44",
+  "File:Qarawiyyin sahn pavilion.jpg": "d4b33c0c2371d3bb8ef9116bb95b68f1fe81205b",
+  "File:Badajoz - Walls and tower of the Alcazaba.jpg": "941f905fe522bdfd875c26109432e610efffad5b",
+  "File:Battle of Auray 2.jpg": "d664863070aade27511022395462c96fb104ccf9",
+  "File:Statue of Muhammad ibn Musa al-Khwarizmi in Urgench.jpg": "f104d95863f94a7aa4703602fc4479ec6eecbb50",
+  "File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png": "7fc824d1355bc5e3dcb4f595d0a7f4308c28b7f5",
+  "File:Albiruni Alahwaz.png": "3b75d1425239360963f7c761c1597b717ad223ad",
+  "File:Battle of Bosworth by Philip James de Loutherbourg.jpg": "54c248295603a81ac43e101df5389c38a137636e",
+  "File:Macro laptop coding (Unsplash).jpg": "8b5366b9b9a81bd095e8aefa745cda06334f0f78",
+  "File:An illuminated Quran, Baghdad, Qara Quyunlu dynasty, dated 1465.jpg": "75e498915e15873935646e2fdca19d267bea59b9",
+  "File:Fort Nandana ruins.JPG": "ff9558e224acdf6408413687eab0a1be99e7f9c5",
+  "File:Fountain in Kairaouine Mosque.jpg": "079316350e766c73e29db5554647c9aa55f5b8f1",
+  "File:Fes Medina Panoramic view.jpg": "f4698688c623148525dfdf0743bb30f9af1d0846",
+  "File:Possible depiction of al-Hariri, in the Maqamat of al-Hariri, 1237 CE, probably Baghdad.jpg": "7f06fe5eff1a5ce870c61f65dff919669eeaaac4",
+  "File:Evolution of Hindu-Arabic numerals.jpg": "c1123468d8b43b1cf719701b4539ee41567c1a96",
+  "File:Minaret of the Al-Qarawiyyin Mosque.jpg": "1747bb5fda105af72fc5b2714aecffa1ef4978ce",
+  "File:Maqamat hariri.jpg": "3aae41cd997c63ef0f26d18f4e3827fdf51bb925",
+  "File:الأندلس في عام 1086.png": "3cbef4065fc507a9d706285ad28bb998a2bf3ada",
+  "File:Lunar phases al-Biruni.jpg": "fe5fe73cb6a0f76694b3ca029616f8c09bea37c4",
+  "File:جامع القرويين بفاس (28447).jpg": "843307069d0bfd58130690779bb05f90f2700d3a"
  },
- "0a26ad675e1be3abcc29aec56117dd325f3d3966abdee1eea37a31df7c5a7176": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 3,
-  "source": "Wikimedia Commons (File:Bodleian MS. Huntington 214 roll332 frame36.jpg, source 1000x722)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "0e8e76e0602e32458c030abac44152ded43287b1cc057dbca35d456eb1663e3d": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 6,
-  "source": "Wikimedia Commons (File:Kašf al-haqā’iq fī hisāb al-daraj wa-al-daqā’iq.png, source 786x1280)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "1171086eecdc1afdcf3183f139b886e8cee52822ebb5460d8687077c325730c0": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 2,
-  "source": "Wikimedia Commons (File:Book-of-Curiosities-Bodleian.jpg, source 12599x8560)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 7,
-  "source": "Wikimedia Commons (File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "24dc9e74dcc76217183e65844f2ebb60b54c097d32fa28c94da160e018a3ea44": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 10,
-  "source": "Wikimedia Commons (File:جامع القرويين بفاس (51704).jpg, source 4080x3060)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 10,
-  "source": "Wikimedia Commons (File:Mountains-sunset-clouds-silhouette (23958528099).jpg, source 4488x2992)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "2f84b43b7590969a9ab4e398b49592333385d438bb35f50e220e0232658e6e3f": {
-  "approved_at": "2026-12-10T17:51:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet)",
-  "scene": 4,
-  "source": "Wikimedia Commons (File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "2ff411cfbba0a8e651c559c24a1fcc7a7d1f75a711c9244413e9f8cbc0dabc6a": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 6,
-  "source": "Wikimedia Commons (File:Al-Qarawiyyin courtyard,2019.jpg, source 2160x2700)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "31ca1879782c3bac5b475ab679244966bc838fb53eb20aaadf574454ceb2bcf6": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 5,
-  "source": "Wikimedia Commons (File:Lines of code (Unsplash).jpg, source 5472x3648)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "36069122249565fcf8ca48280e34df181f34c592d1e8f645a3a6e15362bef9f6": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 8,
-  "source": "Wikimedia Commons (File:Double-page from the Mamluk Qur'an (CBL Is 1440).jpg, source 1600x1106)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "3d7e5474c821e35b6b025f65f206c43b116610a1eb77254ff37890e8ac5ec20a": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 6,
-  "source": "Wikimedia Commons (File:EPROM Microchip SuperMacro.jpg, source 4290x2856)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "49124537456656c08ec7c055b50eb8267a5a6473f682e5777f36522b941d246d": {
-  "approved_at": "2026-12-10T17:51:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet)",
-  "scene": 5,
-  "source": "Wikimedia Commons (File:Curvature of the Earth.png, source 2304x1296)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "50fcc77434ec35f579dda5abe1df8ff579afc1324359b192115f3480b1298edd": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 1,
-  "source": "Wikimedia Commons (File:Puerta Nueva de Bisagra, Toledo.jpg, source 3456x2592)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "5129b19dea73d1b5cac89e3c1c6a01d38b56d4763b08beb892db5f2de5991d54": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 3,
-  "source": "Wikimedia Commons (File:Ghazni City during 1839-42.jpg, source 931x712)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "5420404e48b2672b1a9de039815027abde281a90fdbe8119b082e384f4930ee4": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 3,
-  "source": "Wikimedia Commons (File:Admiralty Chart No 142 Strait of Gibraltar, Published 1938.jpg, source 12352x8488)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "67caca5763d63a5fad20d034cf5cd71bde70c932c98e3cee90d89e6ea65648df": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 7,
-  "source": "Wikimedia Commons (File:Battle of Crecy (crossbowmen).jpg, source 1094x740)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "6d89d86e2c5dc4199ab101b7c17875e00b042a29b6bf5cd71976336bf9880f78": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 7,
-  "source": "Wikimedia Commons (File:Tehran, Sipahsālār Mosque MS 682 fol. 24v-25r The Astronomical Tables for Sanjar.jpg, source 3170x2219)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "77fb8b742e36251674e5a40e05a4604a33e8c335b94356db7d16abb27c8579b8": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 9,
-  "source": "Wikimedia Commons (File:Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg, source 9555x6739)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "7f9ccf5fdbda9e2ff68c806eb81f9ab612836fce02635fa562d4ddd67b309ce1": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 9,
-  "source": "Wikimedia Commons (File:B Osma 85v.jpg, source 1211x1829)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "85e53dc68f939fe0fa878f5fe8b9ae0a5435785fe0f5537be959872c3caa925e": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 2,
-  "source": "Wikimedia Commons (File:Arcades of the Great Mosque Okba of Kairouan.jpg, source 3388x5695)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "8bf42a4d743ea89816ed1d251dc3ff072f848a7056db08ea41f0fe8b0644d596": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 5,
-  "source": "Wikimedia Commons (File:Curvature of the Earth.png, source 2304x1296)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "8ee416dd9aab62c87d2e667678ead6e7924c7b5fd78711f6f558b916cc6214c3": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 9,
-  "source": "Wikimedia Commons (File:Maqamat al-Hariri, BNF Arabe 3924, first page. Dated 1188, by al-Qāsim ibn ʿAlī al- Ḥarīrī al-Baṣrī (1054-1122).jpg, source 2196x3553)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "8fe63d6b0875890140c5b02aaeb879735519708142b100d8a5cbc286c564a41b": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 3,
-  "source": "Wikimedia Commons (File:Qarawiyyin sahn pavilion.jpg, source 3173x3362)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "9f307da9a4336087732c2fec9b770bd8577d19a63417d1bdd89a26b3c7ef47e1": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 4,
-  "source": "Wikimedia Commons (File:Badajoz - Walls and tower of the Alcazaba.jpg, source 6720x4480)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "a1fcf7d6f73ce1fca24b9ae14d40207a669a1ad3cadd1aa646f6c71d48177b43": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 5,
-  "source": "Wikimedia Commons (File:Battle of Auray 2.jpg, source 1496x1322)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "a43390448e6bf224a3bc6bd55ca39739c645d96dd6bfb6b51ab2da437b06a3bf": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 8,
-  "source": "Wikimedia Commons (File:Statue of Muhammad ibn Musa al-Khwarizmi in Urgench.jpg, source 5862x3908)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "b5525058729708aedaabfa7059de668c6716652a48abaefa5f4191c43d2670ce": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 8,
-  "source": "Wikimedia Commons (File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png, source 3489x1548)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "b63e4474fad9f26b0fb7910cfca81efb0e86aa7fec4443b030f5802d8c14527e": {
-  "approved_at": "2026-12-10T17:51:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet)",
-  "scene": 8,
-  "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "c083dd2ea6c454f73c6969a125f975af27a5aa831dfc3fe68487bb59bd4526d6": {
-  "approved_at": "2026-12-10T17:51:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet)",
-  "scene": 7,
-  "source": "Wikimedia Commons (File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "c27014f8269593eb959f49b069bd02a110a3369fa40bb758dcbbc475802fc550": {
-  "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 6,
-  "source": "Wikimedia Commons (File:Battle of Bosworth by Philip James de Loutherbourg.jpg, source 1172x884)",
-  "topic_id": "sagrajas_zallaqa_1086"
- },
- "c97519508c59123db7a6599622f1ff336357e13f57234bf8992654f82ef08396": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 5,
-  "source": "Wikimedia Commons (File:Macro laptop coding (Unsplash).jpg, source 6000x4000)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "cc29ed9f01fc979de92bab704c09f90f8adc303f3b6c63b02037a71a08839b5c": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 4,
-  "source": "Wikimedia Commons (File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "ce96f7dbc819797f6cca11641f9df4ad4f06b1c7c637d63ea98c422daaf93d58": {
-  "approved_at": "2026-12-10T17:43:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg + Commons file check",
-  "scene": 8,
-  "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "d3d8d9ac79b5f012da3fee1155256772d0813687c7ca696779ef4f39c7f5f9cd": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 9,
-  "source": "Wikimedia Commons (File:An illuminated Quran, Baghdad, Qara Quyunlu dynasty, dated 1465.jpg, source 2000x1522)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "d9cf6509b7506a098bcb3f3f3588e80081f49152868fb61b305022e4e0fd938b": {
-  "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 1,
-  "source": "Wikimedia Commons (File:Fort Nandana ruins.JPG, source 3600x2400)",
-  "topic_id": "al_biruni_earth_radius_nandana"
- },
- "de8140e6f7c921a05ce89c6abb31fe66eeb0f2107694ab3969883790c4bdfd39": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 5,
+ "orig:079316350e766c73e29db5554647c9aa55f5b8f1": {
+  "file": "File:Fountain in Kairaouine Mosque.jpg",
   "source": "Wikimedia Commons (File:Fountain in Kairaouine Mosque.jpg, source 4032x1960)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "eb7eac255d9d71dcb57932585e618df8320724206ff808a440667de3579c4496": {
+  "original_sha1": "079316350e766c73e29db5554647c9aa55f5b8f1",
+  "original_size": 1514967,
+  "original_dimensions": "4032x1960",
+  "mime": "image/jpeg",
+  "scenes": [
+   5
+  ],
+  "thumb_sha256": [
+   "de8140e6f7c921a05ce89c6abb31fe66eeb0f2107694ab3969883790c4bdfd39"
+  ],
   "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 1,
-  "source": "Wikimedia Commons (File:Fes Medina Panoramic view.jpg, source 2324x655)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
  },
- "ef7ec867e4c005e7ee3cbd1feb21b266d2ec9ee8f6308de598890fc56a701eb6": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 1,
-  "source": "Wikimedia Commons (File:Possible depiction of al-Hariri, in the Maqamat of al-Hariri, 1237 CE, probably Baghdad.jpg, source 1692x2668)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "f10c5135481dfe306df4b129aa8262050a665f8b7181f613dafe024e3bc65b4c": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 4,
-  "source": "Wikimedia Commons (File:Evolution of Hindu-Arabic numerals.jpg, source 881x1091)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0": {
-  "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 7,
-  "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
- },
- "f9325cd6deb770a4d89cbb90061051baf71d833a80080586db444f7d3d61d02f": {
-  "approved_at": "2026-12-10T12:45:00+02:00",
-  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39",
-  "scene": 2,
-  "source": "Wikimedia Commons (File:Maqamat hariri.jpg, source 974x989)",
-  "topic_id": "al_khwarizmi_algebra_algorithms"
- },
- "fd6192d3909c67b8b3f0d7ab77422d39f77ea5891d9700cd94d6a50637acd817": {
+ "orig:082619c8baa35a03fc10e4868892b426a8d0a694": {
+  "file": "File:Book-of-Curiosities-Bodleian.jpg",
+  "source": "Wikimedia Commons (File:Book-of-Curiosities-Bodleian.jpg, source 12599x8560)",
+  "original_sha1": "082619c8baa35a03fc10e4868892b426a8d0a694",
+  "original_size": 14617389,
+  "original_dimensions": "12599x8560",
+  "mime": "image/jpeg",
+  "scenes": [
+   2
+  ],
+  "thumb_sha256": [
+   "1171086eecdc1afdcf3183f139b886e8cee52822ebb5460d8687077c325730c0"
+  ],
   "approved_at": "2026-12-08T19:26:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg",
-  "scene": 10,
-  "source": "Wikimedia Commons (File:الأندلس في عام 1086.png, source 2500x2500)",
-  "topic_id": "sagrajas_zallaqa_1086"
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
  },
- "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6": {
+ "orig:0c6a686e2158fa701e83d9962e2c0cb59967fd3d": {
+  "file": "File:Battle of Crecy (crossbowmen).jpg",
+  "source": "Wikimedia Commons (File:Battle of Crecy (crossbowmen).jpg, source 1094x740)",
+  "original_sha1": "0c6a686e2158fa701e83d9962e2c0cb59967fd3d",
+  "original_size": 683990,
+  "original_dimensions": "1094x740",
+  "mime": "image/jpeg",
+  "scenes": [
+   7
+  ],
+  "thumb_sha256": [
+   "67caca5763d63a5fad20d034cf5cd71bde70c932c98e3cee90d89e6ea65648df"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:0d41fa099beda4e79778c58cfbbd71216dc7e835": {
+  "file": "File:Admiralty Chart No 142 Strait of Gibraltar, Published 1938.jpg",
+  "source": "Wikimedia Commons (File:Admiralty Chart No 142 Strait of Gibraltar, Published 1938.jpg, source 12352x8488)",
+  "original_sha1": "0d41fa099beda4e79778c58cfbbd71216dc7e835",
+  "original_size": 38090844,
+  "original_dimensions": "12352x8488",
+  "mime": "image/jpeg",
+  "scenes": [
+   3
+  ],
+  "thumb_sha256": [
+   "5420404e48b2672b1a9de039815027abde281a90fdbe8119b082e384f4930ee4"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:171269214eb81b73d0f65e27821e9b1d9c685a0f": {
+  "file": "File:Mountains-sunset-clouds-silhouette (23958528099).jpg",
+  "source": "Wikimedia Commons (File:Mountains-sunset-clouds-silhouette (23958528099).jpg, source 4488x2992)",
+  "original_sha1": "171269214eb81b73d0f65e27821e9b1d9c685a0f",
+  "original_size": 6435109,
+  "original_dimensions": "4488x2992",
+  "mime": "image/jpeg",
+  "scenes": [
+   10
+  ],
+  "thumb_sha256": [
+   "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1"
+  ],
   "approved_at": "2026-12-10T14:50:00+02:00",
-  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)",
-  "scene": 2,
-  "source": "Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544)",
-  "topic_id": "al_biruni_earth_radius_nandana"
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)"
  },
- "fdec1e88d3332750431bd39562703c7825e61e0505cb73cee9d9bca4f4d8362a": {
+ "orig:1747bb5fda105af72fc5b2714aecffa1ef4978ce": {
+  "file": "File:Minaret of the Al-Qarawiyyin Mosque.jpg",
+  "source": "Wikimedia Commons (File:Minaret of the Al-Qarawiyyin Mosque.jpg, source 3000x4000)",
+  "original_sha1": "1747bb5fda105af72fc5b2714aecffa1ef4978ce",
+  "original_size": 8631722,
+  "original_dimensions": "3000x4000",
+  "mime": "image/jpeg",
+  "scenes": [
+   7
+  ],
+  "thumb_sha256": [
+   "f88a1f7fc067c65a27d8e79ea34e32bf47fd248b27173c79db8e51f90e80a5f0"
+  ],
   "approved_at": "2026-12-09T17:52:00+02:00",
-  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg",
-  "scene": 4,
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:255622fd3b14c9696211dc7bac12b1d6abaa1251": {
+  "file": "File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg",
+  "source": "Wikimedia Commons (File:View of Earth from RITCHIE-1 high-altitude balloon, Rochester Institute of Technology.jpg, source 2592x1944)",
+  "original_sha1": "255622fd3b14c9696211dc7bac12b1d6abaa1251",
+  "original_size": 1476530,
+  "original_dimensions": "2592x1944",
+  "mime": "image/jpeg",
+  "scenes": [
+   7
+  ],
+  "thumb_sha256": [
+   "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617",
+   "c083dd2ea6c454f73c6969a125f975af27a5aa831dfc3fe68487bb59bd4526d6"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval); visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet)"
+ },
+ "orig:271e5abfdc8a39e5e2ca5fdb9df8184e93af25c3": {
+  "file": "File:Lines of code (Unsplash).jpg",
+  "source": "Wikimedia Commons (File:Lines of code (Unsplash).jpg, source 5472x3648)",
+  "original_sha1": "271e5abfdc8a39e5e2ca5fdb9df8184e93af25c3",
+  "original_size": 5047504,
+  "original_dimensions": "5472x3648",
+  "mime": "image/jpeg",
+  "scenes": [
+   5
+  ],
+  "thumb_sha256": [
+   "31ca1879782c3bac5b475ab679244966bc838fb53eb20aaadf574454ceb2bcf6"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:2c4b0c611290a46d48a1a078d2790427339cdcb4": {
+  "file": "File:Al-Qarawiyyin courtyard,2019.jpg",
+  "source": "Wikimedia Commons (File:Al-Qarawiyyin courtyard,2019.jpg, source 2160x2700)",
+  "original_sha1": "2c4b0c611290a46d48a1a078d2790427339cdcb4",
+  "original_size": 2967722,
+  "original_dimensions": "2160x2700",
+  "mime": "image/jpeg",
+  "scenes": [
+   6
+  ],
+  "thumb_sha256": [
+   "2ff411cfbba0a8e651c559c24a1fcc7a7d1f75a711c9244413e9f8cbc0dabc6a"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:2fb267364209ad991ad7ea670197d2d1e4e2048c": {
+  "file": "File:Formulas on an old blackboard (Unsplash).jpg",
+  "source": "Wikimedia Commons (File:Formulas on an old blackboard (Unsplash).jpg, source 3264x2448)",
+  "original_sha1": "2fb267364209ad991ad7ea670197d2d1e4e2048c",
+  "original_size": 1849947,
+  "original_dimensions": "3264x2448",
+  "mime": "image/jpeg",
+  "scenes": [
+   10
+  ],
+  "thumb_sha256": [
+   "00d3e3a9a4b7d2b8ffb1e5c0c7f659711e0d001a63564825d1f7fa602c6a42b5"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:3aae41cd997c63ef0f26d18f4e3827fdf51bb925": {
+  "file": "File:Maqamat hariri.jpg",
+  "source": "Wikimedia Commons (File:Maqamat hariri.jpg, source 974x989)",
+  "original_sha1": "3aae41cd997c63ef0f26d18f4e3827fdf51bb925",
+  "original_size": 446125,
+  "original_dimensions": "974x989",
+  "mime": "image/jpeg",
+  "scenes": [
+   2
+  ],
+  "thumb_sha256": [
+   "f9325cd6deb770a4d89cbb90061051baf71d833a80080586db444f7d3d61d02f"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:3abb1f249202f91a8d9a9a74550cc0ab17fb8655": {
+  "file": "File:EPROM Microchip SuperMacro.jpg",
+  "source": "Wikimedia Commons (File:EPROM Microchip SuperMacro.jpg, source 4290x2856)",
+  "original_sha1": "3abb1f249202f91a8d9a9a74550cc0ab17fb8655",
+  "original_size": 2602577,
+  "original_dimensions": "4290x2856",
+  "mime": "image/jpeg",
+  "scenes": [
+   6
+  ],
+  "thumb_sha256": [
+   "3d7e5474c821e35b6b025f65f206c43b116610a1eb77254ff37890e8ac5ec20a"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:3b75d1425239360963f7c761c1597b717ad223ad": {
+  "file": "File:Albiruni Alahwaz.png",
+  "source": "Wikimedia Commons (File:Albiruni Alahwaz.png, source 2880x2699)",
+  "original_sha1": "3b75d1425239360963f7c761c1597b717ad223ad",
+  "original_size": 5533213,
+  "original_dimensions": "2880x2699",
+  "mime": "image/png",
+  "scenes": [
+   8
+  ],
+  "thumb_sha256": [
+   "b63e4474fad9f26b0fb7910cfca81efb0e86aa7fec4443b030f5802d8c14527e",
+   "ce96f7dbc819797f6cca11641f9df4ad4f06b1c7c637d63ea98c422daaf93d58"
+  ],
+  "approved_at": "2026-12-10T17:43:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet); visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg + Commons file check"
+ },
+ "orig:3cbef4065fc507a9d706285ad28bb998a2bf3ada": {
+  "file": "File:الأندلس في عام 1086.png",
+  "source": "Wikimedia Commons (File:الأندلس في عام 1086.png, source 2500x2500)",
+  "original_sha1": "3cbef4065fc507a9d706285ad28bb998a2bf3ada",
+  "original_size": 282200,
+  "original_dimensions": "2500x2500",
+  "mime": "image/png",
+  "scenes": [
+   10
+  ],
+  "thumb_sha256": [
+   "fd6192d3909c67b8b3f0d7ab77422d39f77ea5891d9700cd94d6a50637acd817"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:41e10982a5e5d513614ff1f3398629cf0c445423": {
+  "file": "File:Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg",
+  "source": "Wikimedia Commons (File:Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg, source 9555x6739)",
+  "original_sha1": "41e10982a5e5d513614ff1f3398629cf0c445423",
+  "original_size": 8789642,
+  "original_dimensions": "9555x6739",
+  "mime": "image/jpeg",
+  "scenes": [
+   9
+  ],
+  "thumb_sha256": [
+   "77fb8b742e36251674e5a40e05a4604a33e8c335b94356db7d16abb27c8579b8"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)"
+ },
+ "orig:45961bdeb88cea368a32f59f060147ca1bf48f78": {
+  "file": "File:Ghazni City during 1839-42.jpg",
+  "source": "Wikimedia Commons (File:Ghazni City during 1839-42.jpg, source 931x712)",
+  "original_sha1": "45961bdeb88cea368a32f59f060147ca1bf48f78",
+  "original_size": 383817,
+  "original_dimensions": "931x712",
+  "mime": "image/jpeg",
+  "scenes": [
+   3
+  ],
+  "thumb_sha256": [
+   "5129b19dea73d1b5cac89e3c1c6a01d38b56d4763b08beb892db5f2de5991d54"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)"
+ },
+ "orig:4c85a1dda58e2b3adcc6d88756aa8dfbafddf868": {
+  "file": "File:Arcades of the Great Mosque Okba of Kairouan.jpg",
+  "source": "Wikimedia Commons (File:Arcades of the Great Mosque Okba of Kairouan.jpg, source 3388x5695)",
+  "original_sha1": "4c85a1dda58e2b3adcc6d88756aa8dfbafddf868",
+  "original_size": 8739138,
+  "original_dimensions": "3388x5695",
+  "mime": "image/jpeg",
+  "scenes": [
+   2
+  ],
+  "thumb_sha256": [
+   "85e53dc68f939fe0fa878f5fe8b9ae0a5435785fe0f5537be959872c3caa925e"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:54c248295603a81ac43e101df5389c38a137636e": {
+  "file": "File:Battle of Bosworth by Philip James de Loutherbourg.jpg",
+  "source": "Wikimedia Commons (File:Battle of Bosworth by Philip James de Loutherbourg.jpg, source 1172x884)",
+  "original_sha1": "54c248295603a81ac43e101df5389c38a137636e",
+  "original_size": 498382,
+  "original_dimensions": "1172x884",
+  "mime": "image/jpeg",
+  "scenes": [
+   6
+  ],
+  "thumb_sha256": [
+   "c27014f8269593eb959f49b069bd02a110a3369fa40bb758dcbbc475802fc550"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:57f965a10f50d0f808c3259e9e6d152cf711fce6": {
+  "file": "File:Kašf al-haqā’iq fī hisāb al-daraj wa-al-daqā’iq.png",
+  "source": "Wikimedia Commons (File:Kašf al-haqā’iq fī hisāb al-daraj wa-al-daqā’iq.png, source 786x1280)",
+  "original_sha1": "57f965a10f50d0f808c3259e9e6d152cf711fce6",
+  "original_size": 1449448,
+  "original_dimensions": "786x1280",
+  "mime": "image/png",
+  "scenes": [
+   6
+  ],
+  "thumb_sha256": [
+   "0e8e76e0602e32458c030abac44152ded43287b1cc057dbca35d456eb1663e3d"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)"
+ },
+ "orig:59569d5a72929b6acca92a8a3f903cc55dfb3609": {
+  "file": "File:Bodleian MS. Huntington 214 roll332 frame36.jpg",
+  "source": "Wikimedia Commons (File:Bodleian MS. Huntington 214 roll332 frame36.jpg, source 1000x722)",
+  "original_sha1": "59569d5a72929b6acca92a8a3f903cc55dfb3609",
+  "original_size": 346387,
+  "original_dimensions": "1000x722",
+  "mime": "image/jpeg",
+  "scenes": [
+   3
+  ],
+  "thumb_sha256": [
+   "0a26ad675e1be3abcc29aec56117dd325f3d3966abdee1eea37a31df7c5a7176"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:75e498915e15873935646e2fdca19d267bea59b9": {
+  "file": "File:An illuminated Quran, Baghdad, Qara Quyunlu dynasty, dated 1465.jpg",
+  "source": "Wikimedia Commons (File:An illuminated Quran, Baghdad, Qara Quyunlu dynasty, dated 1465.jpg, source 2000x1522)",
+  "original_sha1": "75e498915e15873935646e2fdca19d267bea59b9",
+  "original_size": 667651,
+  "original_dimensions": "2000x1522",
+  "mime": "image/jpeg",
+  "scenes": [
+   9
+  ],
+  "thumb_sha256": [
+   "d3d8d9ac79b5f012da3fee1155256772d0813687c7ca696779ef4f39c7f5f9cd"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:7f06fe5eff1a5ce870c61f65dff919669eeaaac4": {
+  "file": "File:Possible depiction of al-Hariri, in the Maqamat of al-Hariri, 1237 CE, probably Baghdad.jpg",
+  "source": "Wikimedia Commons (File:Possible depiction of al-Hariri, in the Maqamat of al-Hariri, 1237 CE, probably Baghdad.jpg, source 1692x2668)",
+  "original_sha1": "7f06fe5eff1a5ce870c61f65dff919669eeaaac4",
+  "original_size": 4548762,
+  "original_dimensions": "1692x2668",
+  "mime": "image/jpeg",
+  "scenes": [
+   1
+  ],
+  "thumb_sha256": [
+   "ef7ec867e4c005e7ee3cbd1feb21b266d2ec9ee8f6308de598890fc56a701eb6"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:7fc824d1355bc5e3dcb4f595d0a7f4308c28b7f5": {
+  "file": "File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png",
+  "source": "Wikimedia Commons (File:Mucius Scaevola Murders Porsenna's Secretary and Puts His Right Hand in the Fire (SM 1182).png, source 3489x1548)",
+  "original_sha1": "7fc824d1355bc5e3dcb4f595d0a7f4308c28b7f5",
+  "original_size": 13682522,
+  "original_dimensions": "3489x1548",
+  "mime": "image/png",
+  "scenes": [
+   8
+  ],
+  "thumb_sha256": [
+   "b5525058729708aedaabfa7059de668c6716652a48abaefa5f4191c43d2670ce"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:843307069d0bfd58130690779bb05f90f2700d3a": {
+  "file": "File:جامع القرويين بفاس (28447).jpg",
   "source": "Wikimedia Commons (File:جامع القرويين بفاس (28447).jpg, source 3060x4080)",
-  "topic_id": "fatima_al_fihri_qarawiyyin_859"
+  "original_sha1": "843307069d0bfd58130690779bb05f90f2700d3a",
+  "original_size": 5013253,
+  "original_dimensions": "3060x4080",
+  "mime": "image/jpeg",
+  "scenes": [
+   4
+  ],
+  "thumb_sha256": [
+   "fdec1e88d3332750431bd39562703c7825e61e0505cb73cee9d9bca4f4d8362a"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:8b5366b9b9a81bd095e8aefa745cda06334f0f78": {
+  "file": "File:Macro laptop coding (Unsplash).jpg",
+  "source": "Wikimedia Commons (File:Macro laptop coding (Unsplash).jpg, source 6000x4000)",
+  "original_sha1": "8b5366b9b9a81bd095e8aefa745cda06334f0f78",
+  "original_size": 13613656,
+  "original_dimensions": "6000x4000",
+  "mime": "image/jpeg",
+  "scenes": [
+   5
+  ],
+  "thumb_sha256": [
+   "c97519508c59123db7a6599622f1ff336357e13f57234bf8992654f82ef08396"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:941f905fe522bdfd875c26109432e610efffad5b": {
+  "file": "File:Badajoz - Walls and tower of the Alcazaba.jpg",
+  "source": "Wikimedia Commons (File:Badajoz - Walls and tower of the Alcazaba.jpg, source 6720x4480)",
+  "original_sha1": "941f905fe522bdfd875c26109432e610efffad5b",
+  "original_size": 13395695,
+  "original_dimensions": "6720x4480",
+  "mime": "image/jpeg",
+  "scenes": [
+   4
+  ],
+  "thumb_sha256": [
+   "9f307da9a4336087732c2fec9b770bd8577d19a63417d1bdd89a26b3c7ef47e1"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:9e4b1e5f4a93f8616d21ac28ba35094972e191e3": {
+  "file": "File:B Osma 85v.jpg",
+  "source": "Wikimedia Commons (File:B Osma 85v.jpg, source 1211x1829)",
+  "original_sha1": "9e4b1e5f4a93f8616d21ac28ba35094972e191e3",
+  "original_size": 2587719,
+  "original_dimensions": "1211x1829",
+  "mime": "image/jpeg",
+  "scenes": [
+   9
+  ],
+  "thumb_sha256": [
+   "7f9ccf5fdbda9e2ff68c806eb81f9ab612836fce02635fa562d4ddd67b309ce1"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:b0e2020979c9988042ccf8ee830301700ec99a23": {
+  "file": "File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg",
+  "source": "Wikimedia Commons (File:Le Musée Paul Dupuy - Astrolabe de type quadrant - Anvers, 1579 Laiton gravé - Adrian descroliere - Inv.18087.jpg, source 7320x5504)",
+  "original_sha1": "b0e2020979c9988042ccf8ee830301700ec99a23",
+  "original_size": 18839408,
+  "original_dimensions": "7320x5504",
+  "mime": "image/jpeg",
+  "scenes": [
+   4
+  ],
+  "thumb_sha256": [
+   "2f84b43b7590969a9ab4e398b49592333385d438bb35f50e220e0232658e6e3f",
+   "cc29ed9f01fc979de92bab704c09f90f8adc303f3b6c63b02037a71a08839b5c"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet); visual check on BI_sheet_20261210.jpg (pending Main approval)"
+ },
+ "orig:bafe842e8956f132ebc7f8d180818661241dbc44": {
+  "file": "File:Maqamat al-Hariri, BNF Arabe 3924, first page. Dated 1188, by al-Qāsim ibn ʿAlī al- Ḥarīrī al-Baṣrī (1054-1122).jpg",
+  "source": "Wikimedia Commons (File:Maqamat al-Hariri, BNF Arabe 3924, first page. Dated 1188, by al-Qāsim ibn ʿAlī al- Ḥarīrī al-Baṣrī (1054-1122).jpg, source 2196x3553)",
+  "original_sha1": "bafe842e8956f132ebc7f8d180818661241dbc44",
+  "original_size": 1787648,
+  "original_dimensions": "2196x3553",
+  "mime": "image/jpeg",
+  "scenes": [
+   9
+  ],
+  "thumb_sha256": [
+   "8ee416dd9aab62c87d2e667678ead6e7924c7b5fd78711f6f558b916cc6214c3"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:c1123468d8b43b1cf719701b4539ee41567c1a96": {
+  "file": "File:Evolution of Hindu-Arabic numerals.jpg",
+  "source": "Wikimedia Commons (File:Evolution of Hindu-Arabic numerals.jpg, source 881x1091)",
+  "original_sha1": "c1123468d8b43b1cf719701b4539ee41567c1a96",
+  "original_size": 173869,
+  "original_dimensions": "881x1091",
+  "mime": "image/jpeg",
+  "scenes": [
+   4
+  ],
+  "thumb_sha256": [
+   "f10c5135481dfe306df4b129aa8262050a665f8b7181f613dafe024e3bc65b4c"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:ca228d36df07192b2cac8064f36f5f8f1f8a195d": {
+  "file": "File:Puerta Nueva de Bisagra, Toledo.jpg",
+  "source": "Wikimedia Commons (File:Puerta Nueva de Bisagra, Toledo.jpg, source 3456x2592)",
+  "original_sha1": "ca228d36df07192b2cac8064f36f5f8f1f8a195d",
+  "original_size": 4124892,
+  "original_dimensions": "3456x2592",
+  "mime": "image/jpeg",
+  "scenes": [
+   1
+  ],
+  "thumb_sha256": [
+   "50fcc77434ec35f579dda5abe1df8ff579afc1324359b192115f3480b1298edd"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:d4b33c0c2371d3bb8ef9116bb95b68f1fe81205b": {
+  "file": "File:Qarawiyyin sahn pavilion.jpg",
+  "source": "Wikimedia Commons (File:Qarawiyyin sahn pavilion.jpg, source 3173x3362)",
+  "original_sha1": "d4b33c0c2371d3bb8ef9116bb95b68f1fe81205b",
+  "original_size": 2341940,
+  "original_dimensions": "3173x3362",
+  "mime": "image/jpeg",
+  "scenes": [
+   3
+  ],
+  "thumb_sha256": [
+   "8fe63d6b0875890140c5b02aaeb879735519708142b100d8a5cbc286c564a41b"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:d5ba56169862b96dc76b31e205bc770f4e7ab540": {
+  "file": "File:Tehran, Sipahsālār Mosque MS 682 fol. 24v-25r The Astronomical Tables for Sanjar.jpg",
+  "source": "Wikimedia Commons (File:Tehran, Sipahsālār Mosque MS 682 fol. 24v-25r The Astronomical Tables for Sanjar.jpg, source 3170x2219)",
+  "original_sha1": "d5ba56169862b96dc76b31e205bc770f4e7ab540",
+  "original_size": 4768230,
+  "original_dimensions": "3170x2219",
+  "mime": "image/jpeg",
+  "scenes": [
+   7
+  ],
+  "thumb_sha256": [
+   "6d89d86e2c5dc4199ab101b7c17875e00b042a29b6bf5cd71976336bf9880f78"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:d664863070aade27511022395462c96fb104ccf9": {
+  "file": "File:Battle of Auray 2.jpg",
+  "source": "Wikimedia Commons (File:Battle of Auray 2.jpg, source 1496x1322)",
+  "original_sha1": "d664863070aade27511022395462c96fb104ccf9",
+  "original_size": 1596487,
+  "original_dimensions": "1496x1322",
+  "mime": "image/jpeg",
+  "scenes": [
+   5
+  ],
+  "thumb_sha256": [
+   "a1fcf7d6f73ce1fca24b9ae14d40207a669a1ad3cadd1aa646f6c71d48177b43"
+  ],
+  "approved_at": "2026-12-08T19:26:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_sagrajas_zallaqa_1086.jpg"
+ },
+ "orig:e085bb85a6720b015b910431b6e9ff3b13692493": {
+  "file": "File:جامع القرويين بفاس (51704).jpg",
+  "source": "Wikimedia Commons (File:جامع القرويين بفاس (51704).jpg, source 4080x3060)",
+  "original_sha1": "e085bb85a6720b015b910431b6e9ff3b13692493",
+  "original_size": 5039012,
+  "original_dimensions": "4080x3060",
+  "mime": "image/jpeg",
+  "scenes": [
+   10
+  ],
+  "thumb_sha256": [
+   "24dc9e74dcc76217183e65844f2ebb60b54c097d32fa28c94da160e018a3ea44"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:e3cd0c8ef0bbd5c7359e4f5483f82c4d8975f131": {
+  "file": "File:Double-page from the Mamluk Qur'an (CBL Is 1440).jpg",
+  "source": "Wikimedia Commons (File:Double-page from the Mamluk Qur'an (CBL Is 1440).jpg, source 1600x1106)",
+  "original_sha1": "e3cd0c8ef0bbd5c7359e4f5483f82c4d8975f131",
+  "original_size": 286171,
+  "original_dimensions": "1600x1106",
+  "mime": "image/jpeg",
+  "scenes": [
+   8
+  ],
+  "thumb_sha256": [
+   "36069122249565fcf8ca48280e34df181f34c592d1e8f645a3a6e15362bef9f6"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:f104d95863f94a7aa4703602fc4479ec6eecbb50": {
+  "file": "File:Statue of Muhammad ibn Musa al-Khwarizmi in Urgench.jpg",
+  "source": "Wikimedia Commons (File:Statue of Muhammad ibn Musa al-Khwarizmi in Urgench.jpg, source 5862x3908)",
+  "original_sha1": "f104d95863f94a7aa4703602fc4479ec6eecbb50",
+  "original_size": 10503800,
+  "original_dimensions": "5862x3908",
+  "mime": "image/jpeg",
+  "scenes": [
+   8
+  ],
+  "thumb_sha256": [
+   "a43390448e6bf224a3bc6bd55ca39739c645d96dd6bfb6b51ab2da437b06a3bf"
+  ],
+  "approved_at": "2026-12-10T12:45:00+02:00",
+  "approved_by": "visual check on KH_sheet_20261210.jpg, approved by Main 12:39"
+ },
+ "orig:f3a5a345674bba309b8dce3ee18030958f372759": {
+  "file": "File:Curvature of the Earth.png",
+  "source": "Wikimedia Commons (File:Curvature of the Earth.png, source 2304x1296)",
+  "original_sha1": "f3a5a345674bba309b8dce3ee18030958f372759",
+  "original_size": 1880316,
+  "original_dimensions": "2304x1296",
+  "mime": "image/png",
+  "scenes": [
+   5
+  ],
+  "thumb_sha256": [
+   "49124537456656c08ec7c055b50eb8267a5a6473f682e5777f36522b941d246d",
+   "8bf42a4d743ea89816ed1d251dc3ff072f848a7056db08ea41f0fe8b0644d596"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_al_biruni_earth_radius_nandana.jpg (run 76 sheet); visual check on BI_sheet_20261210.jpg (pending Main approval)"
+ },
+ "orig:f4698688c623148525dfdf0743bb30f9af1d0846": {
+  "file": "File:Fes Medina Panoramic view.jpg",
+  "source": "Wikimedia Commons (File:Fes Medina Panoramic view.jpg, source 2324x655)",
+  "original_sha1": "f4698688c623148525dfdf0743bb30f9af1d0846",
+  "original_size": 346907,
+  "original_dimensions": "2324x655",
+  "mime": "image/jpeg",
+  "scenes": [
+   1
+  ],
+  "thumb_sha256": [
+   "eb7eac255d9d71dcb57932585e618df8320724206ff808a440667de3579c4496"
+  ],
+  "approved_at": "2026-12-09T17:52:00+02:00",
+  "approved_by": "visual check on PREVIEW_scenes_fatima_al_fihri_qarawiyyin_859.jpg"
+ },
+ "orig:fe5fe73cb6a0f76694b3ca029616f8c09bea37c4": {
+  "file": "File:Lunar phases al-Biruni.jpg",
+  "source": "Wikimedia Commons (File:Lunar phases al-Biruni.jpg, source 2192x1544)",
+  "original_sha1": "fe5fe73cb6a0f76694b3ca029616f8c09bea37c4",
+  "original_size": 550746,
+  "original_dimensions": "2192x1544",
+  "mime": "image/jpeg",
+  "scenes": [
+   2
+  ],
+  "thumb_sha256": [
+   "fd6badb8faae87fb9cc60e8aaf8f03e3502be3ab87b461fecad8be840c0652c6"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)"
+ },
+ "orig:ff9558e224acdf6408413687eab0a1be99e7f9c5": {
+  "file": "File:Fort Nandana ruins.JPG",
+  "source": "Wikimedia Commons (File:Fort Nandana ruins.JPG, source 3600x2400)",
+  "original_sha1": "ff9558e224acdf6408413687eab0a1be99e7f9c5",
+  "original_size": 1635388,
+  "original_dimensions": "3600x2400",
+  "mime": "image/jpeg",
+  "scenes": [
+   1
+  ],
+  "thumb_sha256": [
+   "d9cf6509b7506a098bcb3f3f3588e80081f49152868fb61b305022e4e0fd938b"
+  ],
+  "approved_at": "2026-12-10T14:50:00+02:00",
+  "approved_by": "visual check on BI_sheet_20261210.jpg (pending Main approval)"
  }
 }
