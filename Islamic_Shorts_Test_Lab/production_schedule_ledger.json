@@ -222,6 +222,18 @@
       "utc_publish_at_requested": "2026-12-11T17:30:00Z",
       "utc_publish_at_confirmed": "2026-12-11T17:30:00Z",
       "privacy_status_confirmed": "private"
+    },
+    "2026-12-12": {
+      "target_date": "2026-12-12",
+      "cairo_local_schedule": "2026-12-12T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-12T17:30:00Z",
+      "video_id": "uSGPlglTnvE",
+      "video_url": "https://youtube.com/shorts/uSGPlglTnvE",
+      "uploaded": true,
+      "verified": true,
+      "privacy_status_confirmed": "scheduled",
+      "production_path": "outside_factory_local_render",
+      "note": "Produced locally (agent workspace) because the GitHub Actions factory dies silently after scene 2 (runs #80 #81 #82 on 2026-12-11). Rendered with the same script, edge-tts voice ar-SA-HamedNeural, 2160x3840, 47.485s. Uploaded and scheduled manually through YouTube Studio."
     }
   },
   "uploaded_topics": {
@@ -527,9 +539,21 @@
       "utc_publish_at_requested": "2026-12-11T17:30:00Z",
       "utc_publish_at_confirmed": "2026-12-11T17:30:00Z",
       "privacy_status_confirmed": "private"
+    },
+    "chinguetti_desert_manuscript_libraries": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "uSGPlglTnvE",
+      "video_url": "https://youtube.com/shorts/uSGPlglTnvE",
+      "target_date": "2026-12-12",
+      "cairo_local_schedule": "2026-12-12T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-12T17:30:00Z",
+      "duration_seconds": 47.485,
+      "aspect": "1080x1920",
+      "note": "local render outside factory; scheduled manually via Studio"
     }
   },
-  "last_scheduled_date": "2026-12-11",
+  "last_scheduled_date": "2026-12-12",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",
