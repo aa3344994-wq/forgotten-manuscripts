@@ -3055,7 +3055,121 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
              'arabic_sentence': 'النهاردة، مكتبته فيها مخطوطات نادرة، وصوته لسه بيوصل لكل العالم.',
              'caption_chunks': ['النهاردة مكتبته فيها', 'مخطوطات نادرة وصوته', 'لسه بيوصل لكل العالم'],
              'wikimedia_exact_files': ['File:Courtyard of Al-Azhar Mosque.jpg'],
-             'wikimedia_queries': ['Al-Azhar mosque courtyard', 'Al-Azhar mosque Cairo']}]}]
+             'wikimedia_queries': ['Al-Azhar mosque courtyard', 'Al-Azhar mosque Cairo']}]},
+ {'topic_id': 'maragheh_observatory_tusi',
+  'title': 'مرصد مراغة: المغول بنوا أعظم مرصد فلكي في العالم عشان يعرفوا المستقبل! #مخطوطات_منسية #shorts',
+  'historical_metadata': {'event_name': 'بناء مرصد مراغة في عهد الإلخانيين ووظيفته في نهضة الفلك الإسلامي',
+                          'historical_period': 'منتصف القرن السابع الهجري / الثالث عشر الميلادي (بدأ البناء 1259 م) '
+                                               'حتى مطلع القرن الثامن الهجري',
+                          'key_figures': ['نصير الدين الطوسي، أول مدير للمرصد',
+                                          'هولاكو خان، مؤسس الدولة الإلخانية وممول المرصد',
+                                          'مؤيد الدين العرضي، المشرف على البناء وصناعة الآلات',
+                                          'قطب الدين الشيرازي، من علماء المرصد',
+                                          'أباقا خان، ابن هولاكو، وفي عهده نُشر الزيج الإيلخاني'],
+                          'verified_facts': ['بدأ بناء المرصد في مراغة سنة 1259 ميلادية في عهد هولاكو، واستمر البناء '
+                                             'بين ثلاث وخمس سنوات، وأشرف على البناء مؤيد الدين العرضي.',
+                                             'أوقف هولاكو أوقافاً لتمويل المرصد، ويُعد أول حاكم يموّل مرصداً فلكياً '
+                                             'من أوقاف الدولة.',
+                                             'ضم المرصد برجاً مركزياً دائرياً وورشة لصناعة الآلات ومدرسة ومكتبة '
+                                             'كبيرة، ومن آلاته الربع الجداري والإسطرلاب والكرة السماوية.',
+                                             'اجتمع فيه علماء من بلاد الإسلام ومن الصين، وظل يعمل أكثر من خمسين سنة '
+                                             'بعد وفاة مؤسسه.',
+                                             'بعد نحو اثني عشر عاماً من الأرصاد جُمعت نتائج العمل في «الزيج '
+                                             'الإيلخاني» الذي نُشر في عهد أباقا خان.',
+                                             'من إسهامات الطوسي الرياضية فيه «الزوج» الذي يصف حركة الكواكب بحركة '
+                                             'دائرية منتظمة، وتوجد نسخته في مخطوطات محفوظة اليوم.'],
+                          'historiographical_notes': 'تعتمد تفاصيل البناء والتمويل على رشيد الدين فضل الله الهمذاني '
+                                                     'في «جامع التواريخ» وعلى أوصاف المؤرخين للأوقاف الإيلخانية، مع '
+                                                     'دراسات حديثة عن أرصاد مراغة في الستينيات والسبعينيات من القرن '
+                                                     'الثالث عشر. أما الروايات الشعبية عن مئات الآلاف من الكتب في '
+                                                     'مكتبته فلم تُثبت بأرقام دقيقة، وقد تعرّضت المكتبة للنهب والضياع '
+                                                     'بعد تراجع رعاية الدولة للمرصد.',
+                          'primary_and_secondary_sources': ['رشيد الدين فضل الله الهمذاني (ت. 718 هـ): جامع التواريخ، '
+                                                            'قسم تاريخ الإلخانيين.',
+                                                            'حاجي خليفة (ت. 1067 هـ): كشف الظنون، في التعريف بالزيج '
+                                                            'الإيلخاني.',
+                                                            'Aydın Sayılı: The Observatory in Islam and its Place in '
+                                                            'the General History of the Observatory (1960).',
+                                                            'S. Mohammad Mozaffari: Astronomical observations at the '
+                                                            'Maragha observatory in the 1260s-1270s, Archive for '
+                                                            'History of Exact Sciences 72 (2018).'],
+                          'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية لأطلال مرصد مراغة وصوراً لمخطوطات فلكية '
+                                               'وآلات رصد تاريخية من ويكيميديا كومنز تحت الملكية العامة أو رخصة '
+                                               'المشاع الإبداعي.',
+                          'hashtags': '#التاريخ_الإسلامي #مخطوطات_منسية #مرصد_مراغة #الطوسي #الفلك_الإسلامي #المغول '
+                                      '#short #viral #fyp'},
+  'scenes': [{'scene_num': 1,
+              'shot_type': 'لقطة لقلعة ألموت على قمة الجبل (Alamut Castle)',
+              'is_night_scene': False,
+              'arabic_sentence': 'سنة 1256 المغول خدوا قلعة ألموت، ولقوا فيها عالم فلك كبير.',
+              'caption_chunks': ['سنة 1256 المغول', 'خدوا قلعة ألموت', 'ولقوا فيها عالم فلك كبير'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Alamut castle Iran', 'Alamut fortress Qazvin']},
+             {'scene_num': 2,
+              'shot_type': 'لوحة تاريخية لنصير الدين الطوسي بين علمائه (Nasir al-Din al-Tusi)',
+              'is_night_scene': False,
+              'arabic_sentence': 'هولاكو عيّنه وزير، وطلب منه جداول فلك جديدة للإمبراطورية.',
+              'caption_chunks': ['هولاكو عيّنه وزير', 'وطلب منه جداول فلك', 'جديدة للإمبراطورية'],
+              'wikimedia_exact_files': ['File:Nasir al-Din al-Tusi at observatory.jpg'],
+              'wikimedia_queries': ['Nasir al-Din al-Tusi observatory painting', 'Nasir al-Din al-Tusi portrait']},
+             {'scene_num': 3,
+              'shot_type': 'لقطة واسعة لتل مرصد مراغة (Maragheh Observatory Hill)',
+              'is_night_scene': False,
+              'arabic_sentence': 'فبنى له مرصد مراغة سنة 1259، أول حاكم يموّله من الأوقاف.',
+              'caption_chunks': ['فبنى له مرصد مراغة', 'سنة 1259', 'أول حاكم يموّله من الأوقاف'],
+              'wikimedia_exact_files': ['File:Maragha Observatory panorama.jpg'],
+              'wikimedia_queries': ['Maragha Observatory panorama', 'Maragheh observatory hill']},
+             {'scene_num': 4,
+              'shot_type': 'لقطة قريبة لأطلال البرج المركزي (Central Tower Ruins)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بيقولوا الطوسي وعده يتنبأ بالمستقبل، فبنى له المرصد فوراً.',
+              'caption_chunks': ['بيقولوا الطوسي وعده', 'يتنبأ بالمستقبل', 'فبنى له المرصد فوراً'],
+              'wikimedia_exact_files': ['File:Maragheh Observatory 01.JPG'],
+              'wikimedia_queries': ['Maragheh Observatory central tower', 'Maragha observatory ruins']},
+             {'scene_num': 5,
+              'shot_type': 'لقطة لأساسات الغرف والورشة في المرصد (Observatory Foundations)',
+              'is_night_scene': False,
+              'arabic_sentence': 'المرصد كان مبنى دائري، وفيه مدرسة ومكتبة ضخمة وورشة للآلات.',
+              'caption_chunks': ['المرصد كان مبنى دائري', 'وفيه مدرسة ومكتبة ضخمة', 'وورشة للآلات'],
+              'wikimedia_exact_files': ['File:Maragheh Observatory 02.JPG'],
+              'wikimedia_queries': ['Maragheh observatory foundations', 'Maragha observatory excavation']},
+             {'scene_num': 6,
+              'shot_type': 'لقطة لربع جداري وإسطرلاب نحاسي (Mural Quadrant and Astrolabe)',
+              'is_night_scene': False,
+              'arabic_sentence': 'جواه ربع جداري ضخم، وإسطرلاب، وكرة نحاسية مطعّمة بالفضة.',
+              'caption_chunks': ['جواه ربع جداري ضخم', 'وإسطرلاب', 'وكرة نحاسية مطعّمة بالفضة'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['brass astrolabe museum', 'armillary sphere brass instrument']},
+             {'scene_num': 7,
+              'shot_type': 'لقطة لصفحة من مخطوطة الزيج الإيلخاني (Zij-i Ilkhani Manuscript)',
+              'is_night_scene': False,
+              'arabic_sentence': 'اشتغل فيه مية عالم، جم من كل بلاد الإسلام ومن الصين.',
+              'caption_chunks': ['اشتغل فيه مية عالم', 'جم من كل بلاد الإسلام', 'ومن الصين'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Zij-i Ilkhani manuscript', 'Ilkhanid astronomy manuscript page']},
+             {'scene_num': 8,
+              'shot_type': 'لقطة لصفحة جداول فلكية عربية (Arabic Astronomical Tables)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وبعد 12 سنة، طلّعوا «الزيج الإيلخاني»، جداول فلك استُخدمت قرون.',
+              'caption_chunks': ['وبعد 12 سنة طلّعوا', '«الزيج الإيلخاني»', 'جداول فلك استُخدمت قرون'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Arabic astronomy manuscript tables',
+                                    'medieval Islamic astronomical table manuscript']},
+             {'scene_num': 9,
+              'shot_type': 'لقطة لرسم «الزوج» في مخطوطة فاتيكانية (Tusi Couple Diagram)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وجوهرته «الزوج»، اللي فسّر حركة الكواكب، ومخطوطته في الفاتيكان.',
+              'caption_chunks': ['وجوهرته «الزوج»', 'اللي فسّر حركة الكواكب', 'ومخطوطته في الفاتيكان'],
+              'wikimedia_exact_files': ['File:Tusi couple from Vat. Arabic ms 319.jpg'],
+              'wikimedia_queries': ['Tusi couple', 'Tusi couple Vatican manuscript']},
+             {'scene_num': 10,
+              'shot_type': 'لقطة لمرصد أولغ بك بسمرقند امتداداً لفكرة مراغة (Ulugh Beg Observatory)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بعد موت هولاكو، فقد التمويل وبقى أطلال، بس فكرته بنت مراصد بعده.',
+              'caption_chunks': ['بعد موت هولاكو فقد التمويل', 'وبقى أطلال', 'بس فكرته بنت مراصد بعده'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Ulugh Beg observatory Samarkand', 'Ulugh Beg observatory remains']}]}
+]
 
 # حلقات مؤجلة: شخصيات شديدة الشهرة لا تناسب اتجاه القناة الجديد (شخصيات وأحداث ومعارك غير مشهورة).
 # لا تُنتج ولا تُنشر ما دامت في هذه القائمة؛ إزالة المعرّف منها تعيدها للتداول.
@@ -3084,7 +3198,9 @@ VETTED_PUBLISH_QUEUE = ['al_khwarizmi_algebra_algorithms',
  'qalawun_bimaristan_cairo',
  'battle_of_diu_1509',
  'timbuktu_sankore_manuscripts',
- 'al_azhar_fatimid_970']
+ 'al_azhar_fatimid_970',
+ 'maragheh_observatory_tusi'
+]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
 # =========================================================================================
