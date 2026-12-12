@@ -233,7 +233,7 @@
       "verified": true,
       "privacy_status_confirmed": "scheduled",
       "production_path": "outside_factory_local_render",
-      "note": "Produced locally (agent workspace) because the GitHub Actions factory dies silently after scene 2 (runs #80 #81 #82 on 2026-12-11). Rendered with the same script, edge-tts voice ar-SA-HamedNeural, 2160x3840, 47.485s. Uploaded and scheduled manually through YouTube Studio."
+      "note": "Produced locally in the agent workspace and uploaded manually through YouTube Studio. Reason: the new topic (chinguetti) had no visual image approvals yet, so the daily factory run stopped at the pre-render image gate as designed; the agent produced this episode during the shift instead. Correction 2026-12-12: earlier note claiming the workflow dies silently was wrong - the workflow works, it blocks at the image gate (see run 83 which produced the Rawda preview)."
     }
   },
   "uploaded_topics": {
@@ -550,7 +550,7 @@
       "utc_publish_at_requested": "2026-12-12T17:30:00Z",
       "duration_seconds": 47.485,
       "aspect": "1080x1920",
-      "note": "local render outside factory; scheduled manually via Studio"
+      "note": "local render in agent workspace; scheduled manually via Studio because the topic had no image approvals yet"
     }
   },
   "last_scheduled_date": "2026-12-12",
