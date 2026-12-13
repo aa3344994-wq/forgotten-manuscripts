@@ -234,6 +234,19 @@
       "privacy_status_confirmed": "scheduled",
       "production_path": "outside_factory_local_render",
       "note": "Produced locally in the agent workspace and uploaded manually through YouTube Studio. Reason: the new topic (chinguetti) had no visual image approvals yet, so the daily factory run stopped at the pre-render image gate as designed; the agent produced this episode during the shift instead. Correction 2026-12-12: earlier note claiming the workflow dies silently was wrong - the workflow works, it blocks at the image gate (see run 83 which produced the Rawda preview)."
+    },
+    "2026-12-13": {
+      "target_date": "2026-12-13",
+      "cairo_local_schedule": "2026-12-13T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-13T17:30:00Z",
+      "video_id": "bYgI3WGzB_k",
+      "video_url": "https://youtube.com/shorts/bYgI3WGzB_k",
+      "uploaded": true,
+      "verified": true,
+      "privacy_status_confirmed": "scheduled",
+      "production_path": "outside_factory_local_render",
+      "duration_seconds": 47.484,
+      "note": "Local render in the agent workspace and manual Studio scheduling. Scene 5 replaced with File:Cairo Roda Nilometer panorama.jpg (CC BY-SA 3.0, Willyman) and scene 7 with the Rijksmuseum CC0 print RP-F-2001-7-1171-1 cropped to the photo area at Main's request (album margins and the printed caption removed). Description carries the CC BY-SA/CC0 rights line."
     }
   },
   "uploaded_topics": {
@@ -551,9 +564,21 @@
       "duration_seconds": 47.485,
       "aspect": "1080x1920",
       "note": "local render in agent workspace; scheduled manually via Studio because the topic had no image approvals yet"
+    },
+    "rawda_nilometer_nile_flood": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "bYgI3WGzB_k",
+      "video_url": "https://youtube.com/shorts/bYgI3WGzB_k",
+      "target_date": "2026-12-13",
+      "cairo_local_schedule": "2026-12-13T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-13T17:30:00Z",
+      "duration_seconds": 47.484,
+      "aspect": "2160x3840",
+      "note": "local render; scheduled manually via Studio. Scene 7 cropped to remove album margins and printed caption per Main."
     }
   },
-  "last_scheduled_date": "2026-12-12",
+  "last_scheduled_date": "2026-12-13",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",
