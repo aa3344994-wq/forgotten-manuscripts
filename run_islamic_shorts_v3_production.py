@@ -3169,6 +3169,120 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'caption_chunks': ['بعد موت هولاكو فقد التمويل', 'وبقى أطلال', 'بس فكرته بنت مراصد بعده'],
               'wikimedia_exact_files': [],
               'wikimedia_queries': ['Ulugh Beg observatory Samarkand', 'Ulugh Beg observatory remains']}]}
+,
+ {'topic_id': 'al_mustansiriyya_baghdad_1233',
+  'title': 'المستنصرية: أول جامعة تجمع المذاهب الأربعة وكان فيها ساعة مائية عجيبة! #مخطوطات_منسية #shorts',
+  'historical_metadata': {'event_name': 'بناء المدرسة المستنصرية في بغداد ووظيفتها كأول مؤسسة تعليم عالٍ تجمع المذاهب '
+                                        'الأربعة',
+                          'historical_period': 'القرن السابع الهجري / الثالث عشر الميلادي (أُسست 1227 وافتُتحت '
+                                               'للدراسة في 6 أبريل 1233)',
+                          'key_figures': ['الخليفة العباسي المستنصر بالله',
+                                          'علي بن ثعلب، صانع الساعة المائية',
+                                          'ابن الفوطي، مؤرخ ومكتبيّ المدرسة'],
+                          'verified_facts': ['أنشأها الخليفة العباسي المستنصر، وبلغت تكلفتها سبعمئة ألف دينار، '
+                                             'وافتُتحت للدراسة في السادس من أبريل سنة 1233.',
+                                             'كانت أول مدرسة تجمع تدريس المذاهب الأربعة (الحنفي والشافعي والمالكي '
+                                             'والحنبلي) في مؤسسة واحدة، وألهمت المدرسة الصالحية في القاهرة.',
+                                             'كان الطالب يحصل على السكن والكسوة والطعام وراتب شهري، وفيها دار للحديث '
+                                             'ودار للقرآن، وأُسكن فيها ثلاثون يتيماً.',
+                                             'ضمت كلية للطب ومستشفى وصيدلية، فكان طالب الطب يتعلم ويتدرب في المكان '
+                                             'نفسه.',
+                                             'في سنة 1235 رُكِّبت في مدخلها ساعة مائية إعلانية ضخمة من صنع علي بن '
+                                             'ثعلب، وصفتها المصادر بفتحات وطيور وأقراص تُعلن الساعات ليلاً ونهاراً.',
+                                             'بدأت مكتبتها بثمانين ألف مجلد، وتذكر بعض الروايات أنها بلغت أربعمئة '
+                                             'ألف، وهي أرقام يرجّح الباحثون المبالغة فيها.',
+                                             'أضرّ بها سقوط بغداد على يد المغول سنة 1258، ثم خرّب تيمور بغداد مرتين '
+                                             '(1392 و1400) فتوقفت الدراسة وتفرقت الكتب.',
+                                             'بقيت لقرون مخزناً عسكرياً وخاناً للتجار، حتى رمّمتها الحكومة العراقية '
+                                             'سنة 1960، وهي اليوم جزء من الجامعة المستنصرية.'],
+                          'historiographical_notes': 'تعتمد تفاصيل التأسيس والتكلفة والساعة المائية على ما نقله ابن '
+                                                     'الفوطي في «الحوادث الجامعة» وعلى ابن الأثير في «الكامل»، مع '
+                                                     'دراسات معمارية حديثة عن المدرسة. أما أرقام مكتبتها فمضطربة في '
+                                                     'المصادر (ثمانون ألفاً وأربعمئة ألف) ولا يصح عرضها كأرقام مؤكدة، '
+                                                     'ولذلك تُذكر في الحلقة بصيغة «بيقولوا».',
+                          'primary_and_secondary_sources': ['ابن الفوطي (ت. 723 هـ): الحوادث الجامعة والتجارب النافعة '
+                                                            'في المئة السابعة.',
+                                                            'ابن الأثير (ت. 630 هـ): الكامل في التاريخ.',
+                                                            'UNESCO World Heritage Centre: Historical Features of the '
+                                                            'Tigris River in Baghdad Rusafa (Tentative List).',
+                                                            'Donald R. Hill: Arabic Mechanical Engineering: Survey of '
+                                                            'the Historical Sources, Arabic Sciences and Philosophy '
+                                                            '1(2), 1991.'],
+                          'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية للمدرسة المستنصرية في بغداد وصفحات '
+                                               'مخطوطات ورسوماً تاريخية من ويكيميديا كومنز تحت الملكية العامة أو رخصة '
+                                               'المشاع الإبداعي.',
+                          'hashtags': '#التاريخ_الإسلامي #مخطوطات_منسية #بغداد #المستنصرية #العصر_العباسي #المغول '
+                                      '#short #viral #fyp'},
+  'scenes': [{'scene_num': 1,
+              'shot_type': 'لقطة لواجهة المدرسة المستنصرية على ضفة دجلة (Mustansiriyya Facade)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بغداد ١٢٣٣: الخليفة المستنصر فتح مدرسة كلفته ٧٠٠ ألف دينار.',
+              'caption_chunks': ['بغداد ١٢٣٣', 'الخليفة المستنصر فتح مدرسة', 'كلفته ٧٠٠ ألف دينار'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['المدرسة المستنصرية', 'Mustansiriya madrasa Baghdad']},
+             {'scene_num': 2,
+              'shot_type': 'لقطة للفناء والأيوانات الأربعة (Four-Iwan Courtyard)',
+              'is_night_scene': False,
+              'arabic_sentence': 'اسمها المستنصرية، أول جامعة تجمع المذاهب الأربعة في مكان واحد.',
+              'caption_chunks': ['اسمها المستنصرية', 'أول جامعة تجمع المذاهب الأربعة', 'في مكان واحد'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Mustansiriya madrasa', 'Mustansiriya madrasa Baghdad']},
+             {'scene_num': 3,
+              'shot_type': 'لقطة لغرف الطلبة والأروقة (Student Cells Corridors)',
+              'is_night_scene': False,
+              'arabic_sentence': 'الطالب كان بيلاقي سكن وأكل وكسوة وراتب شهري.',
+              'caption_chunks': ['الطالب كان بيلاقي', 'سكن وأكل وكسوة', 'وراتب شهري'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Al-Mustansriah School', 'Mustansiriya']},
+             {'scene_num': 4,
+              'shot_type': 'لقطة لرواق دار الحديث والممرات (Dar al-Hadith Hallway)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وفيها دار حديث ودار قرآن، و٣٠ يتيم بيتعلموا فيها.',
+              'caption_chunks': ['وفيها دار حديث', 'ودار قرآن', 'و٣٠ يتيم بيتعلموا فيها'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Abbasid Palace Baghdad', 'Mustansiriya']},
+             {'scene_num': 5,
+              'shot_type': 'لقطة لبيمارستان إسلامي قديم (Medieval Islamic Bimaristan)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وفيها كلية طب ومستشفى، الطالب بيتعلم جوه البيمارستان.',
+              'caption_chunks': ['وفيها كلية طب ومستشفى', 'الطالب بيتعلم', 'جوه البيمارستان'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['bimaristan hospital Islamic', 'Mustansiriya']},
+             {'scene_num': 6,
+              'shot_type': 'لقطة لرسم ساعة مائية من مخطوطة الجزري (Water Clock Manuscript)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وفي بابها ساعة مائية، طيور ذهبية بتعلن الساعة بكرات نحاس.',
+              'caption_chunks': ['وفي بابها ساعة مائية', 'طيور ذهبية بتعلن الساعة', 'بكرات نحاس'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['water clock al-Jazari manuscript', 'al-Jazari clock manuscript']},
+             {'scene_num': 7,
+              'shot_type': 'لقطة لمخطوطات وكتب قديمة (Old Manuscripts Collection)',
+              'is_night_scene': False,
+              'arabic_sentence': 'مكتبتها بدأت بـ٨٠ ألف كتاب، وبيقولوا وصلت ٤٠٠ ألف.',
+              'caption_chunks': ['مكتبتها بدأت بـ٨٠ ألف كتاب', 'وبيقولوا', 'وصلت ٤٠٠ ألف'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['المدرسة المستنصرية', 'Mustansiriya']},
+             {'scene_num': 8,
+              'shot_type': 'لوحة تاريخية لسقوط بغداد على المغول ١٢٥٨ (Siege of Baghdad)',
+              'is_night_scene': False,
+              'arabic_sentence': 'سنة ١٢٥٨ المغول خدوا بغداد، المدرسة اتضررت وكتبها نجت.',
+              'caption_chunks': ['سنة ١٢٥٨ المغول خدوا بغداد', 'المدرسة اتضررت', 'وكتبها نجت'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Siege of Baghdad 1258', 'Baghdad 1258 manuscript']},
+             {'scene_num': 9,
+              'shot_type': 'لقطة تاريخية لتيمور (Timur Portrait)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وبعدها تيمور خرّب بغداد مرتين، والكتب اتفرقت والعلما هاجروا.',
+              'caption_chunks': ['وبعدها تيمور خرّب بغداد مرتين', 'والكتب اتفرقت', 'والعلما هاجروا'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Timur portrait', 'Timur historical painting']},
+             {'scene_num': 10,
+              'shot_type': 'لقطة للمدرسة بعد الترميم (Restored Madrasa Today)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بقت مخزن عسكري، لحد ما العراق رمّمها سنة ١٩٦٠ ورجّعها جامعة.',
+              'caption_chunks': ['بقت مخزن عسكري', 'لحد ما العراق رمّمها سنة ١٩٦٠', 'ورجّعها جامعة'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Mustansiriya', 'المدرسة المستنصرية']}]}
 ]
 
 # حلقات مؤجلة: شخصيات شديدة الشهرة لا تناسب اتجاه القناة الجديد (شخصيات وأحداث ومعارك غير مشهورة).
@@ -3200,6 +3314,8 @@ VETTED_PUBLISH_QUEUE = ['al_khwarizmi_algebra_algorithms',
  'timbuktu_sankore_manuscripts',
  'al_azhar_fatimid_970',
  'maragheh_observatory_tusi'
+,
+ 'al_mustansiriyya_baghdad_1233'
 ]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
