@@ -260,6 +260,19 @@
       "production_path": "outside_factory_local_render",
       "duration_seconds": 47.486,
       "note": "Local render + manual Studio scheduling. Scene 3 replaced with the LACMA winged feline/cow folio, scene 6 with File:Islamic cosmology.jpg (earth on the bull on the fish) — both approved by Main 13 Dec. Scenes 8 (Louvre tile) and 10 (one-horned animal folio) kept as approved."
+    },
+    "2026-12-15": {
+      "target_date": "2026-12-15",
+      "cairo_local_schedule": "2026-12-15T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-15T17:30:00Z",
+      "video_id": "lhhkoPcpw_Q",
+      "video_url": "https://youtube.com/shorts/lhhkoPcpw_Q",
+      "uploaded": true,
+      "verified": true,
+      "privacy_status_confirmed": "scheduled",
+      "production_path": "outside_factory_local_render",
+      "duration_seconds": 47.483,
+      "note": "Local render + manual Studio scheduling. Scene 2 replaced with File:Qalawun-Komplex 2015-11-12a.jpg (CC BY-SA 4.0, Balou46) and scene 3 with File:Qalawun Complex.jpg (CC BY-SA 4.0, Blue owl96) instead of the two night shots; scene 7 replaced with File:Flickr - HuTect ShOts - Interior view 2 (CC BY-SA 2.0, Ahmed Al.Badawy), cropped 13% from the bottom to remove the photographer watermark as approved by Main; scene 8 replaced with File:Kalawoun Mosque 02.jpg (CC BY-SA 4.0, muqarnas ceiling). Scheduling correction: the Studio date field defaulted to 15/12 and the agent first set 14/12, which collided with the Qazwini slot; moved back to 15/12 19:30 before publication."
     }
   },
   "uploaded_topics": {
@@ -601,9 +614,14 @@
       "duration_seconds": 47.486,
       "aspect": "2160x3840",
       "note": "local render; scheduled manually via Studio after Main's scene approvals"
+    },
+    "qalawun_bimaristan_cairo": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "lhhkoPcpw_Q"
     }
   },
-  "last_scheduled_date": "2026-12-14",
+  "last_scheduled_date": "2026-12-15",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",
