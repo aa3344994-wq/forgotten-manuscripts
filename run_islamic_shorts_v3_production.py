@@ -3283,6 +3283,117 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'caption_chunks': ['بقت مخزن عسكري', 'لحد ما العراق رمّمها سنة ١٩٦٠', 'ورجّعها جامعة'],
               'wikimedia_exact_files': [],
               'wikimedia_queries': ['Mustansiriya', 'المدرسة المستنصرية']}]}
+,
+ {'topic_id': 'kairouan_great_mosque_670',
+  'title': 'جامع القيروان: أقدم جامع في المغرب ومكتبته فيها مخطوطات من القرن التاسع! #مخطوطات_منسية #shorts',
+  'historical_metadata': {'event_name': 'بناء جامع القيروان (جامع عقبة بن نافع) ومكتبته من أقدم مكتبات المخطوطات في '
+                                        'المغرب',
+                          'historical_period': 'من سنة 50 هـ / 670-671 م حتى اليوم (البناء الحالي أغلبُه من القرن '
+                                               'التاسع الميلادي في العهد الأغلبي)',
+                          'key_figures': ['عقبة بن نافع، القائد الذي أسس القيروان وبنى الجامع الأول',
+                                          'الأغالبة، بُناة الشكل الحالي في القرن الثالث الهجري / التاسع الميلادي',
+                                          'أوكتاف هودا ورينيه باسيه، مستشرقان فرنسيان وصفا خزانة مخطوطات الجامع'],
+                          'verified_facts': ['أسّس عقبة بن نافع مدينة القيروان سنة 50 هـ (670-671 م)، وبنى معها '
+                                             'الجامع الذي يُعرف باسمه.',
+                                             'الجامع من أقدم دور العبادة في العالم الإسلامي، ومساحته تزيد على تسعة '
+                                             'آلاف متر مربع، ومحيطه نحو 405 أمتار، وفيه صحن رخامي وقاعة صلاة بأعمدة.',
+                                             'شكله الحالي أغلبُه من القرن الثالث الهجري / التاسع الميلادي في عهد '
+                                             'الدولة الأغلبية، مع ترميمات لاحقة.',
+                                             'مئذنته برج مربع ضخم من القرن التاسع، وتُعد نموذجاً لمآذن المغرب.',
+                                             'من مكتبة الجامع تأتي مجموعة كبيرة من الرقوق والمخطوطات، أقدمها من النصف '
+                                             'الثاني من القرن التاسع الميلادي.',
+                                             'وصف المستشرقان الفرنسيان أوكتاف هودا ورينيه باسيه هذه المجموعة منذ '
+                                             'أواخر القرن التاسع عشر.',
+                                             'نُقلت مجموعة كبيرة من مخطوطات الجامع إلى متحف رقادة على نحو عشرة '
+                                             'كيلومترات جنوب غرب القيروان.',
+                                             'سُجّلت مدينة القيروان في قائمة التراث العالمي لليونسكو سنة 1988.'],
+                          'historiographical_notes': 'تواريخ التأسيس والبناء تعتمد على المؤرخين العرب (ابن عذاري في '
+                                                     '«البيان المغرب»، والنويري) وعلى الدراسات الأثرية الحديثة '
+                                                     'للمعماريين، أما وصف خزانة المخطوطات فيعتمد على تقارير '
+                                                     'المستشرقين الفرنسيين في أواخر القرن التاسع عشر وعلى فهارس '
+                                                     'المتحف الوطني برقادة. مساحة الجامع ومحيطه أرقام تقريبية تختلف '
+                                                     'قليلاً بين المصادر.',
+                          'primary_and_secondary_sources': ['ابن عذاري المراكشي: البيان المغرب في أخبار الأندلس '
+                                                            'والمغرب.',
+                                                            'UNESCO World Heritage Centre: Kairouan (inscribed 1988).',
+                                                            'Octave Houdas & René Basset: وصف مجموعة مخطوطات جامع '
+                                                            'القيروان (أواخر القرن التاسع عشر).',
+                                                            'المتحف الوطني برقادة: فهارس المخطوطات والرقوق.'],
+                          'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية لجامع القيروان ومئذنته وصحنه وأعمدته '
+                                               'وصوراً لمخطوطات ورقوق من ويكيميديا كومنز تحت الملكية العامة أو رخصة '
+                                               'المشاع الإبداعي.',
+                          'hashtags': '#التاريخ_الإسلامي #مخطوطات_منسية #القيروان #تونس #الأغالبة #المساجد #short '
+                                      '#viral #fyp'},
+  'scenes': [{'scene_num': 1,
+              'shot_type': 'لقطة عامة لجامع القيروان من بعيد (Great Mosque of Kairouan)',
+              'is_night_scene': False,
+              'arabic_sentence': 'سنة ٦٧٠ عقبة بن نافع بنى القيروان وأول جامع فيها.',
+              'caption_chunks': ['سنة ٦٧٠', 'عقبة بن نافع بنى القيروان', 'وأول جامع فيها'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Great Mosque of Kairouan', 'Uqba ibn Nafi mosque']},
+             {'scene_num': 2,
+              'shot_type': 'لقطة لواجهة الجامع والأبواب (Mosque Facade Doors)',
+              'is_night_scene': False,
+              'arabic_sentence': 'اسمه جامع عقبة، واتبنى مع تأسيس المدينة نفسها.',
+              'caption_chunks': ['اسمه جامع عقبة', 'واتبنى مع تأسيس', 'المدينة نفسها'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Great Mosque of Kairouan', 'Kairouan mosque courtyard']},
+             {'scene_num': 3,
+              'shot_type': 'لقطة للصحن والأروقة (Courtyard and Porticoes)',
+              'is_night_scene': False,
+              'arabic_sentence': 'أقدم جامع في المغرب، وكل مساجد المغرب اتبنت على شكله.',
+              'caption_chunks': ['أقدم جامع في المغرب', 'وكل مساجد المغرب', 'اتبننت على شكله'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Kairouan mosque courtyard', 'Kairouan medina']},
+             {'scene_num': 4,
+              'shot_type': 'لقطة لقاعة الصلاة والأعمدة الرخامية (Prayer Hall Columns)',
+              'is_night_scene': False,
+              'arabic_sentence': 'الأغالبة بنوا شكله الحالي في القرن التاسع بأعمدة رخام.',
+              'caption_chunks': ['الأغالبة بنوا شكله الحالي', 'في القرن التاسع', 'بأعمدة رخام'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Kairouan prayer hall columns', 'Great Mosque of Kairouan']},
+             {'scene_num': 5,
+              'shot_type': 'لقطة للمئذنة المربعة الضخمة (Square Minaret)',
+              'is_night_scene': False,
+              'arabic_sentence': 'مئذنته برج مربع ضخم، بقت موديل لكل مآذن المغرب.',
+              'caption_chunks': ['مئذنته برج مربع ضخم', 'بقت موديل', 'لكل مآذن المغرب'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Kairouan mosque minaret', 'Great Mosque of Kairouan minaret']},
+             {'scene_num': 6,
+              'shot_type': 'لقطة لمخطوطات ورقوق قديمة (Old Manuscripts and Parchments)',
+              'is_night_scene': False,
+              'arabic_sentence': 'وفي الجامع مكتبة فيها مخطوطات ورقوق أقدمها من القرن التاسع.',
+              'caption_chunks': ['وفي الجامع مكتبة', 'فيها مخطوطات ورقوق', 'أقدمها من القرن التاسع'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Kairouan manuscript', 'old Arabic manuscript parchment']},
+             {'scene_num': 7,
+              'shot_type': 'لقطة لصفحة مخطوطة بخط كوفي قديم (Early Kufic Manuscript Page)',
+              'is_night_scene': False,
+              'arabic_sentence': 'مستشرقين فرنسيين وصفوها في القرن التسعتاشر، هواد وباسيه.',
+              'caption_chunks': ['مستشرقين فرنسيين وصفوها', 'في القرن التسعتاشر', 'هواد وباسيه'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Kairouan manuscript', 'Kufic Quran manuscript page']},
+             {'scene_num': 8,
+              'shot_type': 'لقطة لمتحف رقادة (Raqqada Museum)',
+              'is_night_scene': False,
+              'arabic_sentence': 'والمخطوطات دي اتنقلت لمتحف رقادة، عشرة كيلو من القيروان.',
+              'caption_chunks': ['والمخطوطات دي اتنقلت', 'لمتحف رقادة', 'عشرة كيلو من القيروان'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Raqqada museum', 'Kairouan manuscript']},
+             {'scene_num': 9,
+              'shot_type': 'لقطة لمدينة القيروان القديمة (Kairouan Old Town)',
+              'is_night_scene': False,
+              'arabic_sentence': 'الجامع لسه قايم، والقيروان كلها تراث عالمي من ١٩٨٨.',
+              'caption_chunks': ['الجامع لسه قايم', 'والقيروان كلها تراث عالمي', 'من ١٩٨٨'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Kairouan medina', 'Great Mosque of Kairouan']},
+             {'scene_num': 10,
+              'shot_type': 'لقطة أخيرة للجامع وقت الغروب (Mosque at Dusk)',
+              'is_night_scene': False,
+              'arabic_sentence': 'جامع واحد عمره ألف وثلاثمية سنة، لسه بيصلي فيه الناس.',
+              'caption_chunks': ['جامع واحد عمره', 'ألف وثلاثمية سنة', 'لسه بيصلي فيه الناس'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Great Mosque of Kairouan', 'Kairouan mosque minaret']}]}
 ]
 
 # حلقات مؤجلة: شخصيات شديدة الشهرة لا تناسب اتجاه القناة الجديد (شخصيات وأحداث ومعارك غير مشهورة).
@@ -3316,6 +3427,8 @@ VETTED_PUBLISH_QUEUE = ['al_khwarizmi_algebra_algorithms',
  'maragheh_observatory_tusi'
 ,
  'al_mustansiriyya_baghdad_1233'
+,
+ 'kairouan_great_mosque_670'
 ]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
