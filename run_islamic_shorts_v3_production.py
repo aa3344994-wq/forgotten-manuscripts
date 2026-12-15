@@ -3394,6 +3394,114 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'caption_chunks': ['جامع واحد عمره', 'ألف وثلاثمية سنة', 'لسه بيصلي فيه الناس'],
               'wikimedia_exact_files': [],
               'wikimedia_queries': ['Great Mosque of Kairouan', 'Kairouan mosque minaret']}]}
+,
+ {'topic_id': 'al_zahiriyya_damascus_library_1277',
+  'title': 'الظاهرية بدمشق: مدرسة مملوكية بقت أكبر خزانة مخطوطات في الشام! #مخطوطات_منسية #shorts',
+  'historical_metadata': {'event_name': 'بناء المدرسة الظاهرية بدمشق وتحوّلها إلى دار الكتب الظاهرية',
+                          'historical_period': 'من 676-678 هـ / 1277-1279 م حتى اليوم (المجموعة نُقلت لاحقاً إلى '
+                                               'مكتبة الأسد الوطنية)',
+                          'key_figures': ['السلطان الظاهر بيبرس، باني المدرسة ودفينها',
+                                          'علماء دمشق والمفتين الذين درّسوا في المدرسة في العهد المملوكي',
+                                          'إدارة المكتبة في العهد العثماني، التي جمعت مخطوطات دمشق في المبنى'],
+                          'verified_facts': ['بنى السلطان الظاهر بيبرس المدرسة الظاهرية بدمشق بين سنتي 676 و678 هـ '
+                                             '(1277-1279 م)، خارج باب الفراديس.',
+                                             'دُفن بيبرس في المدرسة، وضريحه فيها إلى اليوم.',
+                                             'كانت المدرسة من مدارس دمشق الكبرى في العهد المملوكي، ودرّس فيها عدد من '
+                                             'كبار العلماء.',
+                                             'في أواخر العهد العثماني جُمعت في المبنى مجموعة كبيرة من مخطوطات دمشق، '
+                                             'فعُرفت بدار الكتب الظاهرية.',
+                                             'ضمّت المجموعة آلاف المخطوطات في الفقه والتفسير والطب والفلك والتاريخ '
+                                             'واللغة.',
+                                             'من بينها نسخ بخط مؤلفيها ومصاحف قديمة، وهي من أهم خزائن المخطوطات في '
+                                             'بلاد الشام.',
+                                             'نُقلت المجموعة في العقود الأخيرة إلى مكتبة الأسد الوطنية بدمشق، وبقي '
+                                             'المبنى وضريح بيبرس في مكانهما.'],
+                          'historiographical_notes': 'تواريخ البناء تعتمد على المصادر المملوكية (ابن كثير في «البداية '
+                                                     'والنهاية»، والمقريزي) وعلى دراسات العمارة المملوكية الحديثة، '
+                                                     'وتختلف المصادر في سنة الإتمام بين 676 و678 هـ. أعداد المخطوطات '
+                                                     'تقديرية وتختلف بين الفهارس القديمة والحديثة، ولذلك ذُكرت في '
+                                                     'الحلقة بصيغة «آلاف» لا برقم محدد. تفاصيل نقل المجموعة تعتمد على '
+                                                     'منشورات وزارة الثقافة السورية ومكتبة الأسد.',
+                          'primary_and_secondary_sources': ['ابن كثير: البداية والنهاية (حوادث 676-678 هـ).',
+                                                            'المقريزي: السلوك لمعرفة دول الملوك.',
+                                                            'Doris Behrens-Abouseif: Islamic Architecture in Cairo '
+                                                            'and the Mamluk style (سياق العمارة المملوكية).',
+                                                            'فهارس دار الكتب الظاهرية ومكتبة الأسد الوطنية بدمشق.'],
+                          'visual_disclosure': 'المشاهد تعرض صوراً فوتوغرافية لمدارس دمشق ومدينتها القديمة وصوراً '
+                                               'لمخطوطات ومصاحف من ويكيميديا كومنز تحت الملكية العامة أو رخصة المشاع '
+                                               'الإبداعي.',
+                          'hashtags': '#التاريخ_الإسلامي #مخطوطات_منسية #دمشق #سوريا #المماليك #المكتبات #short '
+                                      '#viral #fyp'},
+  'scenes': [{'scene_num': 1,
+              'shot_type': 'لقطة لمدينة دمشق القديمة (Damascus Old City)',
+              'is_night_scene': False,
+              'arabic_sentence': 'في دمشق المملوكية، بيبرس بنى مدرسة كبيرة جنب باب الفراديس.',
+              'caption_chunks': ['في دمشق المملوكية', 'بيبرس بنى مدرسة كبيرة', 'جنب باب الفراديس'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Damascus old city', 'Mamluk Damascus']},
+             {'scene_num': 2,
+              'shot_type': 'لقطة لمدرسة مملوكية بواجهة حجرية (Mamluk Madrasa Facade)',
+              'is_night_scene': False,
+              'arabic_sentence': 'اسمها الظاهرية، وكانت من أكبر مدارس الشام في الفتوى والتعليم.',
+              'caption_chunks': ['اسمها الظاهرية', 'وكانت من أكبر مدارس الشام', 'في الفتوى والتعليم'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Damascus madrasa', 'Mamluk Damascus']},
+             {'scene_num': 3,
+              'shot_type': 'لقطة لباب أو مدخل أثري مملوكي (Mamluk Portal)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بيبرس نفسه اتدفن جواها، وضريحه لسه في نفس المكان.',
+              'caption_chunks': ['بيبرس نفسه اتدفن جواها', 'وضريحه لسه', 'في نفس المكان'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Mamluk Damascus', 'Damascus madrasa']},
+             {'scene_num': 4,
+              'shot_type': 'لقطة لصحن مدرسة مملوكية بأقواس حجرية (Madrasa Courtyard Arches)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بعد قرون، المدرسة دي بقت أكبر خزانة مخطوطات في الشام.',
+              'caption_chunks': ['بعد قرون', 'المدرسة دي بقت أكبر', 'خزانة مخطوطات في الشام'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Damascus madrasa', 'Damascus old city']},
+             {'scene_num': 5,
+              'shot_type': 'لقطة لصفحة مخطوطة عربية قديمة (Old Arabic Manuscript Page)',
+              'is_night_scene': False,
+              'arabic_sentence': 'في آخر القرن التسعتاشر، جُمّعت فيها مخطوطات دمشق كلها.',
+              'caption_chunks': ['في آخر القرن التسعتاشر', 'جُمّعت فيها', 'مخطوطات دمشق كلها'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Arabic manuscript', 'Quran manuscript']},
+             {'scene_num': 6,
+              'shot_type': 'لقطة لمصحف مخطوط بخط قديم (Early Quran Manuscript)',
+              'is_night_scene': False,
+              'arabic_sentence': 'بقى فيها آلاف المخطوطات، في الفقه والطب والفلك والتاريخ.',
+              'caption_chunks': ['بقى فيها آلاف المخطوطات', 'في الفقه والطب', 'والفلك والتاريخ'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Quran manuscript', 'Arabic manuscript']},
+             {'scene_num': 7,
+              'shot_type': 'لقطة لمصحف مذهّب (Illuminated Quran)',
+              'is_night_scene': False,
+              'arabic_sentence': 'فيها نسخ بخط المؤلفين نفسهم، ومصاحف من قرون بعيدة.',
+              'caption_chunks': ['فيها نسخ بخط', 'المؤلفين نفسهم', 'ومصاحف من قرون بعيدة'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['illuminated Quran', 'Quran manuscript folio']},
+             {'scene_num': 8,
+              'shot_type': 'لقطة لصفحة مخطوطة بزخرفة (Decorated Manuscript Page)',
+              'is_night_scene': False,
+              'arabic_sentence': 'العلماء كانوا بيجوا من كل مكان يقرأوا فيها وينسخوا منها.',
+              'caption_chunks': ['العلماء كانوا بيجوا', 'من كل مكان يقرأوا فيها', 'وينسخوا منها'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Arabic manuscript', 'Quran manuscript folio']},
+             {'scene_num': 9,
+              'shot_type': 'لقطة لمبنى أثري في دمشق (Historic Building Damascus)',
+              'is_night_scene': False,
+              'arabic_sentence': 'المجموعة اتنقلت لمكتبة الأسد الوطنية، والمبنى لسه واقف.',
+              'caption_chunks': ['المجموعة اتنقلت', 'لمكتبة الأسد الوطنية', 'والمبنى لسه واقف'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Damascus old city', 'Mamluk Damascus']},
+             {'scene_num': 10,
+              'shot_type': 'لقطة أخيرة لدمشق القديمة (Damascus Skyline)',
+              'is_night_scene': False,
+              'arabic_sentence': 'مدرسة عمرها سبعمية سنة، بقت ذاكرة الشام كلها في الورق.',
+              'caption_chunks': ['مدرسة عمرها سبعمية سنة', 'بقت ذاكرة الشام', 'كلها في الورق'],
+              'wikimedia_exact_files': [],
+              'wikimedia_queries': ['Damascus old city', 'Damascus madrasa']}]}
 ]
 
 # حلقات مؤجلة: شخصيات شديدة الشهرة لا تناسب اتجاه القناة الجديد (شخصيات وأحداث ومعارك غير مشهورة).
@@ -3429,6 +3537,8 @@ VETTED_PUBLISH_QUEUE = ['al_khwarizmi_algebra_algorithms',
  'al_mustansiriyya_baghdad_1233'
 ,
  'kairouan_great_mosque_670'
+,
+ 'al_zahiriyya_damascus_library_1277'
 ]
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
