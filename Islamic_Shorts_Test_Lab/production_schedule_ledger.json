@@ -291,14 +291,14 @@
       "target_date": "2026-12-17",
       "cairo_local_schedule": "2026-12-17T19:30:00+02:00",
       "utc_publish_at_requested": "2026-12-17T17:30:00Z",
-      "video_id": "75EkqEnNxqc",
-      "video_url": "https://youtube.com/shorts/75EkqEnNxqc",
+      "video_id": "VKA6Y1pP2Vk",
+      "video_url": "https://youtube.com/shorts/VKA6Y1pP2Vk",
       "uploaded": true,
       "verified": true,
       "privacy_status_confirmed": "scheduled",
       "production_path": "outside_factory_local_render",
       "duration_seconds": 47.487,
-      "note": "Local render + manual Studio scheduling. Scene 6 replaced with File:Timbuktu Manuscript (48522180467).jpg (CC BY-SA 2.0) approved by Main; scene 2 replaced with the higher-resolution File:Gezicht op Timboektoe te Mali, RP-P-2018-3758.jpg (CC0, Rijksmuseum) cropped from margins and the French caption; scene 7 cropped 30% from the bottom to remove a modern English museum label card. Narration was generated at +20% rate and atempo-normalised to 47.5s because the default +8% run produced 53.1s."
+      "note": "Local render + manual Studio scheduling. Scene 6 replaced with File:Timbuktu Manuscript (48522180467).jpg (CC BY-SA 2.0) approved by Main; scene 2 replaced with the higher-resolution File:Gezicht op Timboektoe te Mali, RP-P-2018-3758.jpg (CC0, Rijksmuseum) cropped from margins and the French caption; scene 7 cropped 30% from the bottom to remove a modern English museum label card. Narration was generated at +20% rate and atempo-normalised to 47.5s because the default +8% run produced 53.1s. Replacement upload: the first upload (75EkqEnNxqc) was deleted before publication because scene 4 still carried the printed English plate caption 'THE MOSQUE OF SANKORE' and scene 7 a modern English museum label card; both were cropped out and the whole file re-rendered."
     }
   },
   "uploaded_topics": {
@@ -654,7 +654,7 @@
     "timbuktu_sankore_manuscripts": {
       "uploaded": true,
       "verified": true,
-      "video_id": "75EkqEnNxqc"
+      "video_id": "VKA6Y1pP2Vk"
     }
   },
   "last_scheduled_date": "2026-12-17",
@@ -676,6 +676,15 @@
       "reason": "attempt 2: scene 1 was a modern building entrance (metal stair, glass door, CCTV) and scene 9 a sword on white background",
       "state": "deleted_by_owner",
       "recorded_at": "2026-12-08T18:49:00+02:00"
+    },
+    {
+      "topic_id": "timbuktu_sankore_manuscripts",
+      "video_id": "75EkqEnNxqc",
+      "url": "https://youtube.com/shorts/75EkqEnNxqc",
+      "target_date": "2026-12-17",
+      "reason": "scene 4 printed English plate caption and scene 7 modern English museum label card visible in frame",
+      "state": "deleted_by_agent_before_publication",
+      "recorded_at": "2026-12-16T09:08:00+02:00"
     }
   ]
 }
