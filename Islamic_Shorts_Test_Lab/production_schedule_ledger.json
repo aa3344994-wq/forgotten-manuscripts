@@ -286,6 +286,19 @@
       "production_path": "outside_factory_local_render",
       "duration_seconds": 47.486,
       "note": "Local render + manual Studio scheduling. Scene 4 replaced with File:Cantino planisphere (1502).jpg (Public domain) and scene 5 with File:Battle of Zonchio 1499.jpg (Public domain), both approved by Main after the visual gate rejected the museum-label photo and the modern Diu gate photo. Scene 9 English caption kept in full per Main's instruction. Hashtags: 7 topic tags + #short #viral #fyp. Studio date field showed 16/12 by default and was verified before scheduling."
+    },
+    "2026-12-17": {
+      "target_date": "2026-12-17",
+      "cairo_local_schedule": "2026-12-17T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-17T17:30:00Z",
+      "video_id": "75EkqEnNxqc",
+      "video_url": "https://youtube.com/shorts/75EkqEnNxqc",
+      "uploaded": true,
+      "verified": true,
+      "privacy_status_confirmed": "scheduled",
+      "production_path": "outside_factory_local_render",
+      "duration_seconds": 47.487,
+      "note": "Local render + manual Studio scheduling. Scene 6 replaced with File:Timbuktu Manuscript (48522180467).jpg (CC BY-SA 2.0) approved by Main; scene 2 replaced with the higher-resolution File:Gezicht op Timboektoe te Mali, RP-P-2018-3758.jpg (CC0, Rijksmuseum) cropped from margins and the French caption; scene 7 cropped 30% from the bottom to remove a modern English museum label card. Narration was generated at +20% rate and atempo-normalised to 47.5s because the default +8% run produced 53.1s."
     }
   },
   "uploaded_topics": {
@@ -637,9 +650,14 @@
       "uploaded": true,
       "verified": true,
       "video_id": "AYOWefwwHCE"
+    },
+    "timbuktu_sankore_manuscripts": {
+      "uploaded": true,
+      "verified": true,
+      "video_id": "75EkqEnNxqc"
     }
   },
-  "last_scheduled_date": "2026-12-16",
+  "last_scheduled_date": "2026-12-17",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",
