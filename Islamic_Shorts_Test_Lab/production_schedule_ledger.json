@@ -299,6 +299,19 @@
       "production_path": "outside_factory_local_render",
       "duration_seconds": 47.487,
       "note": "Local render + manual Studio scheduling. Scene 6 replaced with File:Timbuktu Manuscript (48522180467).jpg (CC BY-SA 2.0) approved by Main; scene 2 replaced with the higher-resolution File:Gezicht op Timboektoe te Mali, RP-P-2018-3758.jpg (CC0, Rijksmuseum) cropped from margins and the French caption; scene 7 cropped 30% from the bottom to remove a modern English museum label card. Narration was generated at +20% rate and atempo-normalised to 47.5s because the default +8% run produced 53.1s. Replacement upload: the first upload (75EkqEnNxqc) was deleted before publication because scene 4 still carried the printed English plate caption 'THE MOSQUE OF SANKORE' and scene 7 a modern English museum label card; both were cropped out and the whole file re-rendered."
+    },
+    "2026-12-18": {
+      "target_date": "2026-12-18",
+      "cairo_local_schedule": "2026-12-18T19:30:00+02:00",
+      "utc_publish_at_requested": "2026-12-18T17:30:00Z",
+      "video_id": "XgzZyx7pAt0",
+      "video_url": "https://youtube.com/shorts/XgzZyx7pAt0",
+      "uploaded": true,
+      "verified": true,
+      "privacy_status_confirmed": "scheduled",
+      "production_path": "outside_factory_local_render",
+      "duration_seconds": 47.486,
+      "note": "Local render + manual Studio scheduling (Studio confirmation: 'سيتم ضبط الفيديو على علني في 18 ديسمبر 2026 في 19:30'). Scene 5 cropped 12% from the bottom and scene 10 cropped 5% from the bottom to remove printed Latin captions; scene 6 replaced with File:Al-Azhar roof view DSCF5473.jpg (CC BY-SA 4.0); scene 4 cropped 55% from the right to remove a blue banner and a modern date stamp; scene 3 and scene 2 kept as-is. All crops approved by Main 16 Dec. Duration and visual checks run on the final encoded file."
     }
   },
   "uploaded_topics": {
@@ -657,7 +670,7 @@
       "video_id": "VKA6Y1pP2Vk"
     }
   },
-  "last_scheduled_date": "2026-12-17",
+  "last_scheduled_date": "2026-12-18",
   "cancelled_copies": [
     {
       "topic_id": "sagrajas_zallaqa_1086",
