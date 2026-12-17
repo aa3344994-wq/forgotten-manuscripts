@@ -3852,18 +3852,25 @@ def download_wikimedia_image_with_license(iinfo: Dict[str, Any], title: str, hea
     artist_clean = re.sub(r"<[^>]+>", "", str(artist_raw)).strip()[:80]
     license_info = f"{license_short} (Author: {artist_clean})"
 
-    target_url = iinfo.get("thumburl") or iinfo.get("url")
-    if not target_url:
+    target_urls = [u for u in [iinfo.get("thumburl"), iinfo.get("url")] if u]
+    if not target_urls:
         return None
 
-    try:
-        r = requests.get(target_url, headers=headers, timeout=20)
-        if r.status_code == 200 and len(r.content) > 8192:
-            # بصمة الملف الأصلي على كومنز (sha1 من imageinfo): لا تتغير عند إعادة توليد المصغّرات.
-            original_sha1 = str(iinfo.get("sha1", "") or "").strip().lower()
-            return r.content, f"Wikimedia Commons ({title}, source {w}x{h})", license_info, original_sha1
-    except Exception:
-        pass
+    # === FIX20: إعادة محاولة مع backoff + الرجوع للرابط الأصلي لو المصغّرة فشلت ===
+    last_err = ""
+    for attempt in range(3):
+        for target_url in target_urls:
+            try:
+                r = requests.get(target_url, headers=headers, timeout=25)
+                if r.status_code == 200 and len(r.content) > 8192:
+                    original_sha1 = str(iinfo.get("sha1", "") or "").strip().lower()
+                    return r.content, f"Wikimedia Commons ({title}, source {w}x{h})", license_info, original_sha1
+                last_err = f"HTTP {r.status_code} ({len(r.content)} bytes) من {target_url.split('/')[2] if '//' in target_url else target_url}"
+            except Exception as exc:
+                last_err = f"{type(exc).__name__}: {str(exc)[:90]}"
+        if attempt < 2:
+            time.sleep(3 * (attempt + 1))
+    print(f"   ⚠️ تحميل «{title}» فشل بعد كل المحاولات — {last_err}")
     return None
 
 
@@ -3903,7 +3910,7 @@ def fetch_wikimedia_exact_titles(file_titles: List[str]) -> List[Tuple[bytes, st
     return candidates
 
 
-def fetch_wikimedia_candidates(query: str, max_results: int = 10) -> List[Tuple[bytes, str, str, str]]:
+def fetch_wikimedia_candidates(query: str, max_results: int = 10, _retry: bool = False) -> List[Tuple[bytes, str, str, str]]:
     api_url = "https://commons.wikimedia.org/w/api.php"
     params = {
         "action": "query",
@@ -3957,6 +3964,11 @@ def fetch_wikimedia_candidates(query: str, max_results: int = 10) -> List[Tuple[
             dl = None
         if dl:
             candidates.append(dl)
+    # === FIX20: لو كل التحميلات فشلت رغم وجود نتائج، محاولة تانية بعد مهلة (شبكة/حظر مؤقت) ===
+    if not candidates and pages and not _retry:
+        print(f"   🔁 كل تحميلات «{query}» فشلت ({len(pages)} نتيجة) — محاولة تانية بعد 20 ث")
+        time.sleep(20)
+        return fetch_wikimedia_candidates(query, max_results=max_results, _retry=True)
     return candidates
 
 
@@ -5005,6 +5017,12 @@ def run_production_pipeline() -> int:
         print("=" * 92)
         print(f"❌ فشل رفع ({upload_failures}) فيديو إلى يوتيوب. الدورة لا تُعدّ ناجحة، والمواعيد لم تُحجز.")
         print("   السبب الأرجح: YOUTUBE_TOKEN_JSON منتهي أو غير صالح. لا يُجدَّد تلقائياً - يحتاج موافقة صاحب الحساب.")
+        print("=" * 92)
+        return 1
+    if total_produced == 0:
+        print("=" * 92)
+        print(f"❌ الدورة لم تنتج أي فيديو (0 من {len(target_episodes)}) — الرن يُعدّ فاشلاً ولازم يظهر أحمر.")
+        print("   راجع سجل المحاولات: Islamic_Shorts_Test_Lab/factory_failed_topics.json وتقارير qa_reports/QA_Report_FAILED_*.json")
         print("=" * 92)
         return 1
     return 0
