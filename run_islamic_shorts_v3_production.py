@@ -4722,6 +4722,14 @@ def run_production_pipeline() -> int:
     ledger = load_schedule_ledger()
     uploaded_topics_map = ledger.get("uploaded_topics", {})
 
+    # === FIX19: سجل محاولات الحلقات الفاشلة + حد أقصى للمحاولات ===
+    _failed_path = os.path.join(TEST_LAB_DIR, "factory_failed_topics.json")
+    try:
+        _failed = json.load(open(_failed_path, encoding="utf-8")) if os.path.exists(_failed_path) else {}
+    except Exception:
+        _failed = {}
+    _MAX_ATTEMPTS = int(os.environ.get("FACTORY_MAX_ATTEMPTS", "2"))
+
     # اختيار الحلقات من قائمة النشر المعتمدة فقط (VETTED_PUBLISH_QUEUE) بالترتيب،
     # مع استبعاد ما رُفع سابقاً في السجل الدائم وما هو مؤجل
     _episodes_by_id = {ep["topic_id"]: ep for ep in DOCUMENTED_HISTORICAL_EPISODES}
@@ -4730,6 +4738,7 @@ def run_production_pipeline() -> int:
         if _tid in _episodes_by_id
         and _tid not in uploaded_topics_map
         and not _episodes_by_id[_tid].get("parked")
+        and int((_failed.get(_tid) or {}).get("attempts", 0)) < _MAX_ATTEMPTS
     ]
 
     # فحص الأمان الصارم: منع التكرار وإعادة نشر أي محتوى قديم نهائياً
@@ -4758,6 +4767,7 @@ def run_production_pipeline() -> int:
     for ep_idx, episode in enumerate(target_episodes):
         topic_id = episode["topic_id"]
         scenes = episode["scenes"]
+        _episode_failed = False
         scene_qa_reports = []
         verified_scene_paths = {}
     
@@ -4791,7 +4801,21 @@ def run_production_pipeline() -> int:
                 report_file = os.path.join(REPORTS_DIR, f"QA_Report_FAILED_{topic_id}.json")
                 with open(report_file, "w", encoding="utf-8") as f:
                     json.dump({"status": "ABORTED", "failed_scene": s_num, "scenes": scene_qa_reports}, f, ensure_ascii=False, indent=2)
-                return 1
+                _rec = _failed.setdefault(topic_id, {"attempts": 0})
+                _rec["attempts"] = int(_rec.get("attempts", 0)) + 1
+                _rec["last_failed_at"] = datetime.now().isoformat()
+                _rec["failed_scene"] = s_num
+                _rec["reason"] = (qa_entry.get("attempt_history") or [""])[-1][:300]
+                try:
+                    with open(_failed_path, "w", encoding="utf-8") as f:
+                        json.dump(_failed, f, ensure_ascii=False, indent=2)
+                except Exception as _e:
+                    print(f"   ⚠️ تعذر تحديث سجل المحاولات: {_e}")
+                if _rec["attempts"] >= _MAX_ATTEMPTS:
+                    print(f"   🚫 الحلقة وصلت الحد الأقصى ({_MAX_ATTEMPTS} محاولات) — هتتخطى في الرنات الجاية لحد ما مصادر صورها تتصحح.")
+                print(f"   ↪️ الرن هينتقل للحلقة اللي بعدها بدل إلغاء الدفعة.")
+                _episode_failed = True
+                break
     
             verified_scene_paths[s_num] = out_img_path
             print(f"   ✅ القرار: {qa_entry['decision']} | المصدر: {qa_entry['source']}")
@@ -4799,6 +4823,9 @@ def run_production_pipeline() -> int:
             print(f"   📊 الأبعاد الأصلية: {qa_entry['native_resolution']} -> النهائية: {qa_entry['output_resolution']}")
             print(f"   💡 السطوع: {qa_entry['luma_mean']} | التباين (Std): {qa_entry['luma_std']} | dHash: {qa_entry['dhash']}")
     
+        if _episode_failed:
+            continue
+
         # === FIX14: بوابة الصور قبل الرندر (ترفض العناصر الحديثة وتشترط اعتماد كل صورة) ===
         if not pre_render_image_gate(topic_id, scene_qa_reports, verified_scene_paths):
             return 0
