@@ -17,6 +17,10 @@ on:
         description: 'Force first schedule date (YYYY-MM-DD), empty = auto'
         required: false
         default: ''
+      dry_run:
+        description: 'Dry run (1 = render only, never upload or schedule)'
+        required: false
+        default: '0'
 
 permissions:
   contents: write
@@ -61,6 +65,8 @@ jobs:
         env:
           ISLAMIC_FACTORY_MODE: ${{ github.event.inputs.factory_mode || 'DAILY_BATCH_5' }}
           QA_GATE: ${{ github.event.inputs.qa_gate || '1' }}
+          FACTORY_DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          IMAGE_APPROVAL: 'soft'
           SCHEDULE_START_DATE: ${{ github.event.inputs.start_date }}
           YOUTUBE_TOKEN_PATH: /tmp/token_manuscripts.json
         run: |
