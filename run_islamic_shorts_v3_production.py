@@ -5073,6 +5073,28 @@ except Exception as _e:
     print(f"[FIX12] patch skipped: {_e}")
 
 
+# === FIX21 (2026-12-17): تثبيت ملفات كومنز للمشاهد اللي فشلت استعلاماتها ===
+try:
+    _FIX21 = {
+        "kairouan_great_mosque_670": {
+            5: ["File:Great Mosque of Kairouan minaret view 01.jpg"],
+        },
+        "al_zahiriyya_damascus_library_1277": {
+            1: ["File:Damascus Al-Salihiyah - Madrasa Maridaniye 4783.jpg"],
+        },
+    }
+    for _ep in DOCUMENTED_HISTORICAL_EPISODES:
+        _tid = _ep.get("topic_id")
+        if _tid in _FIX21:
+            for _sc in _ep.get("scenes", []):
+                _n = int(_sc.get("scene_num", _sc.get("scene_number", 0)) or 0)
+                if _n in _FIX21[_tid]:
+                    _sc["wikimedia_exact_files"] = _FIX21[_tid][_n]
+            print(f"[FIX21] pinned exact Commons files for {_tid}: " + ", ".join(f"{k}={v[0]}" for k, v in sorted(_FIX21[_tid].items())))
+except Exception as _e:
+    print(f"[FIX21] patch skipped: {_e}")
+
+
 # === FIX14: فلتر العناصر الحديثة + بوابة اعتماد الصور قبل الرندر ===
 MODERN_CUE_PATTERNS = [
     r"stair", r"escalat", r"elevator", r"\blift\b", r"cctv", r"camera", r"cámara",
