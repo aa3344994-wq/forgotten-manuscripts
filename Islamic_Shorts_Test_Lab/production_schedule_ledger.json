@@ -704,5 +704,19 @@
       "state": "deleted_by_agent_before_publication",
       "recorded_at": "2026-12-16T09:08:00+02:00"
     }
-  ]
+  ],
+  "draft_uploads": {
+    "kairouan_great_mosque_670": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "Ein-2Vr2C90",
+      "video_url": "https://youtube.com/shorts/Ein-2Vr2C90",
+      "target_date": "2026-12-19",
+      "cairo_local_schedule": "2026-12-19T19:30:00+02:00",
+      "utc_publish_at_requested": null,
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "private"
+    }
+  }
 }

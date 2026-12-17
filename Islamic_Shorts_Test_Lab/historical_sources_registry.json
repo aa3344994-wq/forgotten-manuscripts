@@ -890,5 +890,109 @@
         "dhash": "60705a4a59d9b513"
       }
     ]
+  },
+  "kairouan_great_mosque_670": {
+    "updated_at": "2026-12-17T17:27:38.531800",
+    "title": "جامع القيروان: أقدم جامع في المغرب ومكتبته فيها مخطوطات من القرن التاسع! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "بناء جامع القيروان (جامع عقبة بن نافع) ومكتبته من أقدم مكتبات المخطوطات في المغرب",
+      "historical_period": "من سنة 50 هـ / 670-671 م حتى اليوم (البناء الحالي أغلبُه من القرن التاسع الميلادي في العهد الأغلبي)",
+      "key_figures": [
+        "عقبة بن نافع، القائد الذي أسس القيروان وبنى الجامع الأول",
+        "الأغالبة، بُناة الشكل الحالي في القرن الثالث الهجري / التاسع الميلادي",
+        "أوكتاف هودا ورينيه باسيه، مستشرقان فرنسيان وصفا خزانة مخطوطات الجامع"
+      ],
+      "verified_facts": [
+        "أسّس عقبة بن نافع مدينة القيروان سنة 50 هـ (670-671 م)، وبنى معها الجامع الذي يُعرف باسمه.",
+        "الجامع من أقدم دور العبادة في العالم الإسلامي، ومساحته تزيد على تسعة آلاف متر مربع، ومحيطه نحو 405 أمتار، وفيه صحن رخامي وقاعة صلاة بأعمدة.",
+        "شكله الحالي أغلبُه من القرن الثالث الهجري / التاسع الميلادي في عهد الدولة الأغلبية، مع ترميمات لاحقة.",
+        "مئذنته برج مربع ضخم من القرن التاسع، وتُعد نموذجاً لمآذن المغرب.",
+        "من مكتبة الجامع تأتي مجموعة كبيرة من الرقوق والمخطوطات، أقدمها من النصف الثاني من القرن التاسع الميلادي.",
+        "وصف المستشرقان الفرنسيان أوكتاف هودا ورينيه باسيه هذه المجموعة منذ أواخر القرن التاسع عشر.",
+        "نُقلت مجموعة كبيرة من مخطوطات الجامع إلى متحف رقادة على نحو عشرة كيلومترات جنوب غرب القيروان.",
+        "سُجّلت مدينة القيروان في قائمة التراث العالمي لليونسكو سنة 1988."
+      ],
+      "historiographical_notes": "تواريخ التأسيس والبناء تعتمد على المؤرخين العرب (ابن عذاري في «البيان المغرب»، والنويري) وعلى الدراسات الأثرية الحديثة للمعماريين، أما وصف خزانة المخطوطات فيعتمد على تقارير المستشرقين الفرنسيين في أواخر القرن التاسع عشر وعلى فهارس المتحف الوطني برقادة. مساحة الجامع ومحيطه أرقام تقريبية تختلف قليلاً بين المصادر.",
+      "primary_and_secondary_sources": [
+        "ابن عذاري المراكشي: البيان المغرب في أخبار الأندلس والمغرب.",
+        "UNESCO World Heritage Centre: Kairouan (inscribed 1988).",
+        "Octave Houdas & René Basset: وصف مجموعة مخطوطات جامع القيروان (أواخر القرن التاسع عشر).",
+        "المتحف الوطني برقادة: فهارس المخطوطات والرقوق."
+      ],
+      "visual_disclosure": "المشاهد تعرض صوراً فوتوغرافية لجامع القيروان ومئذنته وصحنه وأعمدته وصوراً لمخطوطات ورقوق من ويكيميديا كومنز تحت الملكية العامة أو رخصة المشاع الإبداعي.",
+      "hashtags": "#التاريخ_الإسلامي #مخطوطات_منسية #القيروان #تونس #الأغالبة #المساجد #short #viral #fyp"
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Great Mosque of Kairouan, prayer hall.jpg, source 4385x2996)",
+        "license": "CC BY-SA 2.0 (Author: Dennis G. Jarvis)",
+        "sha256": "4c4d2453ffa1c55d9047b2af12b8c0680bbbd7d906d08a7a5840e577d9d1d20f",
+        "dhash": "3b3b33333b13dbe3"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Grande Mosquée de Kairouan, gros plan sur le mihrab.jpg, source 2436x4103)",
+        "license": "CC BY-SA 4.0 (Author: IssamBarhoumi)",
+        "sha256": "e10240c69c146ffb7690b6d17e566a2d99c517c9fff150029c791ae8365c0787",
+        "dhash": "c80f1733f0f0f0f0"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Kairouan medina walls.jpg, source 2816x2112)",
+        "license": "CC BY-SA 2.0 (Author: damian entwistle)",
+        "sha256": "db977a40a650382977ffb3e41b176f72bd43a8c14c89671ceb2ea63035a335db",
+        "dhash": "4c7cf9d910d5d579"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Columns, prayer hall of the Great Mosque of Kairouan.jpg, source 2592x3888)",
+        "license": "CC BY-SA 2.0 (Author: Kai Schreiber)",
+        "sha256": "21a9dfbd544e25f2ddb7d97c693b49b61367129cbb4bac49594c5b0a38356e4c",
+        "dhash": "34342d2d2d2d2d69"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Great Mosque of Kairouan minaret view 01.jpg, source 3678x2708)",
+        "license": "CC BY-SA 4.0 (Author: IssamBarhoumi)",
+        "sha256": "fbae44f993fe16bea695948e0f40541ee51e7b39123ac54ec2495ac6297cfce7",
+        "dhash": "363e3c383939383c"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Der blaue Koran,Kairouan.JPG, source 2304x1728)",
+        "license": "Public domain (Author: Unknown artistUnknown artist)",
+        "sha256": "9532465b8164f6fcf0091707fd71fc5e0c26c2369f1c01ca129f2f58084f7163",
+        "dhash": "fcacc898dcbcdcec"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Folio Blue Quran Met 2004.88.jpg, source 3791x2581)",
+        "license": "CC BY 2.5 (Author: Unknown authorUnknown author)",
+        "sha256": "8278ef612d75b00c0961e90771b26eeefb4a735f8a040b4c6cf150d43a907ecf",
+        "dhash": "8eccfc9cd8dc547d"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Bandeau épigraphique, musée des arts islamiques de Raqqada.jpg, source 2048x804)",
+        "license": "CC BY-SA 2.0 (Author: مهدي الجويني)",
+        "sha256": "4ec8a7b19953f3a1a508165ed05b72d1155a05cf58c9c0070ec155ef1c37a2e9",
+        "dhash": "f86de1f8f8f4e4ed"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:Medina of Kairouan 17042022 001.jpg, source 4032x3024)",
+        "license": "CC BY-SA 4.0 (Author: Yamen)",
+        "sha256": "0240189291c32007a6f86edbea9678ecbfe45c9daa4a987e7fab5511f6b1a152",
+        "dhash": "389950543b8aaded"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Grande Mosquée de Kairouan, vue d'ensemble.jpg, source 4620x3551)",
+        "license": "CC BY-SA 2.0 (Author: weetoon66)",
+        "sha256": "da6793b667cea8cfce36f85e334c51c07e307be5ed3318ea0632e36a421c6703",
+        "dhash": "7e7e7c73c1e36d79"
+      }
+    ]
   }
 }

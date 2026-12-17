@@ -18,9 +18,9 @@
     "reason": "استعلام Wikimedia «Kairouan mosque courtyard» لم يرجع صوراً مطابقة للأبعاد"
   },
   "al_zahiriyya_damascus_library_1277": {
-    "attempts": 1,
-    "last_failed_at": "2026-12-17T15:55:11.031059",
-    "failed_scene": 2,
-    "reason": "استعلام Wikimedia «Mamluk Damascus» لم يرجع صوراً مطابقة للأبعاد"
+    "attempts": 2,
+    "last_failed_at": "2026-12-17T17:27:52.388614",
+    "failed_scene": 7,
+    "reason": "استعلام Wikimedia «Quran manuscript folio» لم يرجع صوراً مطابقة للأبعاد"
   }
 }

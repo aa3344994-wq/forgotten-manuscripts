@@ -1,6 +1,6 @@
 {
   "status": "ABORTED",
-  "failed_scene": 2,
+  "failed_scene": 7,
   "scenes": [
     {
       "scene_num": 1,
@@ -25,6 +25,107 @@
       "scene_num": 2,
       "shot_type": "لقطة لمدرسة مملوكية بواجهة حجرية (Mamluk Madrasa Facade)",
       "arabic_sentence": "اسمها الظاهرية، وكانت من أكبر مدارس الشام في الفتوى والتعليم.",
+      "file_name": "al_zahiriyya_damascus_library_1277_scene_02_4k.jpg",
+      "source": "Wikimedia Commons (File:Damascus Al-Salihiyah - Madrasa Maridaniye 1588.jpg, source 4256x2832)",
+      "license": "CC BY-SA 4.0 (Author: Dosseman)",
+      "native_resolution": "1920x1278",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1278 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "bd3a9df7f527e1edec3bffc7d3e0378bf5281939aaf44367eb8659f9375cbebc",
+      "original_sha1": "7c303e14125ce5c78994cd8c6f8c22d7018f41bb",
+      "dhash": "d43898cc8888da88",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 97.84,
+      "luma_std": 60.82,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 3,
+      "shot_type": "لقطة لباب أو مدخل أثري مملوكي (Mamluk Portal)",
+      "arabic_sentence": "بيبرس نفسه اتدفن جواها، وضريحه لسه في نفس المكان.",
+      "file_name": "al_zahiriyya_damascus_library_1277_scene_03_4k.jpg",
+      "source": "Wikimedia Commons (File:Box with European shields, possibly Damascus, Mamluk Sultanate, late 1400s to early 1500s AD, brass, hammered, chase, and inlaid with silver - Courtauld Institute of Art, London - DSC00852.jpg, source 2687x2244)",
+      "license": "CC0 (Author: Daderot)",
+      "native_resolution": "1920x1603",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1603 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "5684da8e71a2e10e2a2c649f56e69c2958c2397e3182b24669f6912e3f4a3b44",
+      "original_sha1": "e93ad0d2536ee66b58945ca70bdda1d0518a6017",
+      "dhash": "8e173371332b170f",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 103.09,
+      "luma_std": 61.91,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 4,
+      "shot_type": "لقطة لصحن مدرسة مملوكية بأقواس حجرية (Madrasa Courtyard Arches)",
+      "arabic_sentence": "بعد قرون، المدرسة دي بقت أكبر خزانة مخطوطات في الشام.",
+      "file_name": "al_zahiriyya_damascus_library_1277_scene_04_4k.jpg",
+      "source": "Wikimedia Commons (File:Damascus Al-Salihiyah - Madrasa Maridaniye 4781.jpg, source 4256x2832)",
+      "license": "CC BY-SA 4.0 (Author: Dosseman)",
+      "native_resolution": "1920x1278",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1278 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "aa84ff8d3306dc8868a6efb3ea75d4b064b7b03bf035010cb4f9780c87a0cf44",
+      "original_sha1": "29789b1c8a87122ec72f0f9d818920bdc54f738a",
+      "dhash": "3fafccc4c4b46860",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 104.13,
+      "luma_std": 58.96,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "بحث Wikimedia Wikimedia Commons (File:Damascus Al-Salihiyah - Madrasa Maridaniye 1588.jpg, source 4256x2832) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_zahiriyya_damascus_library_1277_scene_2)"
+      ]
+    },
+    {
+      "scene_num": 5,
+      "shot_type": "لقطة لصفحة مخطوطة عربية قديمة (Old Arabic Manuscript Page)",
+      "arabic_sentence": "في آخر القرن التسعتاشر، جُمّعت فيها مخطوطات دمشق كلها.",
+      "file_name": "al_zahiriyya_damascus_library_1277_scene_05_4k.jpg",
+      "source": "Wikimedia Commons (File:Birmingham Quran manuscript.jpg, source 2048x1333)",
+      "license": "Public domain (Author: AnonymousUnknown author)",
+      "native_resolution": "1920x1250",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1250 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "a200f52eae140292d47eac7c65a5899a2ed5874d38566eadf8d95fd11f1fa1a2",
+      "original_sha1": "1be3fd3bcf502e8a3698564cf9ebb9255b110c6b",
+      "dhash": "ccd8db98ba5a5a3a",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 192.44,
+      "luma_std": 41.38,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «Arabic manuscript» لم يرجع صوراً مطابقة للأبعاد"
+      ]
+    },
+    {
+      "scene_num": 6,
+      "shot_type": "لقطة لمصحف مخطوط بخط قديم (Early Quran Manuscript)",
+      "arabic_sentence": "بقى فيها آلاف المخطوطات، في الفقه والطب والفلك والتاريخ.",
+      "file_name": "al_zahiriyya_damascus_library_1277_scene_06_4k.jpg",
+      "source": "Wikimedia Commons (File:Birmingham Quran manuscript folio 1 recto.jpg, source 1018x1322)",
+      "license": "Public domain (Author: AnonymousUnknown author)",
+      "native_resolution": "1018x1322",
+      "output_resolution": "2160x3840 (Upscaled from 1018x1322 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "23ddaf4e85f0c776ce9b2d4bb94ad3ad4756bc82f228ff9e114468ff2a242e23",
+      "original_sha1": "cbac982e8d925478bc039dfea91bf2d9e65f0964",
+      "dhash": "6d7d6d59695f7e7f",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 183.41,
+      "luma_std": 45.91,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "بحث Wikimedia Wikimedia Commons (File:Birmingham Quran manuscript.jpg, source 2048x1333) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_zahiriyya_damascus_library_1277_scene_5)"
+      ]
+    },
+    {
+      "scene_num": 7,
+      "shot_type": "لقطة لمصحف مذهّب (Illuminated Quran)",
+      "arabic_sentence": "فيها نسخ بخط المؤلفين نفسهم، ومصاحف من قرون بعيدة.",
       "file_name": null,
       "source": "فشل الجلب من جميع المصادر",
       "license": "غير متوفر",
@@ -38,8 +139,8 @@
       "luma_std": 0.0,
       "decision": "مرفوض (Rejected - Halting Pipeline)",
       "attempt_history": [
-        "استعلام Wikimedia «Damascus madrasa» لم يرجع صوراً مطابقة للأبعاد",
-        "استعلام Wikimedia «Mamluk Damascus» لم يرجع صوراً مطابقة للأبعاد"
+        "استعلام Wikimedia «illuminated Quran» لم يرجع صوراً مطابقة للأبعاد",
+        "استعلام Wikimedia «Quran manuscript folio» لم يرجع صوراً مطابقة للأبعاد"
       ]
     }
   ]

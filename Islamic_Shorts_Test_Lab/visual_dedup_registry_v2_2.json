@@ -113,7 +113,17 @@
     "bc58353f73654fbb8f5c574ff0dbb4f68c8455ac1878f8233d32f104eb5a2760": "al_mustansiriyya_baghdad_1233_scene_7",
     "037f9248a271a3109e6dbeafc5652c96c1500f5b5f10afa10d2ac047f550c41c": "al_mustansiriyya_baghdad_1233_scene_8",
     "b3541a71667f0c61fe9bd4a7a3e1037a3d9a22c1c68186447184139c900d1f50": "al_mustansiriyya_baghdad_1233_scene_9",
-    "54bb449acf4caba703e82766115db1cf43988c7b39821bd092d16e3173252edf": "al_mustansiriyya_baghdad_1233_scene_10"
+    "54bb449acf4caba703e82766115db1cf43988c7b39821bd092d16e3173252edf": "al_mustansiriyya_baghdad_1233_scene_10",
+    "4c4d2453ffa1c55d9047b2af12b8c0680bbbd7d906d08a7a5840e577d9d1d20f": "kairouan_great_mosque_670_scene_1",
+    "e10240c69c146ffb7690b6d17e566a2d99c517c9fff150029c791ae8365c0787": "kairouan_great_mosque_670_scene_2",
+    "db977a40a650382977ffb3e41b176f72bd43a8c14c89671ceb2ea63035a335db": "kairouan_great_mosque_670_scene_3",
+    "21a9dfbd544e25f2ddb7d97c693b49b61367129cbb4bac49594c5b0a38356e4c": "kairouan_great_mosque_670_scene_4",
+    "fbae44f993fe16bea695948e0f40541ee51e7b39123ac54ec2495ac6297cfce7": "kairouan_great_mosque_670_scene_5",
+    "9532465b8164f6fcf0091707fd71fc5e0c26c2369f1c01ca129f2f58084f7163": "kairouan_great_mosque_670_scene_6",
+    "8278ef612d75b00c0961e90771b26eeefb4a735f8a040b4c6cf150d43a907ecf": "kairouan_great_mosque_670_scene_7",
+    "4ec8a7b19953f3a1a508165ed05b72d1155a05cf58c9c0070ec155ef1c37a2e9": "kairouan_great_mosque_670_scene_8",
+    "0240189291c32007a6f86edbea9678ecbfe45c9daa4a987e7fab5511f6b1a152": "kairouan_great_mosque_670_scene_9",
+    "da6793b667cea8cfce36f85e334c51c07e307be5ed3318ea0632e36a421c6703": "kairouan_great_mosque_670_scene_10"
   },
   "dhash_to_scene": {
     "c0c4f9d8d8f82d48": "harim_battle_1164_scene_1",
@@ -225,7 +235,17 @@
     "000f1ead6cfc7dfd": "al_mustansiriyya_baghdad_1233_scene_7",
     "65654d4f4c4d2c65": "al_mustansiriyya_baghdad_1233_scene_8",
     "99e5572783727271": "al_mustansiriyya_baghdad_1233_scene_9",
-    "60705a4a59d9b513": "al_mustansiriyya_baghdad_1233_scene_10"
+    "60705a4a59d9b513": "al_mustansiriyya_baghdad_1233_scene_10",
+    "3b3b33333b13dbe3": "kairouan_great_mosque_670_scene_1",
+    "c80f1733f0f0f0f0": "kairouan_great_mosque_670_scene_2",
+    "4c7cf9d910d5d579": "kairouan_great_mosque_670_scene_3",
+    "34342d2d2d2d2d69": "kairouan_great_mosque_670_scene_4",
+    "363e3c383939383c": "kairouan_great_mosque_670_scene_5",
+    "fcacc898dcbcdcec": "kairouan_great_mosque_670_scene_6",
+    "8eccfc9cd8dc547d": "kairouan_great_mosque_670_scene_7",
+    "f86de1f8f8f4e4ed": "kairouan_great_mosque_670_scene_8",
+    "389950543b8aaded": "kairouan_great_mosque_670_scene_9",
+    "7e7e7c73c1e36d79": "kairouan_great_mosque_670_scene_10"
   },
   "history_log": []
 }
