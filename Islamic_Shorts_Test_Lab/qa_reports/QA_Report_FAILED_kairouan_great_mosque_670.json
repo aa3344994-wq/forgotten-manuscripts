@@ -1,92 +1,32 @@
 {
   "status": "ABORTED",
-  "failed_scene": 5,
+  "failed_scene": 2,
   "scenes": [
     {
       "scene_num": 1,
       "shot_type": "لقطة عامة لجامع القيروان من بعيد (Great Mosque of Kairouan)",
       "arabic_sentence": "سنة ٦٧٠ عقبة بن نافع بنى القيروان وأول جامع فيها.",
       "file_name": "kairouan_great_mosque_670_scene_01_4k.jpg",
-      "source": "Wikimedia Commons (File:Grande Mosquée de Kairouan, gros plan sur le mihrab.jpg, source 2436x4103)",
-      "license": "CC BY-SA 4.0 (Author: IssamBarhoumi)",
-      "native_resolution": "1920x3234",
-      "output_resolution": "2160x3840 (Upscaled from 1920x3234 via Lanczos + Mild UnsharpMask)",
+      "source": "Wikimedia Commons (File:Great Mosque of Kairouan, prayer hall.jpg, source 4385x2996)",
+      "license": "CC BY-SA 2.0 (Author: Dennis G. Jarvis)",
+      "native_resolution": "1920x1312",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1312 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "e10240c69c146ffb7690b6d17e566a2d99c517c9fff150029c791ae8365c0787",
-      "original_sha1": "763c7c0600c9f1fc0a6d81e166250698cb58f54d",
-      "dhash": "c80f1733f0f0f0f0",
+      "sha256": "4c4d2453ffa1c55d9047b2af12b8c0680bbbd7d906d08a7a5840e577d9d1d20f",
+      "original_sha1": "9402417997267be71d33320c05f4a5d5967117fe",
+      "dhash": "3b3b33333b13dbe3",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 106.87,
-      "luma_std": 48.96,
+      "luma_mean": 116.23,
+      "luma_std": 62.5,
       "decision": "مقبول (Approved)",
       "attempt_history": [
-        "بحث Wikimedia Wikimedia Commons (File:Arcades of the Great Mosque Okba of Kairouan.jpg, source 3388x5695) مكررة: تطابق تام SHA-256 مع فيديو سابق (fatima_al_fihri_qarawiyyin_859_scene_2)"
+        "استعلام Wikimedia «Great Mosque of Kairouan» لم يرجع صوراً مطابقة للأبعاد"
       ]
     },
     {
       "scene_num": 2,
       "shot_type": "لقطة لواجهة الجامع والأبواب (Mosque Facade Doors)",
       "arabic_sentence": "اسمه جامع عقبة، واتبنى مع تأسيس المدينة نفسها.",
-      "file_name": "kairouan_great_mosque_670_scene_02_4k.jpg",
-      "source": "Wikimedia Commons (File:Grande Mosquée de Kairouan, vue d'ensemble.jpg, source 4620x3551)",
-      "license": "CC BY-SA 2.0 (Author: weetoon66)",
-      "native_resolution": "1920x1476",
-      "output_resolution": "2160x3840 (Upscaled from 1920x1476 via Lanczos + Mild UnsharpMask)",
-      "file_integrity": "سليم (PIL Verified)",
-      "sha256": "da6793b667cea8cfce36f85e334c51c07e307be5ed3318ea0632e36a421c6703",
-      "original_sha1": "1d5e3f62737b26b330c39927fbafee4e4959808c",
-      "dhash": "7e7e7c73c1e36d79",
-      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 124.06,
-      "luma_std": 55.99,
-      "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "بحث Wikimedia Wikimedia Commons (File:Arcades of the Great Mosque Okba of Kairouan.jpg, source 3388x5695) مكررة: تطابق تام SHA-256 مع فيديو سابق (fatima_al_fihri_qarawiyyin_859_scene_2)",
-        "بحث Wikimedia Wikimedia Commons (File:Grande Mosquée de Kairouan, gros plan sur le mihrab.jpg, source 2436x4103) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (kairouan_great_mosque_670_scene_1)"
-      ]
-    },
-    {
-      "scene_num": 3,
-      "shot_type": "لقطة للصحن والأروقة (Courtyard and Porticoes)",
-      "arabic_sentence": "أقدم جامع في المغرب، وكل مساجد المغرب اتبنت على شكله.",
-      "file_name": "kairouan_great_mosque_670_scene_03_4k.jpg",
-      "source": "Wikimedia Commons (File:Courtyard and minaret of the Great Mosque of Kairouan, Tunisia.jpg, source 3000x2303)",
-      "license": "CC BY 2.0 (Author: Keith Roper)",
-      "native_resolution": "1920x1474",
-      "output_resolution": "2160x3840 (Upscaled from 1920x1474 via Lanczos + Mild UnsharpMask)",
-      "file_integrity": "سليم (PIL Verified)",
-      "sha256": "adf377a84e4a32ccab3925ea2f550ffef19bac95524caa6f8e8f3ebaf948e8ce",
-      "original_sha1": "e75e720f9ff0be1ebccb51ad5e38ee5daa58ffb8",
-      "dhash": "5212129810e12869",
-      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 139.5,
-      "luma_std": 55.45,
-      "decision": "مقبول (Approved)",
-      "attempt_history": []
-    },
-    {
-      "scene_num": 4,
-      "shot_type": "لقطة لقاعة الصلاة والأعمدة الرخامية (Prayer Hall Columns)",
-      "arabic_sentence": "الأغالبة بنوا شكله الحالي في القرن التاسع بأعمدة رخام.",
-      "file_name": "kairouan_great_mosque_670_scene_04_4k.jpg",
-      "source": "Wikimedia Commons (File:Columns, prayer hall of the Great Mosque of Kairouan.jpg, source 2592x3888)",
-      "license": "CC BY-SA 2.0 (Author: Kai Schreiber)",
-      "native_resolution": "1920x2880",
-      "output_resolution": "2160x3840 (Upscaled from 1920x2880 via Lanczos + Mild UnsharpMask)",
-      "file_integrity": "سليم (PIL Verified)",
-      "sha256": "21a9dfbd544e25f2ddb7d97c693b49b61367129cbb4bac49594c5b0a38356e4c",
-      "original_sha1": "14a4309215e2c57b9f1c481725c8bab03ff44a5c",
-      "dhash": "34342d2d2d2d2d69",
-      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 69.95,
-      "luma_std": 71.63,
-      "decision": "مقبول (Approved)",
-      "attempt_history": []
-    },
-    {
-      "scene_num": 5,
-      "shot_type": "لقطة للمئذنة المربعة الضخمة (Square Minaret)",
-      "arabic_sentence": "مئذنته برج مربع ضخم، بقت موديل لكل مآذن المغرب.",
       "file_name": null,
       "source": "فشل الجلب من جميع المصادر",
       "license": "غير متوفر",
@@ -100,8 +40,8 @@
       "luma_std": 0.0,
       "decision": "مرفوض (Rejected - Halting Pipeline)",
       "attempt_history": [
-        "استعلام Wikimedia «Kairouan mosque minaret» لم يرجع صوراً مطابقة للأبعاد",
-        "استعلام Wikimedia «Great Mosque of Kairouan minaret» لم يرجع صوراً مطابقة للأبعاد"
+        "استعلام Wikimedia «Great Mosque of Kairouan» لم يرجع صوراً مطابقة للأبعاد",
+        "استعلام Wikimedia «Kairouan mosque courtyard» لم يرجع صوراً مطابقة للأبعاد"
       ]
     }
   ]

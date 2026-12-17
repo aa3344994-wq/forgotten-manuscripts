@@ -6,9 +6,21 @@
     "reason": "استعلام Wikimedia «Nasir al-Din al-Tusi portrait» لم يرجع صوراً مطابقة للأبعاد"
   },
   "al_mustansiriyya_baghdad_1233": {
+    "attempts": 2,
+    "last_failed_at": "2026-12-17T15:55:04.879348",
+    "failed_scene": 1,
+    "reason": "استعلام Wikimedia «Mustansiriya madrasa Baghdad» لم يرجع صوراً مطابقة للأبعاد"
+  },
+  "kairouan_great_mosque_670": {
     "attempts": 1,
-    "last_failed_at": "2026-12-17T13:05:05.635351",
-    "failed_scene": 3,
-    "reason": "استعلام Wikimedia «Mustansiriya» لم يرجع صوراً مطابقة للأبعاد"
+    "last_failed_at": "2026-12-17T15:55:09.647499",
+    "failed_scene": 2,
+    "reason": "استعلام Wikimedia «Kairouan mosque courtyard» لم يرجع صوراً مطابقة للأبعاد"
+  },
+  "al_zahiriyya_damascus_library_1277": {
+    "attempts": 1,
+    "last_failed_at": "2026-12-17T15:55:11.031059",
+    "failed_scene": 2,
+    "reason": "استعلام Wikimedia «Mamluk Damascus» لم يرجع صوراً مطابقة للأبعاد"
   }
 }

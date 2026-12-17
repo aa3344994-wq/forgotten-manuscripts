@@ -1,11 +1,30 @@
 {
   "status": "ABORTED",
-  "failed_scene": 1,
+  "failed_scene": 2,
   "scenes": [
     {
       "scene_num": 1,
       "shot_type": "لقطة لمدينة دمشق القديمة (Damascus Old City)",
       "arabic_sentence": "في دمشق المملوكية، بيبرس بنى مدرسة كبيرة جنب باب الفراديس.",
+      "file_name": "al_zahiriyya_damascus_library_1277_scene_01_4k.jpg",
+      "source": "Wikimedia Commons (File:Damascus Al-Salihiyah - Madrasa Maridaniye 4783.jpg, source 4256x2832)",
+      "license": "CC BY-SA 4.0 (Author: Dosseman)",
+      "native_resolution": "1920x1278",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1278 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "bb943a61870dcdfa9895c1a9e1d913fbde075821b904ea8f18be252f81811d38",
+      "original_sha1": "09d6c37a27366850d35badc92dd93d60a0f147b9",
+      "dhash": "0d0deca06249c88f",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 119.57,
+      "luma_std": 66.37,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 2,
+      "shot_type": "لقطة لمدرسة مملوكية بواجهة حجرية (Mamluk Madrasa Facade)",
+      "arabic_sentence": "اسمها الظاهرية، وكانت من أكبر مدارس الشام في الفتوى والتعليم.",
       "file_name": null,
       "source": "فشل الجلب من جميع المصادر",
       "license": "غير متوفر",
@@ -19,7 +38,7 @@
       "luma_std": 0.0,
       "decision": "مرفوض (Rejected - Halting Pipeline)",
       "attempt_history": [
-        "استعلام Wikimedia «Damascus old city» لم يرجع صوراً مطابقة للأبعاد",
+        "استعلام Wikimedia «Damascus madrasa» لم يرجع صوراً مطابقة للأبعاد",
         "استعلام Wikimedia «Mamluk Damascus» لم يرجع صوراً مطابقة للأبعاد"
       ]
     }
