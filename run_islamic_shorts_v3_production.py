@@ -4526,7 +4526,7 @@ def upload_and_verify_scheduled_youtube_video(
     description: str,
     target_day: date,
     local_cairo_iso: str,
-    utc_publish_at_iso: str
+    utc_publish_at_iso: str = None
 ) -> Dict[str, Any]:
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
@@ -4563,8 +4563,8 @@ def upload_and_verify_scheduled_youtube_video(
             },
             "status": {
                 "privacyStatus": "private",
-                "publishAt": utc_publish_at_iso,
-                "selfDeclaredMadeForKids": False
+                "selfDeclaredMadeForKids": False,
+                **({"publishAt": utc_publish_at_iso} if utc_publish_at_iso else {})
             }
         }
         media = MediaFileUpload(video_path, chunksize=-1, resumable=True, mimetype="video/mp4")
@@ -4587,7 +4587,7 @@ def upload_and_verify_scheduled_youtube_video(
         except Exception:
             pass
 
-        is_verified = bool(vid_id and returned_privacy == "private" and returned_publish_at)
+        is_verified = bool(vid_id and returned_privacy == "private" and (returned_publish_at or not utc_publish_at_iso))
         return {
             "uploaded": bool(vid_id),
             "verified": is_verified,
@@ -4897,17 +4897,25 @@ def run_production_pipeline() -> int:
         if not _disclosure_ok:
             print("\n🛑 سطر الإفصاح الصوتي («الرسومات من تصميمنا. الصوت مولّد بالذكاء الاصطناعي») مش موجود في الوصف — الرفع والجدولة متوقفين.")
 
-        if _disclosure_ok and final_verification["all_passed"] and _qa_approved and MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10"):
-            print(f"\n📤 جاري رفع وجدولة الفيديو على يوتيوب لموعد: {slot_local_cairo}...")
+        _dry_run = os.environ.get("FACTORY_DRY_RUN", "0").strip() == "1"
+        _can_upload = _disclosure_ok and final_verification["all_passed"] and MODE in ("SINGLE_UPLOAD_TEST", "DAILY_BATCH_5", "DAILY_BATCH_PROD", "DAILY_BATCH_6", "DAILY_BATCH_10")
+        if _dry_run:
+            print("\n🧪 DRY RUN: تم تخطي الرفع بالكامل (مفيش فيديو حقيقي اترفع). الفيديو والوصف ولوحة المعاينة جاهزين للمراجعة.")
+        elif _can_upload:
+            _publish_at = slot_utc_publish if _qa_approved else None
+            if _publish_at:
+                print(f"\n📤 جاري رفع وجدولة الفيديو على يوتيوب لموعد: {slot_local_cairo}...")
+            else:
+                print("\n📤 جاري رفع الفيديو كمسودة خاصة (بدون جدولة) لحد الاعتماد البصري...")
             schedule_info = upload_and_verify_scheduled_youtube_video(
                 video_path=final_video_path,
                 title=episode["title"],
                 description=documented_desc,
                 target_day=slot_day,
                 local_cairo_iso=slot_local_cairo,
-                utc_publish_at_iso=slot_utc_publish
+                utc_publish_at_iso=_publish_at
             )
-            if schedule_info.get("verified"):
+            if schedule_info.get("verified") and _publish_at:
                 total_uploaded += 1
                 ledger = load_schedule_ledger()
                 ledger["scheduled_slots"][slot_day.isoformat()] = schedule_info
@@ -4915,6 +4923,11 @@ def run_production_pipeline() -> int:
                 ledger["last_scheduled_date"] = slot_day.isoformat()
                 save_schedule_ledger(ledger)
                 print(f"   ✅ تم التحقق الفعلي من الرفع والجدولة! الرابط: {schedule_info['video_url']}")
+            elif schedule_info.get("verified"):
+                ledger = load_schedule_ledger()
+                ledger.setdefault("draft_uploads", {})[topic_id] = schedule_info
+                save_schedule_ledger(ledger)
+                print(f"   📝 مسودة خاصة بدون جدولة: {schedule_info.get('video_url')} — في انتظار الاعتماد البصري قبل الجدولة.")
             else:
                 print(f"   ⚠️ لم يكتمل الرفع/التحقق: {schedule_info.get('reason')}")
                 upload_failures += 1
@@ -5094,7 +5107,10 @@ def pre_render_image_gate(topic_id: str, scene_qa_reports: List[Dict[str, Any]],
                 reason = "تعذر التحقق من بصمة الملف الأصلي للصورة (مش في approved_scene_images.json)"
             blocked.append((q.get("scene_num"), reason, src))
     if blocked:
-        print("\n🛑 بوابة الصور قبل الرندر: الإنتاج متوقف قبل أي رندر أو رفع.")
+        _modern_hits = [b for b in blocked if "دلائل عناصر حديثة" in b[1]]
+        _mode_gate = os.environ.get("IMAGE_APPROVAL", "soft").strip().lower()
+        _hard_block = bool(_modern_hits) and _mode_gate not in ("off", "soft")
+        print("\n" + ("🛑 بوابة الصور قبل الرندر: الإنتاج متوقف قبل أي رندر أو رفع." if _hard_block else "⚠️ بوابة الصور قبل الرندر: فيه صور محتاجة مراجعة بشرية — الرن هيكمل، والرفع هيكون مسودة خاصة."))
         for s, reason, src in blocked:
             print(f"   - المشهد {s}: {reason} | {src}")
         print(f"   راجع: {os.path.join(REPORTS_DIR, f'PREVIEW_scenes_{topic_id}.jpg')}")
@@ -5102,12 +5118,12 @@ def pre_render_image_gate(topic_id: str, scene_qa_reports: List[Dict[str, Any]],
         rep = os.path.join(REPORTS_DIR, f"PREVIEW_BLOCKED_{topic_id}.json")
         with open(rep, "w", encoding="utf-8") as f:
             json.dump({
-                "status": "BLOCKED_BEFORE_RENDER",
+                "status": ("BLOCKED_BEFORE_RENDER" if _hard_block else "NEEDS_HUMAN_REVIEW"),
                 "topic_id": topic_id,
                 "blocked": [{"scene": s, "reason": r, "source": src} for s, r, src in blocked],
                 "scenes": scene_qa_reports,
             }, f, ensure_ascii=False, indent=2)
-        return False
+        return (not _hard_block)
     print("\n✅ بوابة الصور قبل الرندر: كل الصور معتمدة وخالية من العناصر الحديثة.")
     return True
 
