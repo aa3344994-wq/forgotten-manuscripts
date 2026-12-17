@@ -1,11 +1,30 @@
 {
   "status": "ABORTED",
-  "failed_scene": 1,
+  "failed_scene": 2,
   "scenes": [
     {
       "scene_num": 1,
       "shot_type": "لقطة لقلعة ألموت على قمة الجبل (Alamut Castle)",
       "arabic_sentence": "سنة 1256 المغول خدوا قلعة ألموت، ولقوا فيها عالم فلك كبير.",
+      "file_name": "maragheh_observatory_tusi_scene_01_4k.jpg",
+      "source": "Wikimedia Commons (File:2008iran. Iran, Alamut Castle (2573255326).jpg, source 3456x2304)",
+      "license": "CC BY 2.0 (Author: Ninara from Helsinki, Finland)",
+      "native_resolution": "1920x1280",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1280 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "7ad0687ac39053a62519d4a37a1f278057c927da2a959c0033c63da7090ca95c",
+      "original_sha1": "545c26bc2b5804978dda2e48edcf9c09cb532762",
+      "dhash": "085a96b4f2c8ccca",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 121.7,
+      "luma_std": 48.79,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 2,
+      "shot_type": "لوحة تاريخية لنصير الدين الطوسي بين علمائه (Nasir al-Din al-Tusi)",
+      "arabic_sentence": "هولاكو عيّنه وزير، وطلب منه جداول فلك جديدة للإمبراطورية.",
       "file_name": null,
       "source": "فشل الجلب من جميع المصادر",
       "license": "غير متوفر",
@@ -19,8 +38,8 @@
       "luma_std": 0.0,
       "decision": "مرفوض (Rejected - Halting Pipeline)",
       "attempt_history": [
-        "استعلام Wikimedia «Alamut castle Iran» لم يرجع صوراً مطابقة للأبعاد",
-        "استعلام Wikimedia «Alamut fortress Qazvin» لم يرجع صوراً مطابقة للأبعاد"
+        "استعلام Wikimedia «Nasir al-Din al-Tusi observatory painting» لم يرجع صوراً مطابقة للأبعاد",
+        "استعلام Wikimedia «Nasir al-Din al-Tusi portrait» لم يرجع صوراً مطابقة للأبعاد"
       ]
     }
   ]
