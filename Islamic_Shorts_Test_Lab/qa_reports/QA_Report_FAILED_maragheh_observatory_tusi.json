@@ -1,0 +1,27 @@
+{
+  "status": "ABORTED",
+  "failed_scene": 1,
+  "scenes": [
+    {
+      "scene_num": 1,
+      "shot_type": "لقطة لقلعة ألموت على قمة الجبل (Alamut Castle)",
+      "arabic_sentence": "سنة 1256 المغول خدوا قلعة ألموت، ولقوا فيها عالم فلك كبير.",
+      "file_name": null,
+      "source": "فشل الجلب من جميع المصادر",
+      "license": "غير متوفر",
+      "native_resolution": "0x0",
+      "output_resolution": "0x0",
+      "file_integrity": "غير متوفر",
+      "sha256": "",
+      "dhash": "",
+      "uniqueness": "غير متوفر",
+      "luma_mean": 0.0,
+      "luma_std": 0.0,
+      "decision": "مرفوض (Rejected - Halting Pipeline)",
+      "attempt_history": [
+        "استعلام Wikimedia «Alamut castle Iran» لم يرجع صوراً مطابقة للأبعاد",
+        "استعلام Wikimedia «Alamut fortress Qazvin» لم يرجع صوراً مطابقة للأبعاد"
+      ]
+    }
+  ]
+}
