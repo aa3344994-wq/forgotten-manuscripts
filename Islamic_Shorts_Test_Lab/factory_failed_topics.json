@@ -1,7 +1,7 @@
 {
   "maragheh_observatory_tusi": {
-    "attempts": 1,
-    "last_failed_at": "2026-12-17T13:05:00.311578",
+    "attempts": 2,
+    "last_failed_at": "2026-12-17T15:45:03.940480",
     "failed_scene": 2,
     "reason": "استعلام Wikimedia «Nasir al-Din al-Tusi portrait» لم يرجع صوراً مطابقة للأبعاد"
   },
@@ -12,14 +12,14 @@
     "reason": "استعلام Wikimedia «Mustansiriya» لم يرجع صوراً مطابقة للأبعاد"
   },
   "kairouan_great_mosque_670": {
-    "attempts": 1,
-    "last_failed_at": "2026-12-17T13:05:05.897921",
-    "failed_scene": 1,
-    "reason": "استعلام Wikimedia «Uqba ibn Nafi mosque» لم يرجع صوراً مطابقة للأبعاد"
+    "attempts": 2,
+    "last_failed_at": "2026-12-17T15:49:31.976834",
+    "failed_scene": 5,
+    "reason": "استعلام Wikimedia «Great Mosque of Kairouan minaret» لم يرجع صوراً مطابقة للأبعاد"
   },
   "al_zahiriyya_damascus_library_1277": {
-    "attempts": 1,
-    "last_failed_at": "2026-12-17T13:05:06.242235",
+    "attempts": 2,
+    "last_failed_at": "2026-12-17T15:49:32.258155",
     "failed_scene": 1,
     "reason": "استعلام Wikimedia «Mamluk Damascus» لم يرجع صوراً مطابقة للأبعاد"
   }

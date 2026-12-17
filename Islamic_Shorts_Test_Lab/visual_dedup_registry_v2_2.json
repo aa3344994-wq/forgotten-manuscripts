@@ -102,7 +102,18 @@
     "1fcd2350d16c8f4b1073fb7d117893cc66719d0fda6c05c730273b5d52845617": "al_biruni_earth_radius_nandana_scene_7",
     "ce96f7dbc819797f6cca11641f9df4ad4f06b1c7c637d63ea98c422daaf93d58": "al_biruni_earth_radius_nandana_scene_8",
     "77fb8b742e36251674e5a40e05a4604a33e8c335b94356db7d16abb27c8579b8": "al_biruni_earth_radius_nandana_scene_9",
-    "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1": "al_biruni_earth_radius_nandana_scene_10"
+    "255191320379df97fcc988ae780868f231e19c54be5c05027f252ff286cf1df1": "al_biruni_earth_radius_nandana_scene_10",
+    "7ad0687ac39053a62519d4a37a1f278057c927da2a959c0033c63da7090ca95c": "maragheh_observatory_tusi_scene_1",
+    "91b04463d66a787d4965634859c8631577c61051a5613bf85c9936f8290fbac2": "al_mustansiriyya_baghdad_1233_scene_1",
+    "a5fa98bbb68ced47cbfeed308d0326f55ab22f504fd9f59474448346442f5380": "al_mustansiriyya_baghdad_1233_scene_2",
+    "8bd5e1f5e7dbdbf6b5c4573ea7a69ca331fcca3e382e90c312017bfd51cbf364": "al_mustansiriyya_baghdad_1233_scene_3",
+    "5d18647237dabd36eb401a4eeff813e8be612656cb863c844ecbc39ffc71969c": "al_mustansiriyya_baghdad_1233_scene_4",
+    "3ee69eb73da1f373919f8759cff27f5103f32d75daaa936dd65cc645fab0159f": "al_mustansiriyya_baghdad_1233_scene_5",
+    "73988d11d3ed8ba9d9034922bab30a86cb69e35c4a16a3ae65325ea1b0cdb8ed": "al_mustansiriyya_baghdad_1233_scene_6",
+    "bc58353f73654fbb8f5c574ff0dbb4f68c8455ac1878f8233d32f104eb5a2760": "al_mustansiriyya_baghdad_1233_scene_7",
+    "037f9248a271a3109e6dbeafc5652c96c1500f5b5f10afa10d2ac047f550c41c": "al_mustansiriyya_baghdad_1233_scene_8",
+    "b3541a71667f0c61fe9bd4a7a3e1037a3d9a22c1c68186447184139c900d1f50": "al_mustansiriyya_baghdad_1233_scene_9",
+    "54bb449acf4caba703e82766115db1cf43988c7b39821bd092d16e3173252edf": "al_mustansiriyya_baghdad_1233_scene_10"
   },
   "dhash_to_scene": {
     "c0c4f9d8d8f82d48": "harim_battle_1164_scene_1",
@@ -203,7 +214,18 @@
     "00200bf0bc3cfcf0": "al_biruni_earth_radius_nandana_scene_7",
     "d9939787074ddb33": "al_biruni_earth_radius_nandana_scene_8",
     "eababc9c8987c68c": "al_biruni_earth_radius_nandana_scene_9",
-    "fcfcfcfefefe76ce": "al_biruni_earth_radius_nandana_scene_10"
+    "fcfcfcfefefe76ce": "al_biruni_earth_radius_nandana_scene_10",
+    "085a96b4f2c8ccca": "maragheh_observatory_tusi_scene_1",
+    "0f0f35632ae9e1e0": "al_mustansiriyya_baghdad_1233_scene_1",
+    "2f3371747070f1c5": "al_mustansiriyya_baghdad_1233_scene_2",
+    "8477f4f66331aeac": "al_mustansiriyya_baghdad_1233_scene_3",
+    "f8e3f0baf4fce565": "al_mustansiriyya_baghdad_1233_scene_4",
+    "cccccc8c8cc3bbfc": "al_mustansiriyya_baghdad_1233_scene_5",
+    "c88e16371b3b81c0": "al_mustansiriyya_baghdad_1233_scene_6",
+    "000f1ead6cfc7dfd": "al_mustansiriyya_baghdad_1233_scene_7",
+    "65654d4f4c4d2c65": "al_mustansiriyya_baghdad_1233_scene_8",
+    "99e5572783727271": "al_mustansiriyya_baghdad_1233_scene_9",
+    "60705a4a59d9b513": "al_mustansiriyya_baghdad_1233_scene_10"
   },
   "history_log": []
 }

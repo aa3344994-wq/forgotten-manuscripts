@@ -1,0 +1,270 @@
+{
+  "status": "NEEDS_HUMAN_REVIEW",
+  "topic_id": "al_mustansiriyya_baghdad_1233",
+  "blocked": [
+    {
+      "scene": 1,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Mustansiriya Madrasah5.jpg, source 2032x1514)"
+    },
+    {
+      "scene": 2,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Mustansiriya Madrasah gate.jpg, source 1936x2592)"
+    },
+    {
+      "scene": 3,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Al-Mustansiriya University in Baghdad 2026.jpg, source 1280x960)"
+    },
+    {
+      "scene": 4,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Al-mustansiriya university.jpg, source 1200x1600)"
+    },
+    {
+      "scene": 5,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Adrar.jpg, source 2592x1944)"
+    },
+    {
+      "scene": 6,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:\"Design for the Water Clock of the Peacocks\", from the Kitab fi ma'rifat al-hiyal al-handasiyya (Book of the Knowledge of Ingenious Mechanical Devices) by Badi' al-Zaman b. al Razzaz al-Jazari MET sf55-121-15a.jpg, source 1080x1558)"
+    },
+    {
+      "scene": 7,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Mustansiriya school main entrance.jpg, source 1632x1224)"
+    },
+    {
+      "scene": 8,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Bagdad1258.jpg, source 1969x1478)"
+    },
+    {
+      "scene": 9,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Babur portrait, in The Princes of the House of Timur, 1550-1555 (British Museum, 1913,0208,0.1).jpg, source 700x1024)"
+    },
+    {
+      "scene": 10,
+      "reason": "الصورة غير معتمدة بصريًا (بصمة الملف الأصلي مش في approved_scene_images.json)",
+      "source": "Wikimedia Commons (File:Mustansiriya University CPT.jpg, source 1680x2240)"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_num": 1,
+      "shot_type": "لقطة لواجهة المدرسة المستنصرية على ضفة دجلة (Mustansiriyya Facade)",
+      "arabic_sentence": "بغداد ١٢٣٣: الخليفة المستنصر فتح مدرسة كلفته ٧٠٠ ألف دينار.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_01_4k.jpg",
+      "source": "Wikimedia Commons (File:Mustansiriya Madrasah5.jpg, source 2032x1514)",
+      "license": "CC BY-SA 3.0 (Author: Makaay31)",
+      "native_resolution": "1920x1431",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1431 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "91b04463d66a787d4965634859c8631577c61051a5613bf85c9936f8290fbac2",
+      "original_sha1": "ff08d8f65da6b5515a266ebbd35a380cc0c962f8",
+      "dhash": "0f0f35632ae9e1e0",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 134.29,
+      "luma_std": 39.18,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «المدرسة المستنصرية» لم يرجع صوراً مطابقة للأبعاد"
+      ]
+    },
+    {
+      "scene_num": 2,
+      "shot_type": "لقطة للفناء والأيوانات الأربعة (Four-Iwan Courtyard)",
+      "arabic_sentence": "اسمها المستنصرية، أول جامعة تجمع المذاهب الأربعة في مكان واحد.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_02_4k.jpg",
+      "source": "Wikimedia Commons (File:Mustansiriya Madrasah gate.jpg, source 1936x2592)",
+      "license": "CC BY-SA 3.0 (Author: Mahmoudalrawi)",
+      "native_resolution": "1920x2571",
+      "output_resolution": "2160x3840 (Upscaled from 1920x2571 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "a5fa98bbb68ced47cbfeed308d0326f55ab22f504fd9f59474448346442f5380",
+      "original_sha1": "e07470e7c9cf2304914ecca1204a9182482be449",
+      "dhash": "2f3371747070f1c5",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 147.8,
+      "luma_std": 38.32,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "بحث Wikimedia Wikimedia Commons (File:Mustansiriya Madrasah5.jpg, source 2032x1514) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_1)"
+      ]
+    },
+    {
+      "scene_num": 3,
+      "shot_type": "لقطة لغرف الطلبة والأروقة (Student Cells Corridors)",
+      "arabic_sentence": "الطالب كان بيلاقي سكن وأكل وكسوة وراتب شهري.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_03_4k.jpg",
+      "source": "Wikimedia Commons (File:Al-Mustansiriya University in Baghdad 2026.jpg, source 1280x960)",
+      "license": "CC0 (Author: Farhadmirza)",
+      "native_resolution": "1280x960",
+      "output_resolution": "2160x3840 (Upscaled from 1280x960 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "8bd5e1f5e7dbdbf6b5c4573ea7a69ca331fcca3e382e90c312017bfd51cbf364",
+      "original_sha1": "dfe43b30f352010096fb8c334c8f4d8a143a2697",
+      "dhash": "8477f4f66331aeac",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 134.33,
+      "luma_std": 62.83,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «Al-Mustansriah School» لم يرجع صوراً مطابقة للأبعاد"
+      ]
+    },
+    {
+      "scene_num": 4,
+      "shot_type": "لقطة لرواق دار الحديث والممرات (Dar al-Hadith Hallway)",
+      "arabic_sentence": "وفيها دار حديث ودار قرآن، و٣٠ يتيم بيتعلموا فيها.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_04_4k.jpg",
+      "source": "Wikimedia Commons (File:Al-mustansiriya university.jpg, source 1200x1600)",
+      "license": "CC BY-SA 3.0 (Author: Omer aiman)",
+      "native_resolution": "1200x1600",
+      "output_resolution": "2160x3840 (Upscaled from 1200x1600 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "5d18647237dabd36eb401a4eeff813e8be612656cb863c844ecbc39ffc71969c",
+      "original_sha1": "dc37b8238f0fc8a2cd2031936766971bbb92da9d",
+      "dhash": "f8e3f0baf4fce565",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 109.79,
+      "luma_std": 46.82,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «Abbasid Palace Baghdad» لم يرجع صوراً مطابقة للأبعاد",
+        "بحث Wikimedia Wikimedia Commons (File:Al-Mustansiriya University in Baghdad 2026.jpg, source 1280x960) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_3)"
+      ]
+    },
+    {
+      "scene_num": 5,
+      "shot_type": "لقطة لبيمارستان إسلامي قديم (Medieval Islamic Bimaristan)",
+      "arabic_sentence": "وفيها كلية طب ومستشفى، الطالب بيتعلم جوه البيمارستان.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_05_4k.jpg",
+      "source": "Wikimedia Commons (File:Adrar.jpg, source 2592x1944)",
+      "license": "CC BY-SA 3.0 (Author: Abdessamed1924)",
+      "native_resolution": "1920x1440",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1440 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "3ee69eb73da1f373919f8759cff27f5103f32d75daaa936dd65cc645fab0159f",
+      "original_sha1": "593ed40a133df5c8a8197bcc2a9b7386b176cf70",
+      "dhash": "cccccc8c8cc3bbfc",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 153.68,
+      "luma_std": 54.95,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 6,
+      "shot_type": "لقطة لرسم ساعة مائية من مخطوطة الجزري (Water Clock Manuscript)",
+      "arabic_sentence": "وفي بابها ساعة مائية، طيور ذهبية بتعلن الساعة بكرات نحاس.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_06_4k.jpg",
+      "source": "Wikimedia Commons (File:\"Design for the Water Clock of the Peacocks\", from the Kitab fi ma'rifat al-hiyal al-handasiyya (Book of the Knowledge of Ingenious Mechanical Devices) by Badi' al-Zaman b. al Razzaz al-Jazari MET sf55-121-15a.jpg, source 1080x1558)",
+      "license": "CC0 (Author: al-Jazari)",
+      "native_resolution": "1080x1558",
+      "output_resolution": "2160x3840 (Upscaled from 1080x1558 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "73988d11d3ed8ba9d9034922bab30a86cb69e35c4a16a3ae65325ea1b0cdb8ed",
+      "original_sha1": "a6bce4ffa35fe49fd49a75b1b087e704c68c94f6",
+      "dhash": "c88e16371b3b81c0",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 158.13,
+      "luma_std": 25.3,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «water clock al-Jazari manuscript» لم يرجع صوراً مطابقة للأبعاد"
+      ]
+    },
+    {
+      "scene_num": 7,
+      "shot_type": "لقطة لمخطوطات وكتب قديمة (Old Manuscripts Collection)",
+      "arabic_sentence": "مكتبتها بدأت بـ٨٠ ألف كتاب، وبيقولوا وصلت ٤٠٠ ألف.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_07_4k.jpg",
+      "source": "Wikimedia Commons (File:Mustansiriya school main entrance.jpg, source 1632x1224)",
+      "license": "Public domain (Author: Zzztriple2000 (talk) (Uploads))",
+      "native_resolution": "1632x1224",
+      "output_resolution": "2160x3840 (Upscaled from 1632x1224 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "bc58353f73654fbb8f5c574ff0dbb4f68c8455ac1878f8233d32f104eb5a2760",
+      "original_sha1": "3683175a8ed67cd54ff208ac1684d0485b27f158",
+      "dhash": "000f1ead6cfc7dfd",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 160.13,
+      "luma_std": 58.39,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "استعلام Wikimedia «المدرسة المستنصرية» لم يرجع صوراً مطابقة للأبعاد",
+        "بحث Wikimedia Wikimedia Commons (File:Al-Mustansiriya University in Baghdad 2026.jpg, source 1280x960) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_3)",
+        "بحث Wikimedia Wikimedia Commons (File:Al-mustansiriya university.jpg, source 1200x1600) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_4)",
+        "بحث Wikimedia Wikimedia Commons (File:Mustansiriya Madrasah5.jpg, source 2032x1514) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_1)",
+        "بحث Wikimedia Wikimedia Commons (File:Mustansiriya Madrasah gate.jpg, source 1936x2592) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_2)"
+      ]
+    },
+    {
+      "scene_num": 8,
+      "shot_type": "لوحة تاريخية لسقوط بغداد على المغول ١٢٥٨ (Siege of Baghdad)",
+      "arabic_sentence": "سنة ١٢٥٨ المغول خدوا بغداد، المدرسة اتضررت وكتبها نجت.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_08_4k.jpg",
+      "source": "Wikimedia Commons (File:Bagdad1258.jpg, source 1969x1478)",
+      "license": "Public domain (Author: Sayf al-vâhidî et al.)",
+      "native_resolution": "1920x1441",
+      "output_resolution": "2160x3840 (Upscaled from 1920x1441 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "037f9248a271a3109e6dbeafc5652c96c1500f5b5f10afa10d2ac047f550c41c",
+      "original_sha1": "a44b19ab38fe12fd1c1e8873bd5db261794df067",
+      "dhash": "65654d4f4c4d2c65",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 135.68,
+      "luma_std": 45.55,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 9,
+      "shot_type": "لقطة تاريخية لتيمور (Timur Portrait)",
+      "arabic_sentence": "وبعدها تيمور خرّب بغداد مرتين، والكتب اتفرقت والعلما هاجروا.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_09_4k.jpg",
+      "source": "Wikimedia Commons (File:Babur portrait, in The Princes of the House of Timur, 1550-1555 (British Museum, 1913,0208,0.1).jpg, source 700x1024)",
+      "license": "Public domain (Author: Circa 1550-1555 artist)",
+      "native_resolution": "700x1024",
+      "output_resolution": "2160x3840 (Upscaled from 700x1024 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "b3541a71667f0c61fe9bd4a7a3e1037a3d9a22c1c68186447184139c900d1f50",
+      "original_sha1": "0a750ca9b7905b56219f282196d84b4afdea2e3a",
+      "dhash": "99e5572783727271",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 118.27,
+      "luma_std": 62.38,
+      "decision": "مقبول (Approved)",
+      "attempt_history": []
+    },
+    {
+      "scene_num": 10,
+      "shot_type": "لقطة للمدرسة بعد الترميم (Restored Madrasa Today)",
+      "arabic_sentence": "بقت مخزن عسكري، لحد ما العراق رمّمها سنة ١٩٦٠ ورجّعها جامعة.",
+      "file_name": "al_mustansiriyya_baghdad_1233_scene_10_4k.jpg",
+      "source": "Wikimedia Commons (File:Mustansiriya University CPT.jpg, source 1680x2240)",
+      "license": "CC BY-SA 3.0 (Author: CPT photo)",
+      "native_resolution": "1680x2240",
+      "output_resolution": "2160x3840 (Upscaled from 1680x2240 via Lanczos + Mild UnsharpMask)",
+      "file_integrity": "سليم (PIL Verified)",
+      "sha256": "54bb449acf4caba703e82766115db1cf43988c7b39821bd092d16e3173252edf",
+      "original_sha1": "6e835c2fd253a6929b4fc27fe4fce7d2952d272c",
+      "dhash": "60705a4a59d9b513",
+      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
+      "luma_mean": 150.32,
+      "luma_std": 62.26,
+      "decision": "مقبول (Approved)",
+      "attempt_history": [
+        "بحث Wikimedia Wikimedia Commons (File:Al-Mustansiriya University in Baghdad 2026.jpg, source 1280x960) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_3)",
+        "بحث Wikimedia Wikimedia Commons (File:Al-mustansiriya university.jpg, source 1200x1600) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_4)",
+        "بحث Wikimedia Wikimedia Commons (File:Mustansiriya Madrasah5.jpg, source 2032x1514) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_1)",
+        "بحث Wikimedia Wikimedia Commons (File:Mustansiriya Madrasah gate.jpg, source 1936x2592) مكررة: تطابق تام SHA-256 مع مشهد سابق داخل نفس الفيديو (al_mustansiriyya_baghdad_1233_scene_2)"
+      ]
+    }
+  ]
+}

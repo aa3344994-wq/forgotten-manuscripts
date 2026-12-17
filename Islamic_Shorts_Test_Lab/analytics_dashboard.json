@@ -175,6 +175,28 @@
       "likes": 0,
       "avg_view_duration_sec": null,
       "completion_rate_pct": null
+    },
+    {
+      "timestamp": "2026-12-17T15:49:14.882743",
+      "mode": "DAILY_BATCH_5",
+      "topic_id": "al_mustansiriyya_baghdad_1233",
+      "title": "المستنصرية: أول جامعة تجمع المذاهب الأربعة وكان فيها ساعة مائية عجيبة! #مخطوطات_منسية #shorts",
+      "historical_period": "القرن السابع الهجري / الثالث عشر الميلادي (أُسست 1227 وافتُتحت للدراسة في 6 أبريل 1233)",
+      "video_file": "/home/runner/work/forgotten-manuscripts/forgotten-manuscripts/Islamic_Shorts_Test_Lab/Islamic_Short_al_mustansiriyya_baghdad_1233_4K.mp4",
+      "contact_sheet_file": "/home/runner/work/forgotten-manuscripts/forgotten-manuscripts/Islamic_Shorts_Test_Lab/qa_reports/Contact_Sheet_al_mustansiriyya_baghdad_1233.jpg",
+      "qa_report_file": "/home/runner/work/forgotten-manuscripts/forgotten-manuscripts/Islamic_Shorts_Test_Lab/qa_reports/QA_Report_al_mustansiriyya_baghdad_1233.json",
+      "duration_sec": 50.9,
+      "resolution": "2160x3840",
+      "qa_all_passed": true,
+      "youtube_uploaded": false,
+      "youtube_verified": false,
+      "youtube_url": "",
+      "scheduled_cairo_time": "2026-12-20T19:30:00+02:00",
+      "scheduled_utc_time": "2026-12-20T17:30:00Z",
+      "views": 0,
+      "likes": 0,
+      "avg_view_duration_sec": null,
+      "completion_rate_pct": null
     }
   ]
 }
