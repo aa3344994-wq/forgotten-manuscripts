@@ -1,32 +1,11 @@
 {
   "status": "ABORTED",
-  "failed_scene": 2,
+  "failed_scene": 1,
   "scenes": [
     {
       "scene_num": 1,
       "shot_type": "لقطة عامة لجامع القيروان من بعيد (Great Mosque of Kairouan)",
       "arabic_sentence": "سنة ٦٧٠ عقبة بن نافع بنى القيروان وأول جامع فيها.",
-      "file_name": "kairouan_great_mosque_670_scene_01_4k.jpg",
-      "source": "Wikimedia Commons (File:Great Mosque of Kairouan, prayer hall.jpg, source 4385x2996)",
-      "license": "CC BY-SA 2.0 (Author: Dennis G. Jarvis)",
-      "native_resolution": "1920x1312",
-      "output_resolution": "2160x3840 (Upscaled from 1920x1312 via Lanczos + Mild UnsharpMask)",
-      "file_integrity": "سليم (PIL Verified)",
-      "sha256": "4c4d2453ffa1c55d9047b2af12b8c0680bbbd7d906d08a7a5840e577d9d1d20f",
-      "original_sha1": "9402417997267be71d33320c05f4a5d5967117fe",
-      "dhash": "3b3b33333b13dbe3",
-      "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
-      "luma_mean": 116.23,
-      "luma_std": 62.5,
-      "decision": "مقبول (Approved)",
-      "attempt_history": [
-        "استعلام Wikimedia «Great Mosque of Kairouan» لم يرجع صوراً مطابقة للأبعاد"
-      ]
-    },
-    {
-      "scene_num": 2,
-      "shot_type": "لقطة لواجهة الجامع والأبواب (Mosque Facade Doors)",
-      "arabic_sentence": "اسمه جامع عقبة، واتبنى مع تأسيس المدينة نفسها.",
       "file_name": null,
       "source": "فشل الجلب من جميع المصادر",
       "license": "غير متوفر",
@@ -41,7 +20,7 @@
       "decision": "مرفوض (Rejected - Halting Pipeline)",
       "attempt_history": [
         "استعلام Wikimedia «Great Mosque of Kairouan» لم يرجع صوراً مطابقة للأبعاد",
-        "استعلام Wikimedia «Kairouan mosque courtyard» لم يرجع صوراً مطابقة للأبعاد"
+        "استعلام Wikimedia «Uqba ibn Nafi mosque» لم يرجع صوراً مطابقة للأبعاد"
       ]
     }
   ]

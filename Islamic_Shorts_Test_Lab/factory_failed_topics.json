@@ -12,10 +12,10 @@
     "reason": "استعلام Wikimedia «Mustansiriya madrasa Baghdad» لم يرجع صوراً مطابقة للأبعاد"
   },
   "kairouan_great_mosque_670": {
-    "attempts": 1,
-    "last_failed_at": "2026-12-17T15:55:09.647499",
-    "failed_scene": 2,
-    "reason": "استعلام Wikimedia «Kairouan mosque courtyard» لم يرجع صوراً مطابقة للأبعاد"
+    "attempts": 2,
+    "last_failed_at": "2026-12-18T17:00:42.866306",
+    "failed_scene": 1,
+    "reason": "استعلام Wikimedia «Uqba ibn Nafi mosque» لم يرجع صوراً مطابقة للأبعاد"
   },
   "al_zahiriyya_damascus_library_1277": {
     "attempts": 2,
