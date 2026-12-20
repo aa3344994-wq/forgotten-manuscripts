@@ -3522,27 +3522,13 @@ for _ep in DOCUMENTED_HISTORICAL_EPISODES:
 # كل حلقة هنا مرّت على مراجعة بصرية لكل مشاهدها العشرة وعلى تدقيق مصادرها، ولا تُضاف إليها حلقة
 # قبل التحقق من صورها فعلياً على ويكيميديا كومنز. إذا فرغت القائمة يتوقف المصنع بأمان ولا ينشر شيئاً
 # غير مُراجع أبداً، حتى لو كان ذلك يعني يوماً بلا فيديو.
-VETTED_PUBLISH_QUEUE = ['al_khwarizmi_algebra_algorithms',
- 'al_idrisi_world_map_tabula_rogeriana',
- 'ibn_al_haytham_optics_camera_obscura',
- 'sagrajas_zallaqa_1086',
- 'fatima_al_fihri_qarawiyyin_859',
- 'al_biruni_earth_radius_nandana',
- 'chinguetti_desert_manuscript_libraries',
- 'rawda_nilometer_nile_flood',
- 'qazwini_wonders_of_creation',
- 'qalawun_bimaristan_cairo',
- 'battle_of_diu_1509',
- 'timbuktu_sankore_manuscripts',
- 'al_azhar_fatimid_970',
- 'maragheh_observatory_tusi'
-,
- 'al_mustansiriyya_baghdad_1233'
-,
- 'kairouan_great_mosque_670'
-,
- 'al_zahiriyya_damascus_library_1277'
-]
+# قائمة النشر المعتمدة تحريرياً (بالترتيب): لا يُنتج ولا يُنشر إلا ما في هذه القائمة،
+# وبعد مراجعة بصرية فعلية لكل مشاهدها. فرّغناها بقرار المالك (٢٠ ديسمبر ٢٠٢٦):
+# أُزيلت الشخصيات الشديدة الشهرة (الخوارزمي، الإدريسي، ابن الهيثم) لأنها تخالف اتجاه القناة،
+# وأُزيلت الحلقات التي لم تجتز الفحص البصري (مراغة، المستنصرية، القيروان، الظاهرية)،
+# وباقي الحلقات القديمة منشورة بالفعل ومسجّلة في uploaded_topics فلا تُنتج مرة أخرى.
+# لا تُضاف حلقة إلا بعد كتابتها وتدقيق مصادرها وفحص صورها بصرياً.
+VETTED_PUBLISH_QUEUE = []
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
 # =========================================================================================
