@@ -717,6 +717,18 @@
       "utc_publish_at_requested": null,
       "utc_publish_at_confirmed": null,
       "privacy_status_confirmed": "private"
+    },
+    "ibn_khaldun_meets_timur_1401": {
+      "uploaded": true,
+      "verified": true,
+      "list_api_checked": true,
+      "video_id": "0GFFRZN_jkg",
+      "video_url": "https://youtube.com/shorts/0GFFRZN_jkg",
+      "target_date": "2026-12-22",
+      "cairo_local_schedule": "2026-12-22T19:30:00+02:00",
+      "utc_publish_at_requested": null,
+      "utc_publish_at_confirmed": null,
+      "privacy_status_confirmed": "private"
     }
   }
 }

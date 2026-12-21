@@ -994,5 +994,107 @@
         "dhash": "7e7e7c73c1e36d79"
       }
     ]
+  },
+  "ibn_khaldun_meets_timur_1401": {
+    "updated_at": "2026-12-21T20:35:22.442879",
+    "title": "ابن خلدون أمام تيمور لنك: لقاء المؤرخ والفاتح أمام دمشق! #مخطوطات_منسية #shorts",
+    "historical_metadata": {
+      "event_name": "لقاء ابن خلدون مع تيمور لنك في حصار دمشق",
+      "historical_period": "سنة 803 هـ / 1401 م (أوائل القرن الخامس عشر الميلادي)",
+      "key_figures": [
+        "عبد الرحمن بن خلدون (732-808 هـ / 1332-1406 م)",
+        "تيمور لنك (736-807 هـ / 1336-1405 م)",
+        "السلطان المملوكي فرج بن برقوق (ت. 815 هـ / 1412 م)"
+      ],
+      "verified_facts": [
+        "رافق ابن خلدون سنة 1401 م حملة السلطان المملوكي فرج بن برقوق إلى الشام لمواجهة تيمور الذي حاصر دمشق.",
+        "سجّل ابن خلدون لقاءاته بتيمور بنفسه في سيرته «التعريف بابن خلدون ورحلته غرباً وشرقاً».",
+        "أنزل ابن خلدون من سور دمشق بحبل للتفاوض مع تيمور، ثم دارت بينهما سلسلة لقاءات سأله فيها تيمور عن أحوال بلاد المغرب.",
+        "كتب ابن خلدون تقريراً عن تاريخ التتار وعن شخصية تيمور، وأرسله إلى حكام فاس المرينيين.",
+        "احترقت دمشق بعد رحيل ابن خلدون عنها في أثناء الحصار سنة 1401 م."
+      ],
+      "historiographical_notes": "تفاصيل الحوار ومجرياته مصدرها ابن خلدون نفسه في «التعريف»، فتُنسب إليه بصيغة «يروي ابن خلدون» ولا تُعرض كرواية محايدة. أما تاريخ سقوط دمشق سنة 1401 م فمتفق عليه في المصادر المملوكية والفارسية.",
+      "primary_and_secondary_sources": [
+        "ابن خلدون: التعريف بابن خلدون ورحلته غرباً وشرقاً، تحقيق محمد بن تاويت الطنجي، القاهرة.",
+        "ابن خلدون: كتاب العبر وديوان المبتدأ والخبر (المقدمة).",
+        "ابن حجر العسقلاني: إنباء الغمر بأبناء العمر (أحداث سنة 803 هـ).",
+        "المقريزي: السلوك لمعرفة دول الملوك.",
+        "Walter J. Fischel: Ibn Khaldun and Tamerlane, University of California Press, 1952.",
+        "نسخة رقمية من «التعريف بابن خلدون ورحلته غرباً وشرقاً» على أرشيف الإنترنت: https://archive.org/details/Rihlat.Ibn.Khaldoun"
+      ],
+      "visual_disclosure": "المشاهد تعرض صفحات بخط ابن خلدون من نسخة «المقدمة» المحفوظة في مكتبة عاطف أفندي، ومنمنمات فارسية ومغولية من القرن الخامس عشر فصاعداً تصور تيمور وحصار دمشق، وكلها من الملكية العامة أو بترخيص حر، وهي تصوير لاحق للحدث وليست معاصرة له."
+    },
+    "visual_sources": [
+      {
+        "scene_num": 1,
+        "source": "Wikimedia Commons (File:Ibn Khaldūn autograph, al-Muqaddima, MS Atıf Efendi 1936, f. 7a.png, source 994x1464)",
+        "license": "Public domain (Author: Ibn Khaldūn)",
+        "sha256": "6ac0aac46e4c59bb8f6c02e35140e6b9ec751b6c44d3ca66485204c5d40656f1",
+        "dhash": "dc996365656d6f75"
+      },
+      {
+        "scene_num": 2,
+        "source": "Wikimedia Commons (File:Ibn Chaldun.JPG, source 2298x1665)",
+        "license": "CC BY-SA 3.0 (Author: Wikimedia Contributor)",
+        "sha256": "85868d97b231bbac9b5041bfa722dfe9e6302edab724db9ff93afb5d45ab315b",
+        "dhash": "f0f0ec8c98899080"
+      },
+      {
+        "scene_num": 3,
+        "source": "Wikimedia Commons (File:Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf Efendi 1936, f. 7a.png, source 1788x1282)",
+        "license": "Public domain (Author: Ibn Khaldūn)",
+        "sha256": "7424c002dfc50f9dcdeb02415fa22b8c8a0ed364484434b0ae8877e8a9ae2456",
+        "dhash": "c3dbdbabab8aabdb"
+      },
+      {
+        "scene_num": 4,
+        "source": "Wikimedia Commons (File:Timur (earliest known portrait), Timurid genealogy, 1405-1409, Samarkand (TSMK, H2152).jpg, source 902x1176)",
+        "license": "Public domain (Author: 1405-1409 artist)",
+        "sha256": "d7b137d5dfc26a3c78d63adc11e8f6656f4ec20e530a9d28543e129bba96120b",
+        "dhash": "137078f0b3487c9b"
+      },
+      {
+        "scene_num": 5,
+        "source": "Wikimedia Commons (File:Battle between Timur and Toqtamish Khan in 18 June 1391. Zafarnama of 1436, facing folios 208v-207r.jpg, source 3063x2372)",
+        "license": "Public domain (Author: 1436 painter)",
+        "sha256": "11d0f04c3d6268c3132c0f2c9ad2a04022381dba197da00a3d870e33cefedb88",
+        "dhash": "2b13133313575d13"
+      },
+      {
+        "scene_num": 6,
+        "source": "Wikimedia Commons (File:Behzad timur egyptian.jpg, source 1500x2090)",
+        "license": "Public domain (Author: Assigned to Kamaleddin Behzad)",
+        "sha256": "74bc64de9631aa95ee50f6fa5ebe47e1dacd59bfee39fdf8a3ab1b17b02962e2",
+        "dhash": "786f9f91524d4963"
+      },
+      {
+        "scene_num": 7,
+        "source": "Wikimedia Commons (File:Timur, 1630 artist, India.jpg, source 810x946)",
+        "license": "Public domain (Author: Circa 1630 artist, India)",
+        "sha256": "51fc1b080070670b74407941fc9bca6b00a1533417e240914af473715c75c705",
+        "dhash": "cc9a13174d0d1bd5"
+      },
+      {
+        "scene_num": 8,
+        "source": "Wikimedia Commons (File:Timur in his yurt. Zafarnama 1436.jpg, source 2379x3417)",
+        "license": "Public domain (Author: 1436 painting)",
+        "sha256": "b9910ca66cdbf4a8ec4f860e073ac32e4fba3b9f7c7097ddd94764847b5be0b3",
+        "dhash": "f447c64f61230b30"
+      },
+      {
+        "scene_num": 9,
+        "source": "Wikimedia Commons (File:The defeat of Damascus. Timur watches the flames as the city burns. Ẓafarnāmah, 16th century, Shiraz (British Library, IO Islamic 137), f. 358r.png, source 634x865)",
+        "license": "Public domain (Author: 16th century, Shiraz style artist)",
+        "sha256": "c6c532638d10fecf3917138a6dc300266f41e56068d9340ba634c45b57b8b46f",
+        "dhash": "66c5313339151719"
+      },
+      {
+        "scene_num": 10,
+        "source": "Wikimedia Commons (File:Depiction of Timur granting audience on the occasion of his accession, in the near contemporary Zafarnama (1424-1428), 1467 edition.jpg, source 3764x2944)",
+        "license": "Public domain (Author: Attributed to Bihzād (15th century))",
+        "sha256": "71c009f2088a77890a070cfefd96706fe64fb2c09c3ed4b471e5a5a5aa263aa0",
+        "dhash": "2c5848cce4fa5a5c"
+      }
+    ]
   }
 }
