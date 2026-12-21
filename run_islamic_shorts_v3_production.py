@@ -2135,7 +2135,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
                                                             '803 هـ).',
                                                             'المقريزي: السلوك لمعرفة دول الملوك.',
                                                             'Walter J. Fischel: Ibn Khaldun and Tamerlane, '
-                                                            'University of California Press, 1952.'],
+                                                            'University of California Press, 1952.', "نسخة رقمية من «التعريف بابن خلدون ورحلته غرباً وشرقاً» على أرشيف الإنترنت: https://archive.org/details/Rihlat.Ibn.Khaldoun"],
                           'visual_disclosure': 'المشاهد تعرض صفحات بخط ابن خلدون من نسخة «المقدمة» المحفوظة في مكتبة '
                                                'عاطف أفندي، ومنمنمات فارسية ومغولية من القرن الخامس عشر فصاعداً تصور '
                                                'تيمور وحصار دمشق، وكلها من الملكية العامة أو بترخيص حر، وهي تصوير '
@@ -2156,9 +2156,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'arabic_sentence': 'هو ابن خلدون، صاحب «المقدمة» ومؤسس علم العمران البشري.',
               'caption_chunks': ['هو ابن خلدون', 'صاحب «المقدمة»', 'ومؤسس علم العمران البشري!'],
-              'wikimedia_exact_files': ['File:Ibn Khaldūn, Sayr mulhimah min al-Sharq wa-al-Gharb.png',
-                                        'File:Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf Efendi 1936, f. '
-                                        '7a.png'],
+              'wikimedia_exact_files': ["File:Ibn Chaldun.JPG"],
               'wikimedia_queries': ['Ibn Khaldun portrait', 'Muqaddima manuscript page', 'Ibn Khaldun book']},
              {'scene_num': 3,
               'shot_type': 'لقطة قريبة لصفحة مخطوطة عربية (Arabic Manuscript Page)',
@@ -2186,10 +2184,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'arabic_sentence': 'فأنزل ابن خلدون من سور المدينة بحبل ليتفاوض مع تيمور.',
               'caption_chunks': ['فأنزل ابن خلدون من السور', 'بحبل', 'ليتفاوض مع تيمور!'],
-              'wikimedia_exact_files': ['File:The defeat of Damascus. Timur watches the flames as the city burns. '
-                                        'Ẓafarnāmah, 16th century, Shiraz (British Library, IO Islamic 137), f. '
-                                        '358r.png',
-                                        'File:Behzad timur egyptian.jpg'],
+              'wikimedia_exact_files': ["File:Battle between Timur and Toqtamish Khan in 18 June 1391. Zafarnama of 1436, facing folios 208v-207r.jpg"],
               'wikimedia_queries': ['Zafarnama Timur Damascus', 'Timur miniature siege', 'Behzad Timur']},
              {'scene_num': 6,
               'shot_type': 'لقطة لمنمنمة لقاء بين حاكم وعالم (Meeting Miniature Shot)',
@@ -2215,19 +2210,14 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'is_night_scene': False,
               'arabic_sentence': 'وكتب تقريراً عن تاريخ التتار وشخصية تيمور أرسله لحكام فاس.',
               'caption_chunks': ['وكتب تقريراً عن التتار', 'وعن شخصية تيمور', 'أرسله لحكام فاس!'],
-              'wikimedia_exact_files': ['File:Timur genealogical portrait, 1405-1409, Samarkand (TSMK, H2152).jpg',
-                                        'File:Portret van Timur, ook wel genoemd Tamerlan, RP-T-00-3186-1B.jpg'],
+              'wikimedia_exact_files': ["File:Timur in his yurt. Zafarnama 1436.jpg"],
               'wikimedia_queries': ['Timur genealogical portrait Samarkand', 'Tamerlane portrait', 'Timur drawing']},
              {'scene_num': 9,
               'shot_type': 'لقطة لمنمنمة مدينة تحترق (Burning City Miniature)',
               'is_night_scene': False,
               'arabic_sentence': 'لكن دمشق احترقت بعدها، وبقيت روايته شاهداً على اللقاء.',
               'caption_chunks': ['لكن دمشق احترقت بعدها', 'وبقيت روايته', 'شاهداً على اللقاء!'],
-              'wikimedia_exact_files': ['File:The defeat of Damascus. Timur watches the flames as the city burns. '
-                                        'Ẓafarnāmah, 16th century, Shiraz (British Library, IO Islamic 137), f. '
-                                        '358r.png',
-                                        'File:Timur seated (earliest known portrait), Timurid genealogy, 1405-1409, '
-                                        'Samarkand (TSMK, H2152).jpg'],
+              'wikimedia_exact_files': ["File:The defeat of Damascus. Timur watches the flames as the city burns. Ẓafarnāmah, 16th century, Shiraz (British Library, IO Islamic 137), f. 358r.png"],
               'wikimedia_queries': ['Timur Damascus flames Zafarnama',
                                     'Damascus siege miniature',
                                     'Timur burning city']},
@@ -2238,8 +2228,7 @@ DOCUMENTED_HISTORICAL_EPISODES: List[Dict[str, Any]] = [{'topic_id': 'cordoba_lo
               'caption_chunks': ['فالتقى المؤرخ والفاتح',
                                  'وبقي التاريخ وحده الحكم!',
                                  'اشترك الآن لمزيد من التاريخ الموثق!'],
-              'wikimedia_exact_files': ['File:Ibn Khaldūn autograph, al-Muqaddima, MS Atıf Efendi 1936, f. 7a.png',
-                                        'File:Ibn Khaldūn, Sayr mulhimah min al-Sharq wa-al-Gharb.png'],
+              'wikimedia_exact_files': ["File:Depiction of Timur granting audience on the occasion of his accession, in the near contemporary Zafarnama (1424-1428), 1467 edition.jpg"],
               'wikimedia_queries': ['Ibn Khaldun Muqaddima autograph',
                                     'Ibn Khaldun portrait',
                                     'Muqaddima manuscript']}]},
@@ -3528,7 +3517,7 @@ for _ep in DOCUMENTED_HISTORICAL_EPISODES:
 # وأُزيلت الحلقات التي لم تجتز الفحص البصري (مراغة، المستنصرية، القيروان، الظاهرية)،
 # وباقي الحلقات القديمة منشورة بالفعل ومسجّلة في uploaded_topics فلا تُنتج مرة أخرى.
 # لا تُضاف حلقة إلا بعد كتابتها وتدقيق مصادرها وفحص صورها بصرياً.
-VETTED_PUBLISH_QUEUE = []
+VETTED_PUBLISH_QUEUE = ['ibn_khaldun_meets_timur_1401']
 # =========================================================================================
 # 3. محرك الجدولة المتتابعة بتوقيت القاهرة (Africa/Cairo DST-Aware Sequential Scheduler)
 # =========================================================================================
