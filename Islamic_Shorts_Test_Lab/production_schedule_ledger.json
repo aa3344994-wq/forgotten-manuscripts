@@ -725,10 +725,14 @@
       "video_id": "0GFFRZN_jkg",
       "video_url": "https://youtube.com/shorts/0GFFRZN_jkg",
       "target_date": "2026-12-22",
-      "cairo_local_schedule": "2026-12-22T19:30:00+02:00",
+      "cairo_local_schedule": null,
       "utc_publish_at_requested": null,
       "utc_publish_at_confirmed": null,
-      "privacy_status_confirmed": "private"
+      "privacy_status_confirmed": "private",
+      "status": "private_duplicate_not_for_publish",
+      "approved_video_id": "9esDuMeylz0",
+      "approved_video_url": "https://youtube.com/shorts/9esDuMeylz0",
+      "note_ar": "نسخة المصنع 0GFFRZN_jkg خاصة ومكررة وغير مخصصة للنشر. النسخة المعتمدة هي 9esDuMeylz0 المجدولة 2026-12-22 19:30. عند أي تعارض بين الليدجر واستوديو يوتيوب، الاستوديو هو الحقيقة."
     }
   }
 }
