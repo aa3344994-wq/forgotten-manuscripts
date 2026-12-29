@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T21:50:19.126973",
+  "timestamp": "2026-12-29T19:22:55.929166",
   "mode": "DAILY_BATCH_5",
   "topic_id": "qalhat_ancient_city_oman",
   "title": "قلهات ١٣١١: ميناء عماني حكمته ملكة وزاره ابن بطوطة #مخطوطات_منسية",
@@ -35,11 +35,6 @@
   "video_file": "/home/runner/work/forgotten-manuscripts/forgotten-manuscripts/Islamic_Shorts_Test_Lab/Islamic_Short_qalhat_ancient_city_oman_4K.mp4",
   "contact_sheet_file": "/home/runner/work/forgotten-manuscripts/forgotten-manuscripts/Islamic_Shorts_Test_Lab/qa_reports/Contact_Sheet_qalhat_ancient_city_oman.jpg",
   "next_10_cairo_schedule_slots": [
-    {
-      "date": "2026-12-29",
-      "cairo_local": "2026-12-29T19:30:00+02:00",
-      "utc": "2026-12-29T17:30:00Z"
-    },
     {
       "date": "2026-12-30",
       "cairo_local": "2026-12-30T19:30:00+02:00",
@@ -84,15 +79,20 @@
       "date": "2027-01-07",
       "cairo_local": "2027-01-07T19:30:00+02:00",
       "utc": "2027-01-07T17:30:00Z"
+    },
+    {
+      "date": "2027-01-08",
+      "cairo_local": "2027-01-08T19:30:00+02:00",
+      "utc": "2027-01-08T17:30:00Z"
     }
   ],
   "schedule_execution_result": {
     "uploaded": false,
     "verified": false,
     "mode": "DAILY_BATCH_5",
-    "target_date": "2026-12-29",
-    "cairo_local_schedule": "2026-12-29T19:30:00+02:00",
-    "utc_publish_at_requested": "2026-12-29T17:30:00Z",
+    "target_date": "2026-12-30",
+    "cairo_local_schedule": "2026-12-30T19:30:00+02:00",
+    "utc_publish_at_requested": "2026-12-30T17:30:00Z",
     "note": "تم إيقاف الرفع في المرحلة الأولى (SINGLE_TEST) حتى مراجعة الفيديو التجريبي الجديد والموافقة على اختبار الرفع."
   },
   "final_verification_10_points": {
@@ -257,7 +257,7 @@
       "native_resolution": "1920x1280",
       "output_resolution": "2160x3840 (Upscaled from 1920x1280 via Lanczos + Mild UnsharpMask)",
       "file_integrity": "سليم (PIL Verified)",
-      "sha256": "eb73f3bdc33c2a16aadd51231af55449659389ce9a8c896fedfabd1845a305b8",
+      "sha256": "c38da12919d54b4d8f5c7f7fb74ef12fa3922f61d0096556ace12175c91ed55a",
       "original_sha1": "773042e8a532c0501bb112f6c29bbffbb1491e42",
       "dhash": "f0e7cd0c8c0ce8f4",
       "uniqueness": "صورة فريدة غير مكررة داخل الفيديو ولا في الفيديوهات السابقة",
